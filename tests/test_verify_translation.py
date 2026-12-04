@@ -148,6 +148,55 @@ class TestVerifyTranslation(unittest.TestCase):
             self.assertFalse(ok)
             self.assertIn("disallowed file paths", msg)
 
+    def test_tier2_lazy_source_verification(self):
+        from chunk_source import clean_gutenberg_text, sha256_text
+        src_body = "CHAPITRE I\n\n" + ("Bonjour le monde. " * 140).strip() + "\n"
+        raw_pg = (
+            "*** START OF THE PROJECT GUTENBERG EBOOK TEST ***\r\n"
+            + src_body.replace("\n", "\r\n")
+            + "*** END OF THE PROJECT GUTENBERG EBOOK TEST ***\r\n"
+        ).encode("utf-8")
+        expected_sha = sha256_text(clean_gutenberg_text(raw_pg))
+
+        with tempfile.TemporaryDirectory() as td:
+            repo = Path(td)
+            (repo / "catalog").mkdir(parents=True)
+            book_id = "pg-888-tier2"
+            catalog = {
+                "books": [
+                    {
+                        "book_id": book_id,
+                        "source_id": 888,
+                        "source_url": "https://example.invalid/pg888.txt",
+                        "source_sha256": None,
+                        "language": "fr",
+                        "en_equiv_words": None,
+                        "chapter_count": None,
+                    }
+                ]
+            }
+            (repo / "catalog" / "books.json").write_text(json.dumps(catalog), encoding="utf-8", newline="\n")
+            para = (
+                "The old clerk walked across the stone courtyard in silence while the autumn wind "
+                "rattled the shutters of the shuttered abbey and the bells struck six across the valley."
+            )
+            trans_text = "# Chapter I\n\n" + "\n\n".join([para] * 14) + "\n"
+            files = self._write_valid_bundle(repo, book_id=book_id, trans_text=trans_text)
+            manifest_path = repo / "translations" / book_id / "manifest.json"
+            m = json.loads(manifest_path.read_text(encoding="utf-8"))
+            m["source_sha256"] = expected_sha
+            manifest_path.write_text(json.dumps(m), encoding="utf-8", newline="\n")
+
+            ok, msg, _ = verify_submission(repo, book_id, changed_files=files, source_fetcher=lambda _u: raw_pg)
+            self.assertTrue(ok, msg)
+
+            # Tampered sha256 fails even on Tier 2
+            m["source_sha256"] = "0" * 64
+            manifest_path.write_text(json.dumps(m), encoding="utf-8", newline="\n")
+            ok_bad, msg_bad, _ = verify_submission(repo, book_id, changed_files=files, source_fetcher=lambda _u: raw_pg)
+            self.assertFalse(ok_bad)
+            self.assertIn("source_sha256", msg_bad)
+
 
 if __name__ == "__main__":
     unittest.main()

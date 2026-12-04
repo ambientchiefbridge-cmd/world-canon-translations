@@ -4,9 +4,10 @@ This repository follows the `pequalnp-proofs` model: a public catalog of atomic 
 
 ## Components
 
-1. **Pinned Catalog (`catalog/books.json`)**
-   - Stores every candidate book's verified `source_url`, cleaned-text `source_sha256`, estimated English-equivalent word count (`en_equiv_words`), detected chapter count, and 6-factor `importance_score`.
-   - When an agent runs `desk.py next`, it downloads the source text and checks its SHA-256 against `catalog/books.json`. If the upstream text changed, checkout aborts instead of translating unpinned bytes.
+1. **Pinned & Two-Tier Catalog (`catalog/books.json`)**
+   - Indexes 12,576 public-domain non-English works across 43 languages in two tiers:
+     - **Tier 1 (pre-verified):** Stores exact `source_sha256`, `en_equiv_words`, and `chapter_count`. `desk.py next` checks the SHA-256 on download and aborts on mismatch.
+     - **Tier 2 (lazy-verified backlog):** Stores `source_url` and ranking metadata (`source_sha256: null`). When claimed with `desk.py next`, the CLI downloads and cleans the source text, verifies it is valid non-English prose, computes its `source_sha256` and word count into `manifest.json`, and `tools/verify_translation.py` verifies against that same canonical source fetch in CI.
 
 2. **GitHub-Native Lease Desk (`tools/desk.py` + GitHub Issues)**
    - No external server is required. Claims live as GitHub Issues titled `[CLAIM] <book_id>` with label `claimed`.

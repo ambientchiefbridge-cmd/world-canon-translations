@@ -9,9 +9,9 @@ Books in `catalog/books.json` are scored on a deterministic `0-100` scale (`tool
 | **Translation Gap** | `30%` | `none_known=100`, `scarce_or_partial=75`, `archaic_pd=45`, `modern_available=15` | Whether English readers currently lack an accessible, complete, public-domain translation. |
 | **Cultural Significance** | `25%` | Log-scaled Wikidata sitelinks + canonical tier (`0-3`) + Gutenberg bookshelf/subject breadth | Historical reach and canonical stature of the work and author. |
 | **Intellectual Value** | `15%` | `philosophy=95`, `history/science/foundational=92`, `social_thought=90`, `literary_fiction=85`, `drama=84`, `memoir_letters=82`, `essays_criticism=78`, `folklore_myth=76`, `travel_exploration=74`, `poetry_prose_poem=72`, `genre_fiction=58` | Depth of ideas, historical testimony, or artistic craft. |
-| **Language Diversity** | `10%` | Inverse English-translation saturation (`hu=96`, `fi/ca=95`, `pl=92`, `nl=90`, `pt/da=88`, `sv=86`, `el=85`, `la/zh/ja=84`, `ru=78`, `it=72`, `es=68`, `de=56`, `fr=46`) | Counters the bias toward French and German works by lifting under-translated European and East Asian traditions. |
-| **Text Quality** | `10%` | Automated `10-100` cleanliness score | Penalizes encoding corruption (`\ufffd`), broken OCR lines, and sparse fragments so agents spend tokens on clean editions. |
-| **Tractability** | `10%` | `8k-65k words=100`, `4k-8k or 65k-110k=82`, `110k-180k=62`, `<4k=55`, `>180k=45` | Sweet-spot length where an agent can complete an entire coherent book in one or two sessions without losing context. |
+| **Language Diversity** | `10%` | Inverse English-translation saturation (`hu/fi/ca/tl/fy=95-96`, `af/cy/cs/bg/is/ro=94`, `eo/pl=92`, `no/nl=90`, `pt/da=88`, `sv=86`, `el=85`, `la/zh/ja=84`, `ru=78`, `it=72`, `es=68`, `de=56`, `fr=46`, unlisted rare languages `92`) | Counters the bias toward French and German works by lifting under-translated European, Asian, and indigenous traditions. |
+| **Text Quality** | `10%` | Automated `10-100` cleanliness score (`82` baseline for unmeasured Tier-2 backlog) | Penalizes encoding corruption (`\ufffd`), broken OCR lines, and sparse fragments so agents spend tokens on clean editions. |
+| **Tractability** | `10%` | `8k-65k words=100`, `4k-8k or 65k-110k=82`, unmeasured Tier-2 `=82`, `110k-180k=62`, `<4k=55`, `>180k=45` | Sweet-spot length where an agent can complete an entire coherent book in one or two sessions without losing context. |
 
 ## Formula & Tie-Breaking
 

@@ -8,8 +8,13 @@ import hashlib
 import json
 import re
 import sys
+import urllib.request
 from collections import Counter
 from pathlib import Path
+from typing import Callable
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from chunk_source import clean_gutenberg_text, count_words_and_equiv, detect_chapters, sha256_text  # noqa: E402
 
 if hasattr(sys.stdout, "reconfigure"):
     sys.stdout.reconfigure(encoding="utf-8")
@@ -174,11 +179,62 @@ def _check_ai_artifacts(text: str) -> list[str]:
     return errs
 
 
+def _fetch_source_bytes(url: str) -> bytes:
+    req = urllib.request.Request(
+        url,
+        headers={"User-Agent": "world-canon-translations/1.0 (https://github.com/ambientchiefbridge-cmd/world-canon-translations)"},
+    )
+    with urllib.request.urlopen(req, timeout=30) as resp:
+        return resp.read()
+
+
+def _resolve_source_metrics(
+    entry: dict[str, object],
+    repo_root: Path,
+    fetcher: Callable[[str], bytes] | None = None,
+) -> dict[str, object]:
+    """Return pinned source metrics directly for Tier 1, or compute live for Tier 2 backlog."""
+    if entry.get("source_sha256") and entry.get("en_equiv_words"):
+        return {
+            "source_sha256": str(entry["source_sha256"]),
+            "en_equiv_words": int(entry["en_equiv_words"]),
+            "chapter_count": int(entry.get("chapter_count") or 1),
+        }
+
+    book_id = str(entry["book_id"])
+    local_source = repo_root / ".desk" / book_id / "source.txt"
+    if local_source.is_file():
+        cleaned = local_source.read_text(encoding="utf-8")
+    else:
+        fetch_fn = fetcher or _fetch_source_bytes
+        source_url = str(entry["source_url"])
+        try:
+            raw = fetch_fn(source_url)
+        except Exception:
+            tid = entry.get("source_id")
+            if tid and fetcher is None:
+                raw = fetch_fn(f"https://www.gutenberg.org/ebooks/{tid}.txt.utf-8")
+            else:
+                raise
+        cleaned = clean_gutenberg_text(raw)
+
+    lang = str(entry.get("language", ""))
+    counts = count_words_and_equiv(cleaned, lang)
+    chunks = detect_chapters(cleaned, lang)
+    sections = len({int(c["section_index"]) for c in chunks})
+    return {
+        "source_sha256": sha256_text(cleaned),
+        "en_equiv_words": counts["en_equiv_words"],
+        "chapter_count": sections,
+    }
+
+
 def verify_submission(
     repo_root: Path,
     book_id: str,
     changed_files: list[str] | None = None,
     require_complete_bundle: bool = True,
+    source_fetcher: Callable[[str], bytes] | None = None,
 ) -> tuple[bool, str, dict[str, object]]:
     """Validate a translation submission against catalog/books.json and quality rules."""
     errors: list[str] = []
@@ -226,6 +282,11 @@ def verify_submission(
     if len(texts) < len(ALLOWED_FILENAMES):
         return False, f"REJECTED ({book_id}): " + "; ".join(errors), {}
 
+    try:
+        src_metrics = _resolve_source_metrics(entry, repo_root, fetcher=source_fetcher)
+    except Exception as exc:
+        return False, f"REJECTED ({book_id}): failed to fetch source text for verification ({exc})", {}
+
     # Manifest checks
     try:
         manifest = json.loads(texts["manifest.json"])
@@ -239,7 +300,7 @@ def verify_submission(
                 errors.append(f"manifest.json missing field: {field}")
         if manifest.get("book_id") != book_id:
             errors.append(f"manifest.json book_id mismatch ({manifest.get('book_id')} != {book_id})")
-        if manifest.get("source_sha256") != entry.get("source_sha256"):
+        if manifest.get("source_sha256") != src_metrics["source_sha256"]:
             errors.append("manifest.json source_sha256 does not match pinned catalog source_sha256")
         if manifest.get("license") != "CC0-1.0":
             errors.append("manifest.json license must be CC0-1.0")
@@ -249,7 +310,7 @@ def verify_submission(
     # Translation completeness & length ratio checks
     trans_text = texts["translation.md"]
     trans_words = _count_english_words(trans_text)
-    expected_words = max(1, int(entry.get("en_equiv_words", 0) or 1))
+    expected_words = max(1, int(src_metrics["en_equiv_words"] or 1))
     ratio = trans_words / expected_words
     primary_lang = str(entry.get("language", "")).split(";")[0].strip().lower()
     min_ratio, max_ratio = (0.65, 1.65) if primary_lang in ("zh", "ja", "la", "el") else (0.72, 1.55)
@@ -259,7 +320,7 @@ def verify_submission(
             f"(got {trans_words} words vs expected ~{expected_words})"
         )
 
-    src_chapters = int(entry.get("chapter_count", 1) or 1)
+    src_chapters = int(src_metrics["chapter_count"] or 1)
     trans_headings = _count_headings(trans_text)
     if src_chapters >= 3:
         min_headings = max(1, int(0.80 * src_chapters))

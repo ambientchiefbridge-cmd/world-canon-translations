@@ -57,6 +57,24 @@ class TestScoring(unittest.TestCase):
         self.assertGreaterEqual(s["importance_score"], 0.0)
         self.assertLessEqual(s["importance_score"], 100.0)
 
+    def test_tier2_unmeasured_entry_and_rare_language(self):
+        s = score_book(
+            {
+                "book_id": "pg-999-tl",
+                "language": "tl",
+                "english_availability": "none_known",
+                "genre": "literary_fiction",
+                "canonical_tier": 1,
+                "author_pg_works": 8,
+                "en_equiv_words": None,
+                "text_quality_score": None,
+            }
+        )
+        self.assertEqual(s["score_breakdown"]["language_diversity"], 95.0)
+        self.assertEqual(s["score_breakdown"]["tractability"], 82.0)
+        self.assertEqual(s["score_breakdown"]["text_quality"], 82.0)
+        self.assertGreater(s["importance_score"], 75.0)
+
 
 if __name__ == "__main__":
     unittest.main()

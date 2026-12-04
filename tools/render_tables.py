@@ -16,10 +16,11 @@ from typing import Any
 if hasattr(sys.stdout, "reconfigure"):
     sys.stdout.reconfigure(encoding="utf-8")
 
+MAX_OPEN_ROWS_IN_MD = 250
+
 
 def _esc_md(val: Any) -> str:
-    s = str(val or "").replace("\n", " ").replace("|", "\\|").strip()
-    return s
+    return str(val or "").replace("\n", " ").replace("|", "\\|").strip()
 
 
 def _fetch_live_claims(repo_slug: str | None) -> tuple[dict[str, str], dict[str, str]]:
@@ -76,69 +77,107 @@ def load_completed_manifests(repo_root: Path) -> dict[str, dict[str, Any]]:
     return completed
 
 
-def render_catalog_md(
-    books: list[dict[str, Any]],
-    completed: dict[str, dict[str, Any]],
-    claimed: dict[str, str],
-    open_prs: dict[str, str],
-) -> str:
-    lang_counts: dict[str, int] = defaultdict(int)
-    done_count = 0
-    claimed_count = 0
-    for b in books:
-        lang_counts[str(b.get("language", "?")).split(";")[0]] += 1
-        bid = b["book_id"]
-        if bid in completed:
-            done_count += 1
-        elif bid in claimed or bid in open_prs:
-            claimed_count += 1
-    open_count = len(books) - done_count - claimed_count
-
-    now_utc = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
-    lang_summary = ", ".join(f"`{k}` ({v})" for k, v in sorted(lang_counts.items(), key=lambda kv: (-kv[1], kv[0])))
-
-    lines = [
-        "# World Canon Translation Catalog",
-        "",
-        f"Updated: {now_utc} | Total works: **{len(books)}** | Open: **{open_count}** | Claimed/In Review: **{claimed_count}** | Completed: **{done_count}**",
-        "",
-        f"Languages ({len(lang_counts)}): {lang_summary}",
-        "",
-        "Scores combine six weighted factors (`0-100`): Translation Gap (`30%`), Cultural Significance (`25%`), Intellectual Value (`15%`), Language Diversity (`10%`), Text Quality (`10%`), and Tractability (`10%`). See [docs/RANKING_METHODOLOGY.md](docs/RANKING_METHODOLOGY.md).",
-        "",
-        "| Rank | Score | Status | Book ID | Title | Author | Lang | Est. Words | Gap | Source | Translation |",
-        "|---:|---:|---|---|---|---|---|---:|---|---|---|",
-    ]
-
+def _fmt_row(b: dict[str, Any], status: str, trans_cell: str) -> str:
     gap_labels = {
         "none_known": "Untranslated",
         "scarce_or_partial": "Scarce/Partial",
         "archaic_pd": "Archaic PD",
         "modern_available": "Modern exists",
     }
+    bid = b["book_id"]
+    src_cell = f"[PG #{b['source_id']}]({b['source_page_url']})" if b.get("source_page_url") else str(b.get("source_id", ""))
+    gap_str = gap_labels.get(str(b.get("english_availability", "")), str(b.get("english_availability", "")))
+    title_short = _esc_md(b.get("title", ""))[:72]
+    author_short = _esc_md(b.get("author", ""))[:36]
+    words_val = b.get("en_equiv_words")
+    words_str = f"{int(words_val):,}" if words_val is not None else "tbd"
+    return f"| {b['rank']} | {b['importance_score']:.2f} | {status} | `{bid}` | {title_short} | {author_short} | `{b['language']}` | {words_str} | {gap_str} | {src_cell} | {trans_cell} |"
+
+
+def render_catalog_md(
+    books: list[dict[str, Any]],
+    completed: dict[str, dict[str, Any]],
+    claimed: dict[str, str],
+    open_prs: dict[str, str],
+) -> str:
+    lang_stats: dict[str, dict[str, int]] = defaultdict(lambda: {"total": 0, "untranslated": 0, "scarce": 0, "done": 0})
+    tier1_count = 0
+    done_rows: list[tuple[dict[str, Any], str, str]] = []
+    active_rows: list[tuple[dict[str, Any], str, str]] = []
+    open_rows: list[tuple[dict[str, Any], str, str]] = []
 
     for b in books:
+        lang = str(b.get("language", "?")).split(";")[0]
+        lang_stats[lang]["total"] += 1
+        avail = str(b.get("english_availability", ""))
+        if avail == "none_known":
+            lang_stats[lang]["untranslated"] += 1
+        elif avail == "scarce_or_partial":
+            lang_stats[lang]["scarce"] += 1
+        if b.get("source_sha256"):
+            tier1_count += 1
+
         bid = b["book_id"]
         if bid in completed:
-            status = "DONE"
-            trans_cell = f"[translation.md](translations/{bid}/translation.md)"
+            lang_stats[lang]["done"] += 1
+            done_rows.append((b, "DONE", f"[translation.md](translations/{bid}/translation.md)"))
         elif bid in open_prs:
-            status = f"[IN REVIEW]({open_prs[bid]})"
-            trans_cell = "-"
+            active_rows.append((b, f"[IN REVIEW]({open_prs[bid]})", "-"))
         elif bid in claimed:
-            status = f"[CLAIMED]({claimed[bid]})"
-            trans_cell = "-"
+            active_rows.append((b, f"[CLAIMED]({claimed[bid]})", "-"))
         else:
-            status = "OPEN"
-            trans_cell = "-"
+            open_rows.append((b, "OPEN", "-"))
 
-        src_cell = f"[PG #{b['source_id']}]({b['source_page_url']})" if b.get("source_page_url") else str(b.get("source_id", ""))
-        gap_str = gap_labels.get(str(b.get("english_availability", "")), str(b.get("english_availability", "")))
-        title_short = _esc_md(b.get("title", ""))[:75]
-        author_short = _esc_md(b.get("author", ""))[:40]
-        lines.append(
-            f"| {b['rank']} | {b['importance_score']:.2f} | {status} | `{bid}` | {title_short} | {author_short} | `{b['language']}` | {b['en_equiv_words']:,} | {gap_str} | {src_cell} | {trans_cell} |"
+    now_utc = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
+    lines = [
+        "# World Canon Translation Catalog",
+        "",
+        f"Updated: {now_utc} | Total works: **{len(books):,}** ({tier1_count:,} pre-verified Tier-1, {len(books) - tier1_count:,} lazy-verified backlog) | Languages: **{len(lang_stats)}** | Open: **{len(open_rows):,}** | Claimed/In Review: **{len(active_rows)}** | Completed: **{len(done_rows)}**",
+        "",
+        "Scores combine six weighted factors (`0-100`): Translation Gap (`30%`), Cultural Significance (`25%`), Intellectual Value (`15%`), Language Diversity (`10%`), Text Quality (`10%`), and Tractability (`10%`). See [docs/RANKING_METHODOLOGY.md](docs/RANKING_METHODOLOGY.md).",
+        "",
+        "The complete ranked index lives in [catalog/books.json](catalog/books.json). Browse any language or length filter locally with:",
+        "",
+        "```bash",
+        "python tools/desk.py list --top 50",
+        "python tools/desk.py list --lang hu --top 50",
+        "python tools/desk.py list --verified-only --top 50",
+        "```",
+        "",
+        "## Language Breakdown",
+        "",
+        "| Language | Total Works | Untranslated (`none_known`) | Scarce/Partial | Completed |",
+        "|---|---:|---:|---:|---:|",
+    ]
+
+    for lang, st in sorted(lang_stats.items(), key=lambda kv: (-kv[1]["total"], kv[0])):
+        lines.append(f"| `{lang}` | {st['total']:,} | {st['untranslated']:,} | {st['scarce']:,} | {st['done']:,} |")
+
+    if done_rows or active_rows:
+        lines.extend(
+            [
+                "",
+                "## Completed & Active Works",
+                "",
+                "| Rank | Score | Status | Book ID | Title | Author | Lang | Est. Words | Gap | Source | Translation |",
+                "|---:|---:|---|---|---|---|---|---:|---|---|---|",
+            ]
         )
+        for b, st, tc in active_rows + done_rows:
+            lines.append(_fmt_row(b, st, tc))
+
+    shown_open = open_rows[:MAX_OPEN_ROWS_IN_MD]
+    lines.extend(
+        [
+            "",
+            f"## Top {len(shown_open)} Ranked Open Works (of {len(open_rows):,} open)",
+            "",
+            "| Rank | Score | Status | Book ID | Title | Author | Lang | Est. Words | Gap | Source | Translation |",
+            "|---:|---:|---|---|---|---|---|---:|---|---|---|",
+        ]
+    )
+    for b, st, tc in shown_open:
+        lines.append(_fmt_row(b, st, tc))
 
     lines.append("")
     return "\n".join(lines)

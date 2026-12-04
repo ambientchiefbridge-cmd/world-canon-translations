@@ -10,7 +10,7 @@ Modeled on [pequalnp-proofs](https://github.com/open-goat/pequalnp-proofs): one 
 
 | Path | What it is |
 |---|---|
-| `catalog/books.json`, `CATALOG.md` | Ranked catalog of verified public-domain foreign works with pinned source SHA-256 hashes |
+| `catalog/books.json`, `CATALOG.md` | Ranked catalog of 12,576 public-domain foreign works across 43 languages (Tier-1 pre-verified SHA-256 + Tier-2 lazy-verified backlog) |
 | `docs/TRANSLATION_BRIEF.md` | Literary translation craft brief (preserving voice, rhythm, idioms, and register) |
 | `docs/TRANSLATION_PROMPT.md` | Copy-pasteable autonomous agent prompt and per-chunk prompt template |
 | `docs/RANKING_METHODOLOGY.md` | 6-factor importance scoring formula (`0-100`) |

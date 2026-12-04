@@ -23,7 +23,13 @@ if hasattr(sys.stderr, "reconfigure"):
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "tools"))
 
-from chunk_source import clean_gutenberg_text, count_words_and_equiv, detect_chapters, sha256_text  # noqa: E402
+from chunk_source import (  # noqa: E402
+    clean_gutenberg_text,
+    count_words_and_equiv,
+    detect_chapters,
+    looks_predominantly_english,
+    sha256_text,
+)
 from render_tables import render_all  # noqa: E402
 from scoring import rank_books  # noqa: E402
 
@@ -36,24 +42,41 @@ BAD_PATTERNS = (
     "journal of ", "index to ", "bible", "new testament", "old testament",
     "catechism", "hymnal", "psalm", "stories from ", "termini medici",
     "selections and adaptations", "being selections", "volume 0", "-- readers",
+    "school reader", "primer", "spelling book", "syllabary",
 )
 
-_EN_CHECK_STOPWORDS = {
-    "the", "and", "of", "to", "in", "is", "that", "it", "was", "for", "with",
-    "his", "her", "they", "which", "from", "this", "have", "were", "their", "but",
-}
+EXCLUDED_LANGS = {"", "en", "enm", "ang", "sco"}
+_TITLE_STOP = {"the", "and", "of", "to", "in", "a", "an", "de", "la", "le", "les", "des", "der", "die", "das", "und", "el", "los", "las", "del", "il", "lo", "gli", "et", "vol", "tome", "teil", "band", "part", "book"}
 
 
-def _looks_predominantly_english(text: str, lang: str) -> bool:
-    if lang == "en":
-        return False
-    for sample in (text[:25000], text[-25000:]):
-        tokens = [t.lower() for t in re.findall(r"[A-Za-z]+", sample)]
-        if len(tokens) >= 120:
-            hits = sum(1 for t in tokens if t in _EN_CHECK_STOPWORDS)
-            if (hits / len(tokens)) > 0.16:
-                return True
-    return False
+def _title_tokens(title: str) -> set[str]:
+    return {t for t in re.findall(r"[a-z]{3,}", title.lower()) if t not in _TITLE_STOP}
+
+
+def _infer_genre(locc: str, subjects: str) -> str:
+    locc_u = (locc or "").strip().upper()
+    subj_l = (subjects or "").lower()
+    if "philosoph" in subj_l or locc_u.startswith(("B", "BC", "BD", "BH", "BJ")):
+        return "philosophy"
+    if "science" in subj_l or "medicine" in subj_l or "chem" in subj_l or "physic" in subj_l or "math" in subj_l or "botan" in subj_l or locc_u.startswith(("Q", "R", "S", "T")):
+        return "science"
+    if "folklore" in subj_l or "legend" in subj_l or "myth" in subj_l or "fairy tales" in subj_l or locc_u.startswith("GR"):
+        return "folklore_myth"
+    if "travel" in subj_l or "description and travel" in subj_l or "voyages" in subj_l or locc_u.startswith("G"):
+        return "travel_exploration"
+    if "drama" in subj_l or "comedy" in subj_l or "traged" in subj_l or "plays" in subj_l:
+        return "drama"
+    if "poetry" in subj_l or "poems" in subj_l:
+        return "poetry_prose_poem"
+    if "letter" in subj_l or "correspondence" in subj_l or "diaries" in subj_l or "memoir" in subj_l or "autobiograph" in subj_l:
+        return "memoir_letters"
+    if "history" in subj_l or "biography" in subj_l or locc_u.startswith(("C", "D", "E", "F")):
+        return "history"
+    if "politic" in subj_l or "econom" in subj_l or "social" in subj_l or "law" in subj_l or locc_u.startswith(("H", "J", "K", "L")):
+        return "social_thought"
+    if "essay" in subj_l or "criticism" in subj_l:
+        return "essays_criticism"
+    return "literary_fiction"
 
 
 def _slugify(text: str, max_len: int = 34, fallback: str = "") -> str:
@@ -193,35 +216,46 @@ def _compute_text_quality(text: str, en_equiv: int) -> float:
     return round(max(10.0, min(100.0, score)), 2)
 
 
-def _discover_supplemental_candidates(
-    pg_rows: dict[int, dict[str, str]],
-    existing_ids: set[int],
-    target_per_lang: dict[str, int],
-) -> list[dict[str, Any]]:
-    """Find additional clean native-author works in underrepresented languages."""
+def _build_english_index(pg_rows: dict[int, dict[str, str]]) -> tuple[set[str], dict[str, list[set[str]]], dict[str, int]]:
+    """Build English author/title lookup and per-author total work counts across PG."""
     en_surnames: set[str] = set()
+    en_titles_by_surname: dict[str, list[set[str]]] = {}
+    author_work_counts: dict[str, int] = {}
+
     for r in pg_rows.values():
+        authors = r.get("Authors", "").strip()
+        if not authors:
+            continue
+        primary_sn = authors.split(";")[0].split(",")[0].strip().lower()
+        if primary_sn:
+            author_work_counts[primary_sn] = author_work_counts.get(primary_sn, 0) + 1
         if r["Language"].split(";")[0].strip().lower() == "en":
-            for a in r["Authors"].split(";"):
+            toks = _title_tokens(r["Title"])
+            for a in authors.split(";"):
                 sn = a.split(",")[0].strip().lower()
                 if len(sn) > 2:
                     en_surnames.add(sn)
+                    if toks:
+                        en_titles_by_surname.setdefault(sn, []).append(toks)
+    return en_surnames, en_titles_by_surname, author_work_counts
 
-    counts: dict[str, int] = {k: 0 for k in target_per_lang}
+
+def _discover_all_backlog_candidates(
+    pg_rows: dict[int, dict[str, str]],
+    existing_ids: set[int],
+    en_surnames: set[str],
+    en_titles_by_surname: dict[str, list[set[str]]],
+) -> list[dict[str, Any]]:
+    """Collect all clean, native-author non-English PG works as Tier 2 backlog entries."""
     extras: list[dict[str, Any]] = []
-    # Sort deterministically by richness of subjects and ID
-    ordered = sorted(
-        pg_rows.values(),
-        key=lambda r: (-len(r.get("Bookshelves", "")), -len(r.get("Subjects", "")), int(r["Text#"])),
-    )
-    for r in ordered:
-        tid = int(r["Text#"])
+    for tid in sorted(pg_rows):
         if tid in existing_ids:
             continue
+        r = pg_rows[tid]
         if ";" in r["Language"]:
             continue
         lang = r["Language"].strip().lower()
-        if lang not in target_per_lang or counts[lang] >= target_per_lang[lang]:
+        if lang in EXCLUDED_LANGS:
             continue
         authors = r["Authors"].strip()
         if not authors or "[translator]" in authors.lower() or "anonymous" in authors.lower() or "various" in authors.lower():
@@ -229,71 +263,79 @@ def _discover_supplemental_candidates(
         blob = (r["Title"] + " " + r["Subjects"] + " " + authors).lower()
         if any(bad in blob for bad in BAD_PATTERNS):
             continue
-        sn = authors.split(",")[0].strip().lower()
-        if sn in en_surnames:
-            continue
-        subj_l = r["Subjects"].lower()
-        genre = "literary_fiction"
-        if "history" in subj_l or "biography" in subj_l:
-            genre = "history"
-        elif "philosoph" in subj_l or "religion" in subj_l:
-            genre = "philosophy"
-        elif "travel" in subj_l or "description and travel" in subj_l:
-            genre = "travel_exploration"
-        elif "drama" in subj_l or "comedy" in subj_l or "traged" in subj_l:
-            genre = "drama"
-        elif "folklore" in subj_l or "legend" in subj_l or "tales" in subj_l:
-            genre = "folklore_myth"
-        elif "poetry" in subj_l:
-            genre = "poetry_prose_poem"
+
+        sn = authors.split(";")[0].split(",")[0].strip().lower()
+        title_toks = _title_tokens(r["Title"])
+        if sn not in en_surnames:
+            avail = "none_known"
+            note = "Native-language Project Gutenberg work; author has no English PG entry."
+        else:
+            en_title_sets = en_titles_by_surname.get(sn, [])
+            overlap = any(len(title_toks & ets) >= 2 for ets in en_title_sets) if len(title_toks) >= 2 else False
+            if overlap:
+                avail = "archaic_pd"
+                note = "Likely matches an older public-domain English translation in Project Gutenberg."
+            else:
+                avail = "scarce_or_partial"
+                note = "Author appears in English PG catalog; this title has no direct English PG title match."
 
         extras.append(
             {
                 "pg_id": tid,
-                "english_availability": "none_known",
-                "genre": genre,
-                "canonical_tier": 1,
-                "availability_note": "Native-language Project Gutenberg work with no English author match in PG catalog.",
+                "english_availability": avail,
+                "genre": _infer_genre(r.get("LoCC", ""), r.get("Subjects", "")),
+                "canonical_tier": 1 if (r.get("Bookshelves", "").strip() or len(r.get("Subjects", "")) >= 40) else 0,
+                "availability_note": note,
             }
         )
-        existing_ids.add(tid)
-        counts[lang] += 1
     return extras
 
 
 def build_catalog(limit_extra: bool = True, skip_wikidata: bool = False) -> dict[str, Any]:
     desk_dir = ROOT / ".desk"
     pg_rows = _download_pg_catalog(desk_dir / "pg_catalog.csv.gz")
+    en_surnames, en_titles_by_surname, author_work_counts = _build_english_index(pg_rows)
+
     seeds_data = json.loads((ROOT / "catalog" / "curated_seeds.json").read_text(encoding="utf-8"))
     seed_list = list(seeds_data["seeds"])
     seed_ids = {int(s["pg_id"]) for s in seed_list}
 
-    if limit_extra:
-        supplemental = _discover_supplemental_candidates(
-            pg_rows,
-            set(seed_ids),
-            target_per_lang={
-                "hu": 2, "fi": 2, "pl": 2, "ca": 2, "nl": 2, "pt": 2,
-                "da": 2, "sv": 2, "el": 2, "la": 2, "zh": 2, "it": 2, "es": 2, "de": 2, "fr": 2,
-            },
-        )
-        seed_list.extend(supplemental)
+    # Include any already-cached PG texts in .desk/pg_texts as Tier 1 verified seeds
+    txt_cache_dir = desk_dir / "pg_texts"
+    txt_cache_dir.mkdir(parents=True, exist_ok=True)
+    cached_ids = set()
+    for p in txt_cache_dir.glob("pg*.txt"):
+        m = re.match(r"pg(\d+)\.txt$", p.name)
+        if m:
+            cached_ids.add(int(m.group(1)))
 
     # Filter seeds present in PG catalog
     valid_seeds = [s for s in seed_list if int(s["pg_id"]) in pg_rows]
+    backlog_list = (
+        _discover_all_backlog_candidates(pg_rows, set(seed_ids), en_surnames, en_titles_by_surname)
+        if limit_extra
+        else []
+    )
+    # Promote cached backlog items into verified Tier 1 pass
+    tier1_items = list(valid_seeds)
+    tier2_items: list[dict[str, Any]] = []
+    for item in backlog_list:
+        if int(item["pg_id"]) in cached_ids:
+            tier1_items.append(item)
+        else:
+            tier2_items.append(item)
+
     author_names = [
         _clean_author_name(pg_rows[int(s["pg_id"])]["Authors"], pg_rows[int(s["pg_id"])]["Language"].split(";")[0].strip().lower())
-        for s in valid_seeds
+        for s in tier1_items
     ]
     sitelinks_by_author = (
         {} if skip_wikidata else _lookup_wikidata_sitelinks(author_names, desk_dir / "wikidata_cache.json")
     )
 
     books: list[dict[str, Any]] = []
-    txt_cache_dir = desk_dir / "pg_texts"
-    txt_cache_dir.mkdir(parents=True, exist_ok=True)
 
-    # Pre-fetch missing Gutenberg texts concurrently
+    # Pre-fetch missing Gutenberg texts concurrently for Tier 1 curated/cached entries only
     from concurrent.futures import ThreadPoolExecutor, as_completed
 
     def _download_one(tid: int) -> tuple[int, str, bytes | None]:
@@ -314,39 +356,40 @@ def build_catalog(limit_extra: bool = True, skip_wikidata: bool = False) -> dict
             except Exception:
                 return tid, source_url, None
 
-    print(f"Fetching/verifying {len(valid_seeds)} Gutenberg texts...", flush=True)
+    print(f"Fetching/verifying {len(tier1_items)} Tier-1 Gutenberg texts...", flush=True)
     fetched: dict[int, tuple[str, bytes | None]] = {}
     with ThreadPoolExecutor(max_workers=6) as pool:
-        futs = [pool.submit(_download_one, int(s["pg_id"])) for s in valid_seeds]
+        futs = [pool.submit(_download_one, int(s["pg_id"])) for s in tier1_items]
         for done_cnt, fut in enumerate(as_completed(futs), start=1):
             tid, s_url, raw_data = fut.result()
             fetched[tid] = (s_url, raw_data)
-            if done_cnt % 25 == 0 or done_cnt == len(valid_seeds):
-                print(f"  Gutenberg texts: {done_cnt}/{len(valid_seeds)}", flush=True)
+            if done_cnt % 25 == 0 or done_cnt == len(tier1_items):
+                print(f"  Gutenberg texts: {done_cnt}/{len(tier1_items)}", flush=True)
 
-    for idx, s in enumerate(valid_seeds, start=1):
+    for idx, s in enumerate(tier1_items, start=1):
         tid = int(s["pg_id"])
         row = pg_rows[tid]
         lang = row["Language"].split(";")[0].strip().lower()
         title = re.sub(r"\s+", " ", row["Title"]).strip()
         author = _clean_author_name(row["Authors"], lang)
+        primary_sn = row["Authors"].split(";")[0].split(",")[0].strip().lower()
         source_url, raw = fetched.get(tid, (f"https://www.gutenberg.org/cache/epub/{tid}/pg{tid}.txt", None))
         if raw is None:
-            print(f"[{idx}/{len(valid_seeds)}] SKIP pg-{tid} (download failed)", flush=True)
+            print(f"[{idx}/{len(tier1_items)}] SKIP pg-{tid} (download failed)", flush=True)
             continue
 
         cleaned = clean_gutenberg_text(raw)
-        if _looks_predominantly_english(cleaned, lang):
-            print(f"[{idx}/{len(valid_seeds)}] SKIP pg-{tid} ({title[:35]}): predominantly English text", flush=True)
+        if looks_predominantly_english(cleaned, lang):
+            print(f"[{idx}/{len(tier1_items)}] SKIP pg-{tid} ({title[:35]}): predominantly English text", flush=True)
             continue
         counts = count_words_and_equiv(cleaned, lang)
         if counts["en_equiv_words"] < 2500:
-            print(f"[{idx}/{len(valid_seeds)}] SKIP pg-{tid} ({title[:35]}): too short ({counts['en_equiv_words']} words)")
+            print(f"[{idx}/{len(tier1_items)}] SKIP pg-{tid} ({title[:35]}): too short ({counts['en_equiv_words']} words)")
             continue
 
         quality = _compute_text_quality(cleaned, counts["en_equiv_words"])
         if quality < 55.0:
-            print(f"[{idx}/{len(valid_seeds)}] SKIP pg-{tid} ({title[:35]}): low text quality ({quality})")
+            print(f"[{idx}/{len(tier1_items)}] SKIP pg-{tid} ({title[:35]}): low text quality ({quality})")
             continue
 
         chunks = detect_chapters(cleaned, lang)
@@ -362,6 +405,7 @@ def build_catalog(limit_extra: bool = True, skip_wikidata: bool = False) -> dict
                 "book_id": book_id,
                 "source": "project_gutenberg",
                 "source_id": tid,
+                "source_verified": True,
                 "source_page_url": f"https://www.gutenberg.org/ebooks/{tid}",
                 "source_url": source_url,
                 "source_sha256": sha,
@@ -379,27 +423,79 @@ def build_catalog(limit_extra: bool = True, skip_wikidata: bool = False) -> dict
                 "chunk_count": len(chunks),
                 "text_quality_score": quality,
                 "author_sitelinks": int(sitelinks_by_author.get(author, 0)),
+                "author_pg_works": int(author_work_counts.get(primary_sn, 1)),
                 "work_sitelinks": 0,
-                "subjects": subjects[:6],
-                "bookshelves": bookshelves[:6],
+                "subjects": subjects[:4],
+                "bookshelves": bookshelves[:4],
             }
         )
-        print(f"[{idx}/{len(valid_seeds)}] OK {book_id} [{lang}] {counts['en_equiv_words']:,}w qual={quality}")
+
+    print(f"Verified {len(books)} Tier-1 works. Indexing {len(tier2_items)} Tier-2 backlog works...", flush=True)
+    for s in tier2_items:
+        tid = int(s["pg_id"])
+        row = pg_rows[tid]
+        lang = row["Language"].split(";")[0].strip().lower()
+        title = re.sub(r"\s+", " ", row["Title"]).strip()
+        author = _clean_author_name(row["Authors"], lang)
+        primary_sn = row["Authors"].split(";")[0].split(",")[0].strip().lower()
+        slug = _slugify(title, fallback=f"{author}-{lang}")
+        book_id = f"pg-{tid}-{slug}"
+        subjects = [x.strip() for x in row.get("Subjects", "").split(";") if x.strip()]
+        bookshelves = [x.strip() for x in row.get("Bookshelves", "").split(";") if x.strip()]
+
+        books.append(
+            {
+                "book_id": book_id,
+                "source": "project_gutenberg",
+                "source_id": tid,
+                "source_verified": False,
+                "source_page_url": f"https://www.gutenberg.org/ebooks/{tid}",
+                "source_url": f"https://www.gutenberg.org/cache/epub/{tid}/pg{tid}.txt",
+                "source_sha256": None,
+                "title": title,
+                "author": author,
+                "language": lang,
+                "issued": row.get("Issued", ""),
+                "genre": s["genre"],
+                "canonical_tier": int(s.get("canonical_tier", 0)),
+                "english_availability": s["english_availability"],
+                "availability_note": s.get("availability_note", ""),
+                "raw_word_count": None,
+                "en_equiv_words": None,
+                "chapter_count": None,
+                "chunk_count": None,
+                "text_quality_score": None,
+                "author_sitelinks": int(sitelinks_by_author.get(author, 0)),
+                "author_pg_works": int(author_work_counts.get(primary_sn, 1)),
+                "work_sitelinks": 0,
+                "subjects": subjects[:3],
+                "bookshelves": bookshelves[:3],
+            }
+        )
 
     ranked = rank_books(books)
-    payload = {
-        "schema_version": 1,
+    verified_cnt = sum(1 for b in ranked if b.get("source_verified"))
+    header = {
+        "schema_version": 2,
         "generated_at_utc": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
         "total_books": len(ranked),
-        "books": ranked,
+        "verified_tier1_books": verified_cnt,
     }
-    (ROOT / "catalog" / "books.json").write_text(
-        json.dumps(payload, indent=2, ensure_ascii=False) + "\n",
-        encoding="utf-8",
-        newline="\n",
-    )
+    out_lines = [
+        "{",
+        f'  "schema_version": {header["schema_version"]},',
+        f'  "generated_at_utc": {json.dumps(header["generated_at_utc"])},',
+        f'  "total_books": {header["total_books"]},',
+        f'  "verified_tier1_books": {header["verified_tier1_books"]},',
+        '  "books": [',
+    ]
+    for i, b in enumerate(ranked):
+        comma = "," if i < len(ranked) - 1 else ""
+        out_lines.append("    " + json.dumps(b, ensure_ascii=False) + comma)
+    out_lines.extend(["  ]", "}", ""])
+    (ROOT / "catalog" / "books.json").write_text("\n".join(out_lines), encoding="utf-8", newline="\n")
     render_all(ROOT, live_github=False)
-    return payload
+    return {**header, "books": ranked}
 
 
 def main(argv: list[str] | None = None) -> int:

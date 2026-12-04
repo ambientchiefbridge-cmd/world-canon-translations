@@ -42,7 +42,17 @@ LANGUAGE_DIVERSITY_SCORES = {
     "hu": 96.0,
     "fi": 95.0,
     "ca": 95.0,
+    "tl": 95.0,
+    "fy": 95.0,
+    "af": 94.0,
+    "cy": 94.0,
+    "cs": 94.0,
+    "bg": 94.0,
+    "is": 94.0,
+    "ro": 94.0,
+    "eo": 92.0,
     "pl": 92.0,
+    "no": 90.0,
     "nl": 90.0,
     "pt": 88.0,
     "da": 88.0,
@@ -67,12 +77,16 @@ def compute_cultural_significance_score(book: dict[str, Any]) -> float:
     work_links = max(0, int(book.get("work_sitelinks", 0) or 0))
     author_links = max(0, int(book.get("author_sitelinks", 0) or 0))
     canonical_tier = max(0, min(3, int(book.get("canonical_tier", 0) or 0)))
+    author_pg_works = max(0, int(book.get("author_pg_works", 0) or 0))
     bookshelves = book.get("bookshelves") or []
     subjects = book.get("subjects") or []
 
     # Log-scaled Wikidata Wikipedia edition coverage (0..75 pts)
     link_signal = work_links * 1.4 + author_links * 0.65
-    wiki_pts = min(75.0, 22.0 * math.log1p(link_signal) if link_signal > 0 else 28.0)
+    if link_signal > 0:
+        wiki_pts = min(75.0, 22.0 * math.log1p(link_signal))
+    else:
+        wiki_pts = 28.0 + min(15.0, 4.5 * math.log1p(author_pg_works))
 
     # Canonical tier bonus (0..21 pts) + Gutenberg subject/bookshelf breadth (0..10 pts)
     tier_pts = canonical_tier * 7.0
@@ -86,16 +100,18 @@ def compute_intellectual_value_score(genre: str) -> float:
 
 def compute_language_diversity_score(language: str) -> float:
     primary = (language or "").split(";")[0].strip().lower()
-    return LANGUAGE_DIVERSITY_SCORES.get(primary, 80.0)
+    return LANGUAGE_DIVERSITY_SCORES.get(primary, 92.0)
 
 
 def compute_text_quality_score(book: dict[str, Any]) -> float:
     if "text_quality_score" in book and book["text_quality_score"] is not None:
         return round(max(0.0, min(100.0, float(book["text_quality_score"]))), 2)
-    return 85.0
+    return 82.0
 
 
-def compute_tractability_score(en_equiv_words: int) -> float:
+def compute_tractability_score(en_equiv_words: int | None) -> float:
+    if en_equiv_words is None:
+        return 82.0
     w = max(0, int(en_equiv_words or 0))
     if 8000 <= w <= 65000:
         return 100.0
@@ -110,13 +126,15 @@ def compute_tractability_score(en_equiv_words: int) -> float:
 
 def score_book(book: dict[str, Any]) -> dict[str, Any]:
     """Compute the weighted 0-100 importance score and factor breakdown for one book."""
+    raw_words = book.get("en_equiv_words")
+    en_words = int(raw_words) if raw_words is not None else None
     breakdown = {
         "translation_gap": compute_translation_gap_score(str(book.get("english_availability", "archaic_pd"))),
         "cultural_significance": compute_cultural_significance_score(book),
         "intellectual_value": compute_intellectual_value_score(str(book.get("genre", "literary_fiction"))),
         "language_diversity": compute_language_diversity_score(str(book.get("language", ""))),
         "text_quality": compute_text_quality_score(book),
-        "tractability": compute_tractability_score(int(book.get("en_equiv_words", 0) or 0)),
+        "tractability": compute_tractability_score(en_words),
     }
     total = sum(WEIGHTS[k] * breakdown[k] for k in WEIGHTS)
     return {

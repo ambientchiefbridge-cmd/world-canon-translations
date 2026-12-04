@@ -24,7 +24,13 @@ if hasattr(sys.stderr, "reconfigure"):
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "tools"))
 
-from chunk_source import clean_gutenberg_text, count_words_and_equiv, sha256_text, write_chunks  # noqa: E402
+from chunk_source import (  # noqa: E402
+    clean_gutenberg_text,
+    count_words_and_equiv,
+    looks_predominantly_english,
+    sha256_text,
+    write_chunks,
+)
 from verify_translation import ALLOWED_FILENAMES, verify_submission  # noqa: E402
 
 UPSTREAM_REPO = os.environ.get("WORLD_CANON_UPSTREAM", "ambientchiefbridge-cmd/world-canon-translations")
@@ -114,7 +120,7 @@ def _download_bytes(url: str) -> bytes:
         return resp.read()
 
 
-def _write_work_brief(book: dict[str, Any], chunk_index: dict[str, Any], out_dir: Path, handle: str, model: str, issue_url: str | None) -> None:
+def _write_work_brief(book: dict[str, Any], chunk_index: dict[str, Any], out_dir: Path, handle: str, model: str, issue_url: str | None, actual_sha: str, en_equiv_words: int) -> None:
     brief = f"""# Work Brief: {book['title']}
 
 - **Book ID**: `{book['book_id']}`
@@ -123,8 +129,8 @@ def _write_work_brief(book: dict[str, Any], chunk_index: dict[str, Any], out_dir
 - **Rank / Importance Score**: #{book['rank']} (`{book['importance_score']}`)
 - **English Availability**: `{book['english_availability']}`
 - **Source URL**: {book['source_url']}
-- **Pinned Source SHA-256**: `{book['source_sha256']}`
-- **Estimated English Words**: ~{book['en_equiv_words']:,}
+- **Pinned Source SHA-256**: `{actual_sha}`
+- **Estimated English Words**: ~{en_equiv_words:,}
 - **Detected Chapters / Chunks**: {chunk_index['detected_sections']} sections / {chunk_index['total_chunks']} chunks
 - **Contributor Handle**: `{handle}`
 - **Model**: `{model}`
@@ -136,7 +142,7 @@ Write ONLY inside `translations/{book['book_id']}/`:
 1. `translation.md` — Complete, unabridged English translation in UTF-8 LF.
 2. `glossary.json` — Living term/name/idiom glossary (`{{"entries": [{{"source": "...", "translation": "...", "notes": "..."}}]}}`).
 3. `translator_notes.md` — Voice contract, stylistic choices, and hardest translation problems (>= 80 words).
-4. `manifest.json` — Metadata pinning `source_sha256` (`{book['source_sha256']}`) and `license` (`"CC0-1.0"`).
+4. `manifest.json` — Metadata pinning `source_sha256` (`{actual_sha}`) and `license` (`"CC0-1.0"`).
 
 ## Source Chunks
 
@@ -183,8 +189,12 @@ def cmd_list(args: argparse.Namespace) -> int:
 
         if args.lang and str(b.get("language", "")).split(";")[0].lower() != args.lang.lower():
             continue
-        if args.max_words and int(b.get("en_equiv_words", 0)) > args.max_words:
+        if args.verified_only and not b.get("source_sha256"):
             continue
+        if args.max_words:
+            w_val = b.get("en_equiv_words")
+            if w_val is None or int(w_val) > args.max_words:
+                continue
         if args.status != "all":
             if args.status == "claimed" and st not in ("claimed", "in_review"):
                 continue
@@ -192,14 +202,18 @@ def cmd_list(args: argparse.Namespace) -> int:
                 continue
         rows.append((b, st))
 
+    total_matches = len(rows)
     rows = rows[: args.top]
-    print(f"{'Rank':>4}  {'Score':>6}  {'Status':<9}  {'Lang':<4}  {'Words':>7}  {'Gap':<17}  {'Book ID':<38}  Title")
-    print("-" * 120)
+    print(f"{'Rank':>5}  {'Score':>6}  {'Status':<9}  {'Lang':<4}  {'Words':>7}  {'Gap':<17}  {'Book ID':<38}  Title")
+    print("-" * 122)
     for b, st in rows:
+        w_val = b.get("en_equiv_words")
+        w_str = f"{int(w_val):>7,}" if w_val is not None else f"{'tbd':>7}"
         print(
-            f"{b['rank']:>4}  {b['importance_score']:>6.2f}  {st:<9}  {b['language']:<4}  "
-            f"{b['en_equiv_words']:>7,}  {b['english_availability']:<17}  {b['book_id']:<38}  {b['title'][:42]}"
+            f"{b['rank']:>5}  {b['importance_score']:>6.2f}  {st:<9}  {b['language']:<4}  "
+            f"{w_str}  {b['english_availability']:<17}  {b['book_id']:<38}  {b['title'][:42]}"
         )
+    print(f"\nShowing {len(rows)} of {total_matches} matching books ({len(books)} total in catalog).")
     return 0
 
 
@@ -255,8 +269,10 @@ def cmd_next(args: argparse.Namespace) -> int:
             continue
         if args.lang and str(b.get("language", "")).split(";")[0].lower() != args.lang.lower():
             continue
-        if args.max_words and int(b.get("en_equiv_words", 0)) > args.max_words:
-            continue
+        if args.max_words:
+            w_val = b.get("en_equiv_words")
+            if w_val is not None and int(w_val) > args.max_words:
+                continue
         candidates.append(b)
 
     if not candidates:
@@ -266,72 +282,112 @@ def cmd_next(args: argparse.Namespace) -> int:
     chosen: dict[str, Any] | None = None
     issue_num: int | None = None
     issue_url: str | None = None
+    cleaned = ""
+    actual_sha = ""
+    counts: dict[str, int] = {}
 
     for cand in candidates:
         bid = cand["book_id"]
         if bid in done:
             print(f"Book {bid} is already translated.", file=sys.stderr)
             return 1
-        if args.no_claim:
-            chosen = cand
-            break
-        if bid in claims or bid in open_prs:
+        if not args.no_claim and (bid in claims or bid in open_prs):
             print(f"Book {bid} is already claimed or in review.", file=sys.stderr)
             return 1
 
-        num, url = _create_claim_issue(cand, handle, model)
-        # Race-condition check: lowest open [CLAIM] issue number wins
-        check_res = _gh(
-            [
-                "issue", "list", "--repo", UPSTREAM_REPO, "--state", "open",
-                "--label", "claimed", "--search", f"[CLAIM] {bid} in:title",
-                "--json", "number,title",
-            ],
-            check=False,
-        )
-        competitors = []
-        if check_res.returncode == 0 and check_res.stdout.strip():
-            competitors = [
-                int(x["number"])
-                for x in json.loads(check_res.stdout)
-                if f"[CLAIM] {bid}" in x.get("title", "")
-            ]
-        if competitors and min(competitors) < num:
-            _gh(
-                ["issue", "close", str(num), "--repo", UPSTREAM_REPO, "--comment", f"Closing duplicate claim (lost race to #{min(competitors)})."],
+        if not args.no_claim:
+            num, url = _create_claim_issue(cand, handle, model)
+            # Race-condition check: lowest open [CLAIM] issue number wins
+            check_res = _gh(
+                [
+                    "issue", "list", "--repo", UPSTREAM_REPO, "--state", "open",
+                    "--label", "claimed", "--search", f"[CLAIM] {bid} in:title",
+                    "--json", "number,title",
+                ],
                 check=False,
             )
+            competitors = []
+            if check_res.returncode == 0 and check_res.stdout.strip():
+                competitors = [
+                    int(x["number"])
+                    for x in json.loads(check_res.stdout)
+                    if f"[CLAIM] {bid}" in x.get("title", "")
+                ]
+            if competitors and min(competitors) < num:
+                _gh(
+                    ["issue", "close", str(num), "--repo", UPSTREAM_REPO, "--comment", f"Closing duplicate claim (lost race to #{min(competitors)})."],
+                    check=False,
+                )
+                if args.id:
+                    print(f"Lost claim race on {bid} to issue #{min(competitors)}.", file=sys.stderr)
+                    return 1
+                continue
+        else:
+            num, url = None, None
+
+        print(f"Downloading source for {bid} from {cand['source_url']} ...")
+        try:
+            raw_bytes = _download_bytes(cand["source_url"])
+        except Exception:
+            alt_url = f"https://www.gutenberg.org/ebooks/{cand['source_id']}.txt.utf-8"
+            try:
+                raw_bytes = _download_bytes(alt_url)
+            except Exception as exc:
+                msg = f"source_download_failed: {exc}"
+                if num is not None:
+                    _gh(["issue", "close", str(num), "--repo", UPSTREAM_REPO, "--comment", f"RELEASED: {msg}"], check=False)
+                if args.id:
+                    print(msg, file=sys.stderr)
+                    return 1
+                continue
+
+        cand_cleaned = clean_gutenberg_text(raw_bytes)
+        cand_sha = sha256_text(cand_cleaned)
+        pinned_sha = cand.get("source_sha256")
+        if pinned_sha and cand_sha != pinned_sha:
+            msg = f"SHA-256 mismatch for {bid}: expected {pinned_sha}, got {cand_sha}"
+            if num is not None:
+                _gh(["issue", "close", str(num), "--repo", UPSTREAM_REPO, "--comment", f"RELEASED: {msg}"], check=False)
             if args.id:
-                print(f"Lost claim race on {bid} to issue #{min(competitors)}.", file=sys.stderr)
+                print(msg, file=sys.stderr)
                 return 1
             continue
+
+        cand_counts = count_words_and_equiv(cand_cleaned, cand["language"])
+        if not pinned_sha:
+            invalid_reason = None
+            if looks_predominantly_english(cand_cleaned, cand["language"]):
+                invalid_reason = "source text appears predominantly English"
+            elif cand_counts["en_equiv_words"] < 1500:
+                invalid_reason = f"source text too short ({cand_counts['en_equiv_words']} words)"
+            elif args.max_words and cand_counts["en_equiv_words"] > args.max_words:
+                invalid_reason = f"exceeds --max-words ({cand_counts['en_equiv_words']} > {args.max_words})"
+            if invalid_reason:
+                if num is not None:
+                    _gh(["issue", "close", str(num), "--repo", UPSTREAM_REPO, "--comment", f"RELEASED: {invalid_reason}"], check=False)
+                if args.id and not invalid_reason.startswith("exceeds"):
+                    print(invalid_reason, file=sys.stderr)
+                    return 1
+                continue
+
         chosen = cand
         issue_num = num
         issue_url = url
+        cleaned = cand_cleaned
+        actual_sha = cand_sha
+        counts = cand_counts
         break
 
     if not chosen:
-        print("Could not claim a book (lost claim races on all candidates).", file=sys.stderr)
+        print("Could not claim a matching book.", file=sys.stderr)
         return 1
 
     bid = chosen["book_id"]
     book_dir = STATE_DIR / bid
     book_dir.mkdir(parents=True, exist_ok=True)
 
-    print(f"Downloading pinned source for {bid} from {chosen['source_url']} ...")
-    raw_bytes = _download_bytes(chosen["source_url"])
-    cleaned = clean_gutenberg_text(raw_bytes)
-    actual_sha = sha256_text(cleaned)
-    if actual_sha != chosen["source_sha256"]:
-        msg = f"SHA-256 mismatch for {bid}: expected {chosen['source_sha256']}, got {actual_sha}"
-        if issue_num is not None:
-            _gh(["issue", "close", str(issue_num), "--repo", UPSTREAM_REPO, "--comment", f"RELEASED: {msg}"], check=False)
-        print(msg, file=sys.stderr)
-        return 1
-
     (book_dir / "source.txt").write_text(cleaned, encoding="utf-8", newline="\n")
     chunk_index = write_chunks(cleaned, chosen["language"], book_dir)
-    counts = count_words_and_equiv(cleaned, chosen["language"])
 
     state = {
         "book_id": bid,
@@ -350,7 +406,7 @@ def cmd_next(args: argparse.Namespace) -> int:
         "claimed_at_utc": _iso_utc(_now_utc()),
     }
     (book_dir / "state.json").write_text(json.dumps(state, indent=2) + "\n", encoding="utf-8", newline="\n")
-    _write_work_brief(chosen, chunk_index, book_dir, handle, model, issue_url)
+    _write_work_brief(chosen, chunk_index, book_dir, handle, model, issue_url, actual_sha, counts["en_equiv_words"])
 
     # Create manifest template and target directory
     trans_dir = ROOT / "translations" / bid
@@ -531,6 +587,7 @@ def build_parser() -> argparse.ArgumentParser:
     p_list = sub.add_parser("list", help="List ranked books")
     p_list.add_argument("--lang", default=None)
     p_list.add_argument("--max-words", type=int, default=None)
+    p_list.add_argument("--verified-only", action="store_true", help="Only show Tier 1 pre-verified books")
     p_list.add_argument("--status", choices=["open", "claimed", "done", "all"], default="open")
     p_list.add_argument("--top", type=int, default=20)
     p_list.add_argument("--offline", action="store_true")

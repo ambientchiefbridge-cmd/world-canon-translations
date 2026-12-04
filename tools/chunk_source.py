@@ -81,6 +81,24 @@ CHAPTER_PATTERNS = [
 _CJK_HAN_RE = re.compile(r"[\u4e00-\u9fff\u3400-\u4dbf]")
 _JA_CHAR_RE = re.compile(r"[\u3040-\u309f\u30a0-\u30ff\u4e00-\u9fff]")
 _WORD_RE = re.compile(r"\S+")
+_EN_PROSE_STOPWORDS = {
+    "the", "and", "of", "to", "in", "is", "that", "it", "was", "for", "with",
+    "his", "her", "they", "which", "from", "this", "have", "were", "their", "but",
+}
+
+
+def looks_predominantly_english(text: str, lang: str) -> bool:
+    """Detect non-English catalog rows whose actual text is predominantly English."""
+    primary = (lang or "").split(";")[0].strip().lower()
+    if primary == "en":
+        return False
+    for sample in (text[:25000], text[-25000:]):
+        tokens = [t.lower() for t in re.findall(r"[A-Za-z]+", sample)]
+        if len(tokens) >= 120:
+            hits = sum(1 for t in tokens if t in _EN_PROSE_STOPWORDS)
+            if (hits / len(tokens)) > 0.16:
+                return True
+    return False
 
 
 def decode_source_bytes(raw_bytes: bytes) -> str:
