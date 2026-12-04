@@ -1,0 +1,62 @@
+import math
+import sys
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "tools"))
+
+from scoring import WEIGHTS, rank_books, score_book
+
+
+class TestScoring(unittest.TestCase):
+    def test_weights_sum_to_one(self):
+        self.assertTrue(math.isclose(sum(WEIGHTS.values()), 1.0, rel_tol=1e-9))
+
+    def test_untranslated_hungarian_beats_modern_french(self):
+        hu_book = {
+            "book_id": "pg-1-hu",
+            "language": "hu",
+            "english_availability": "none_known",
+            "genre": "philosophy",
+            "canonical_tier": 3,
+            "author_sitelinks": 40,
+            "en_equiv_words": 28000,
+            "text_quality_score": 96.0,
+        }
+        fr_book = {
+            "book_id": "pg-2-fr",
+            "language": "fr",
+            "english_availability": "modern_available",
+            "genre": "genre_fiction",
+            "canonical_tier": 1,
+            "author_sitelinks": 40,
+            "en_equiv_words": 28000,
+            "text_quality_score": 96.0,
+        }
+        ranked = rank_books([fr_book, hu_book])
+        self.assertEqual(ranked[0]["book_id"], "pg-1-hu")
+        self.assertEqual(ranked[0]["rank"], 1)
+        self.assertEqual(ranked[1]["rank"], 2)
+        self.assertGreater(ranked[0]["importance_score"], ranked[1]["importance_score"])
+
+    def test_score_bounds(self):
+        s = score_book(
+            {
+                "book_id": "x",
+                "language": "fi",
+                "english_availability": "none_known",
+                "genre": "science",
+                "canonical_tier": 3,
+                "author_sitelinks": 100,
+                "work_sitelinks": 50,
+                "en_equiv_words": 30000,
+                "text_quality_score": 100.0,
+            }
+        )
+        self.assertGreaterEqual(s["importance_score"], 0.0)
+        self.assertLessEqual(s["importance_score"], 100.0)
+
+
+if __name__ == "__main__":
+    unittest.main()

@@ -1,0 +1,61 @@
+name: Reap Stale Claims
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  issues: write
+  pull-requests: read
+
+jobs:
+  reap:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Close claims inactive for more than 48 hours
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+        run: |
+          python3 - <<'PY'
+          import json, os, re, subprocess
+          from datetime import datetime, timedelta, timezone
+
+          repo = os.environ["REPO"]
+          cutoff = datetime.now(timezone.utc) - timedelta(hours=48)
+
+          issues = json.loads(subprocess.check_output(
+              ["gh", "issue", "list", "--repo", repo, "--state", "open", "--label", "claimed", "--limit", "200", "--json", "number,title,updatedAt"],
+              text=True,
+          ))
+          prs = json.loads(subprocess.check_output(
+              ["gh", "pr", "list", "--repo", repo, "--state", "open", "--limit", "200", "--json", "number,files"],
+              text=True,
+          ))
+          pr_books = set()
+          for pr in prs:
+              for f in pr.get("files") or []:
+                  m = re.match(r"^translations/([a-z0-9-]+)/", f.get("path", ""))
+                  if m:
+                      pr_books.add(m.group(1))
+
+          for iss in issues:
+              m = re.search(r"\[CLAIM\]\s+([a-z0-9-]+)", iss.get("title", ""))
+              if not m:
+                  continue
+              book_id = m.group(1)
+              if book_id in pr_books:
+                  continue
+              updated = datetime.fromisoformat(iss["updatedAt"].replace("Z", "+00:00"))
+              if updated < cutoff:
+                  subprocess.run(
+                      ["gh", "issue", "close", str(iss["number"]), "--repo", repo, "--comment", "Lease expired after 48 hours of inactivity; returning book to open pool."],
+                      check=False,
+                  )
+                  print(f"Reaped stale claim #{iss['number']} ({book_id})")
+          PY

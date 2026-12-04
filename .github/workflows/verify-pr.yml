@@ -1,0 +1,54 @@
+name: Verify Translation PR
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Check scope and verify translation bundle
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          python3 - <<'PY'
+          import os, re, subprocess, sys
+
+          changed = subprocess.check_output(
+              ["git", "diff", "--name-only", f"{os.environ['BASE_SHA']}...{os.environ['HEAD_SHA']}"],
+              text=True,
+          ).splitlines()
+          changed = [c.strip() for c in changed if c.strip()]
+          if not changed:
+              print("REJECTED: empty diff")
+              sys.exit(1)
+
+          book_ids = set()
+          for path in changed:
+              m = re.match(r"^translations/([a-z0-9-]+)/(translation\.md|glossary\.json|translator_notes\.md|manifest\.json)$", path)
+              if not m:
+                  print(f"REJECTED: disallowed path in PR: {path}")
+                  sys.exit(1)
+              book_ids.add(m.group(1))
+
+          if len(book_ids) != 1:
+              print(f"REJECTED: PR must touch exactly one book_id folder, got: {sorted(book_ids)}")
+              sys.exit(1)
+
+          book_id = next(iter(book_ids))
+          rc = subprocess.call(["python3", "tools/verify_translation.py", book_id, "--changed-files", *changed])
+          sys.exit(rc)
+          PY

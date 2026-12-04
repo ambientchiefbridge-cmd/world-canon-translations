@@ -1,0 +1,117 @@
+name: Auto-Merge Verified Translation
+
+on:
+  workflow_run:
+    workflows: ["Verify Translation PR"]
+    types: [completed]
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+
+jobs:
+  authoritative-judge:
+    if: ${{ github.event.workflow_run.event == 'pull_request' && github.event.workflow_run.conclusion == 'success' }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Judge PR files on base main and auto-merge if ACCEPTED
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          RUN_ID: ${{ github.event.workflow_run.id }}
+          REPO: ${{ github.repository }}
+        run: |
+          python3 - <<'PY'
+          import base64, json, os, re, subprocess, sys, urllib.request
+          from pathlib import Path
+
+          repo = os.environ["REPO"]
+          run_id = os.environ["RUN_ID"]
+
+          run_json = json.loads(subprocess.check_output(["gh", "api", f"repos/{repo}/actions/runs/{run_id}"], text=True))
+          prs = run_json.get("pull_requests") or []
+          if not prs:
+              print("No pull_request attached to workflow_run; exiting.")
+              sys.exit(0)
+
+          pr_num = prs[0]["number"]
+          pr = json.loads(subprocess.check_output(["gh", "api", f"repos/{repo}/pulls/{pr_num}"], text=True))
+          if pr.get("state") != "open":
+              print(f"PR #{pr_num} is already {pr.get('state')}; skipping.")
+              sys.exit(0)
+
+          head_sha = pr["head"]["sha"]
+          files = json.loads(subprocess.check_output(["gh", "api", f"repos/{repo}/pulls/{pr_num}/files?per_page=100"], text=True))
+          paths = [f["filename"] for f in files]
+
+          book_ids = set()
+          for p in paths:
+              m = re.match(r"^translations/([a-z0-9-]+)/(translation\.md|glossary\.json|translator_notes\.md|manifest\.json)$", p)
+              if not m:
+                  msg = f"REJECTED: PR touches disallowed path `{p}`"
+                  subprocess.run(["gh", "pr", "comment", str(pr_num), "--repo", repo, "--body", msg], check=False)
+                  sys.exit(1)
+              book_ids.add(m.group(1))
+
+          if len(book_ids) != 1 or len(paths) != 4:
+              msg = f"REJECTED: PR must contain exactly the 4 bundle files for one book_id (got {len(paths)} files)"
+              subprocess.run(["gh", "pr", "comment", str(pr_num), "--repo", repo, "--body", msg], check=False)
+              sys.exit(1)
+
+          book_id = next(iter(book_ids))
+          dest_dir = Path("translations") / book_id
+          dest_dir.mkdir(parents=True, exist_ok=True)
+
+          # Download raw file contents directly from PR head SHA (never run PR code)
+          for f in files:
+              raw_url = f["raw_url"]
+              req = urllib.request.Request(raw_url, headers={"Authorization": f"Bearer {os.environ['GH_TOKEN']}"})
+              data = urllib.request.urlopen(req, timeout=30).read()
+              Path(f["filename"]).write_bytes(data)
+
+          proc = subprocess.run(
+              ["python3", "tools/verify_translation.py", book_id, "--changed-files", *paths],
+              text=True,
+              capture_output=True,
+          )
+          verdict = (proc.stdout + proc.stderr).strip()
+          subprocess.run(["gh", "pr", "comment", str(pr_num), "--repo", repo, "--body", f"```\n{verdict}\n```"], check=False)
+
+          if proc.returncode != 0:
+              subprocess.run(["gh", "pr", "edit", str(pr_num), "--repo", repo, "--add-label", "rejected"], check=False)
+              sys.exit(1)
+
+          subprocess.run(["gh", "pr", "edit", str(pr_num), "--repo", repo, "--add-label", "verified"], check=False)
+          subprocess.run(["gh", "pr", "merge", str(pr_num), "--repo", repo, "--squash", "--delete-branch"], check=True)
+
+          # Close any matching open [CLAIM] issue
+          issues = json.loads(subprocess.check_output(
+              ["gh", "issue", "list", "--repo", repo, "--state", "open", "--label", "claimed", "--limit", "100", "--json", "number,title"],
+              text=True,
+          ))
+          for iss in issues:
+              if f"[CLAIM] {book_id}" in iss.get("title", ""):
+                  subprocess.run(
+                      ["gh", "issue", "close", str(iss["number"]), "--repo", repo, "--comment", f"Completed and merged in PR #{pr_num}."],
+                      check=False,
+                  )
+
+          # Pull merged main and update CATALOG.md + LEADERBOARD.md
+          subprocess.run(["git", "pull", "--ff-only", "origin", "main"], check=True)
+          subprocess.run(["python3", "tools/render_tables.py", "--repo", repo, "--live"], check=True)
+          diff = subprocess.check_output(["git", "status", "--porcelain", "CATALOG.md", "LEADERBOARD.md"], text=True).strip()
+          if diff:
+              subprocess.run(["git", "config", "user.name", "github-actions[bot]"], check=True)
+              subprocess.run(["git", "config", "user.email", "41898282+github-actions[bot]@users.noreply.github.com"], check=True)
+              subprocess.run(["git", "add", "CATALOG.md", "LEADERBOARD.md"], check=True)
+              subprocess.run(["git", "commit", "-m", f"Update catalog and leaderboard for {book_id} [skip ci]"], check=True)
+              subprocess.run(["git", "push", "origin", "main"], check=True)
+          PY
