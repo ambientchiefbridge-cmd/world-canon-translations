@@ -35,7 +35,7 @@ BAD_PATTERNS = (
     "phrasebook", "vocabulary", "bibliograph", "almanac", "periodical", "magazine",
     "journal of ", "index to ", "bible", "new testament", "old testament",
     "catechism", "hymnal", "psalm", "stories from ", "termini medici",
-    "selections and adaptations", "being selections", "volume 0",
+    "selections and adaptations", "being selections", "volume 0", "-- readers",
 )
 
 _EN_CHECK_STOPWORDS = {
@@ -47,11 +47,13 @@ _EN_CHECK_STOPWORDS = {
 def _looks_predominantly_english(text: str, lang: str) -> bool:
     if lang == "en":
         return False
-    tokens = [t.lower() for t in re.findall(r"[A-Za-z]+", text[:25000])]
-    if len(tokens) < 120:
-        return False
-    hits = sum(1 for t in tokens if t in _EN_CHECK_STOPWORDS)
-    return (hits / len(tokens)) > 0.16
+    for sample in (text[:25000], text[-25000:]):
+        tokens = [t.lower() for t in re.findall(r"[A-Za-z]+", sample)]
+        if len(tokens) >= 120:
+            hits = sum(1 for t in tokens if t in _EN_CHECK_STOPWORDS)
+            if (hits / len(tokens)) > 0.16:
+                return True
+    return False
 
 
 def _slugify(text: str, max_len: int = 34, fallback: str = "") -> str:
