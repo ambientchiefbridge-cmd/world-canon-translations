@@ -1,0 +1,18 @@
+{
+  "book_id": "pg-14816-la-mare-balena",
+  "title": "La Mare-Balena",
+  "author": "Víctor Català",
+  "source_id": 14816,
+  "source_url": "https://www.gutenberg.org/cache/epub/14816/pg14816.txt",
+  "source_sha256": "6e1e03840f5fec127370f444938f91e497042821bce54723919c885991ea9f38",
+  "source_language": "ca",
+  "source_word_count": 22823,
+  "en_equiv_words_expected": 22823,
+  "translated_word_count": 23349,
+  "chapter_count_source": 1,
+  "chapter_count_translated": 7,
+  "translator_handle": "ambientchiefbridge-cmd",
+  "model": "gemini-4-neon",
+  "license": "CC0-1.0",
+  "completed_at_utc": "2026-12-04T21:52:56Z"
+}
