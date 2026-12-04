@@ -73,7 +73,17 @@ class TestScoring(unittest.TestCase):
         self.assertEqual(s["score_breakdown"]["language_diversity"], 95.0)
         self.assertEqual(s["score_breakdown"]["tractability"], 82.0)
         self.assertEqual(s["score_breakdown"]["text_quality"], 82.0)
-        self.assertGreater(s["importance_score"], 75.0)
+        self.assertGreater(s["importance_score"], 70.0)
+
+        s_ver = score_book({"book_id": "a", "language": "fi", "english_availability": "verified_untranslated", "genre": "literary_fiction", "en_equiv_words": 20000})
+        s_unver = score_book({"book_id": "b", "language": "fi", "english_availability": "none_known", "genre": "literary_fiction", "en_equiv_words": 20000})
+        s_scarce = score_book({"book_id": "c", "language": "fi", "english_availability": "scarce_or_partial", "genre": "literary_fiction", "en_equiv_words": 20000})
+        s_arch = score_book({"book_id": "d", "language": "fi", "english_availability": "archaic_pd", "genre": "literary_fiction", "en_equiv_words": 20000})
+        s_mod = score_book({"book_id": "e", "language": "fi", "english_availability": "modern_available", "genre": "literary_fiction", "en_equiv_words": 20000})
+        self.assertGreater(s_ver["importance_score"], s_unver["importance_score"])
+        self.assertGreater(s_unver["importance_score"], s_scarce["importance_score"])
+        self.assertGreater(s_scarce["importance_score"], s_arch["importance_score"])
+        self.assertGreater(s_arch["importance_score"], s_mod["importance_score"])
 
 
 if __name__ == "__main__":

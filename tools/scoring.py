@@ -16,10 +16,11 @@ WEIGHTS = {
 }
 
 GAP_SCORES = {
-    "none_known": 100.0,
-    "scarce_or_partial": 75.0,
-    "archaic_pd": 45.0,
-    "modern_available": 15.0,
+    "verified_untranslated": 100.0,
+    "none_known": 82.0,
+    "scarce_or_partial": 62.0,
+    "archaic_pd": 38.0,
+    "modern_available": 10.0,
 }
 
 GENRE_SCORES = {

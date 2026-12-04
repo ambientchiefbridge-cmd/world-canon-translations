@@ -79,7 +79,8 @@ def load_completed_manifests(repo_root: Path) -> dict[str, dict[str, Any]]:
 
 def _fmt_row(b: dict[str, Any], status: str, trans_cell: str) -> str:
     gap_labels = {
-        "none_known": "Untranslated",
+        "verified_untranslated": "Verified Untranslated",
+        "none_known": "Unverified",
         "scarce_or_partial": "Scarce/Partial",
         "archaic_pd": "Archaic PD",
         "modern_available": "Modern exists",
@@ -102,6 +103,9 @@ def render_catalog_md(
 ) -> str:
     lang_stats: dict[str, dict[str, int]] = defaultdict(lambda: {"total": 0, "untranslated": 0, "scarce": 0, "done": 0})
     tier1_count = 0
+    audited_count = 0
+    verified_untrans_count = 0
+    downgraded_count = 0
     done_rows: list[tuple[dict[str, Any], str, str]] = []
     active_rows: list[tuple[dict[str, Any], str, str]] = []
     open_rows: list[tuple[dict[str, Any], str, str]] = []
@@ -110,10 +114,16 @@ def render_catalog_md(
         lang = str(b.get("language", "?")).split(";")[0]
         lang_stats[lang]["total"] += 1
         avail = str(b.get("english_availability", ""))
-        if avail == "none_known":
+        if avail in ("verified_untranslated", "none_known"):
             lang_stats[lang]["untranslated"] += 1
         elif avail == "scarce_or_partial":
             lang_stats[lang]["scarce"] += 1
+        if b.get("english_audit_summary"):
+            audited_count += 1
+            if avail == "verified_untranslated":
+                verified_untrans_count += 1
+            elif avail in ("modern_available", "archaic_pd", "scarce_or_partial"):
+                downgraded_count += 1
         if b.get("source_sha256"):
             tier1_count += 1
 
@@ -132,7 +142,7 @@ def render_catalog_md(
     lines = [
         "# World Canon Translation Catalog",
         "",
-        f"Updated: {now_utc} | Total works: **{len(books):,}** ({tier1_count:,} pre-verified Tier-1, {len(books) - tier1_count:,} lazy-verified backlog) | Languages: **{len(lang_stats)}** | Open: **{len(open_rows):,}** | Claimed/In Review: **{len(active_rows)}** | Completed: **{len(done_rows)}**",
+        f"Updated: {now_utc} | Total works: **{len(books):,}** ({tier1_count:,} pre-verified Tier-1, {len(books) - tier1_count:,} lazy-verified backlog) | Audited vs English catalogs: **{audited_count:,}** (**{verified_untrans_count:,}** verified untranslated, **{downgraded_count:,}** with English editions found) | Languages: **{len(lang_stats)}** | Open: **{len(open_rows):,}** | Claimed/In Review: **{len(active_rows)}** | Completed: **{len(done_rows)}**",
         "",
         "Scores combine six weighted factors (`0-100`): Translation Gap (`30%`), Cultural Significance (`25%`), Intellectual Value (`15%`), Language Diversity (`10%`), Text Quality (`10%`), and Tractability (`10%`). See [docs/RANKING_METHODOLOGY.md](docs/RANKING_METHODOLOGY.md).",
         "",
@@ -146,7 +156,7 @@ def render_catalog_md(
         "",
         "## Language Breakdown",
         "",
-        "| Language | Total Works | Untranslated (`none_known`) | Scarce/Partial | Completed |",
+        "| Language | Total Works | Open Untranslated / Unverified | Scarce/Partial | Completed |",
         "|---|---:|---:|---:|---:|",
     ]
 

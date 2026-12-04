@@ -32,6 +32,7 @@ from chunk_source import (  # noqa: E402
     write_chunks,
 )
 from verify_translation import ALLOWED_FILENAMES, verify_submission  # noqa: E402
+from verify_translation_gap import audit_one_book, load_english_pg_index  # noqa: E402
 
 UPSTREAM_REPO = os.environ.get("WORLD_CANON_UPSTREAM", "ambientchiefbridge-cmd/world-canon-translations")
 STATE_DIR = ROOT / ".desk"
@@ -286,6 +287,15 @@ def cmd_next(args: argparse.Namespace) -> int:
     actual_sha = ""
     counts: dict[str, int] = {}
 
+    live_gap_cache_path = STATE_DIR / "live_gap_cache.json"
+    live_gap_cache: dict[str, Any] = {}
+    if live_gap_cache_path.is_file():
+        try:
+            live_gap_cache = json.loads(live_gap_cache_path.read_text(encoding="utf-8"))
+        except Exception:
+            live_gap_cache = {}
+    en_pg_idx = None
+
     for cand in candidates:
         bid = cand["book_id"]
         if bid in done:
@@ -294,6 +304,33 @@ def cmd_next(args: argparse.Namespace) -> int:
         if not args.no_claim and (bid in claims or bid in open_prs):
             print(f"Book {bid} is already claimed or in review.", file=sys.stderr)
             return 1
+
+        if not args.skip_gap_check and cand.get("english_availability") != "verified_untranslated" and not cand.get("english_audit_summary"):
+            cached_gap = live_gap_cache.get(bid)
+            if not cached_gap:
+                if en_pg_idx is None:
+                    en_pg_idx = load_english_pg_index(STATE_DIR / "pg_catalog.csv.gz")
+                print(f"Checking English catalogs before claiming {bid}...")
+                try:
+                    cached_gap = audit_one_book(cand, en_pg_idx=en_pg_idx)
+                    live_gap_cache[bid] = cached_gap
+                    live_gap_cache_path.write_text(
+                        json.dumps(live_gap_cache, indent=2, ensure_ascii=False) + "\n",
+                        encoding="utf-8",
+                        newline="\n",
+                    )
+                except Exception:
+                    cached_gap = None
+            if cached_gap and cached_gap.get("english_availability") in ("modern_available", "archaic_pd"):
+                m0 = (cached_gap.get("matches") or [{}])[0]
+                print(
+                    f"Skipping {bid}: existing English edition found ({cached_gap['english_availability']} — "
+                    f"{m0.get('source')}: {m0.get('title')} [{m0.get('year')}])",
+                    file=sys.stderr,
+                )
+                if args.id:
+                    return 1
+                continue
 
         if not args.no_claim:
             num, url = _create_claim_issue(cand, handle, model)
@@ -598,6 +635,7 @@ def build_parser() -> argparse.ArgumentParser:
     p_next.add_argument("--id", default=None, help="Claim a specific book_id")
     p_next.add_argument("--model", default=None, help="Model name recorded in claim and manifest")
     p_next.add_argument("--no-claim", action="store_true", help="Download/chunk locally without opening a GitHub claim issue")
+    p_next.add_argument("--skip-gap-check", action="store_true", help="Skip live Open Library/Wikipedia check on unaudited books")
 
     p_show = sub.add_parser("show", help="Show local checkout metadata")
     p_show.add_argument("book_id")

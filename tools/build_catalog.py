@@ -473,6 +473,33 @@ def build_catalog(limit_extra: bool = True, skip_wikidata: bool = False) -> dict
             }
         )
 
+    audit_path = ROOT / "catalog" / "english_audit.json"
+    if audit_path.is_file():
+        audits = json.loads(audit_path.read_text(encoding="utf-8")).get("audits", {})
+        for b in books:
+            a = audits.get(b["book_id"])
+            if not a:
+                continue
+            st = a.get("english_availability")
+            matches = a.get("matches") or []
+            if st in ("modern_available", "archaic_pd", "scarce_or_partial"):
+                b["english_availability"] = st
+                if matches:
+                    m0 = matches[0]
+                    b["availability_note"] = f"Audit found English edition ({m0.get('source')}: {m0.get('title')} [{m0.get('year')}])."
+            elif st == "verified_untranslated" and b.get("english_availability") == "none_known":
+                b["english_availability"] = "verified_untranslated"
+                b["availability_note"] = "Checked Open Library, English Wikipedia, English Wikisource, and English PG: no English translation found."
+            summary: dict[str, Any] = {
+                "audited_at_utc": a.get("audited_at_utc"),
+                "status": st,
+                "matches_count": len(matches),
+            }
+            if matches:
+                m0 = matches[0]
+                summary["first_match"] = f"{m0.get('source')}: {m0.get('title')} ({m0.get('year')})"
+            b["english_audit_summary"] = summary
+
     ranked = rank_books(books)
     verified_cnt = sum(1 for b in ranked if b.get("source_verified"))
     header = {

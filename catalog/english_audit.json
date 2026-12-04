@@ -1,0 +1,4293 @@
+{
+  "schema_version": 1,
+  "updated_at_utc": "2026-12-04T22:56:17Z",
+  "total_audited": 262,
+  "audits": {
+    "pg-10480-kauppa-lopo": {
+      "book_id": "pg-10480-kauppa-lopo",
+      "title": "Kauppa-Lopo",
+      "author": "Minna Canth",
+      "language": "fi",
+      "audited_at_utc": "2026-12-04T22:42:44Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-51045-ephemerides-barometricae-mutinense": {
+      "book_id": "pg-51045-ephemerides-barometricae-mutinense",
+      "title": "Ephemerides Barometricae Mutinenses (anni M.DC.XCIV) Cum Disquisitione Causae ascensus ac descensus Mercurii in Torricelliana fistula iuxta diversum Aeris statum",
+      "author": "Bernardino Ramazzini",
+      "language": "la",
+      "audited_at_utc": "2026-12-04T22:42:44Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-14816-la-mare-balena": {
+      "book_id": "pg-14816-la-mare-balena",
+      "title": "La Mare-Balena",
+      "author": "Víctor Català",
+      "language": "ca",
+      "audited_at_utc": "2026-12-04T22:42:44Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-13445-suomalaisia-kirjailijoita": {
+      "book_id": "pg-13445-suomalaisia-kirjailijoita",
+      "title": "Suomalaisia kirjailijoita",
+      "author": "Eino Leino",
+      "language": "fi",
+      "audited_at_utc": "2026-12-04T22:42:46Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-10492-agnes": {
+      "book_id": "pg-10492-agnes",
+      "title": "Agnes",
+      "author": "Minna Canth",
+      "language": "fi",
+      "audited_at_utc": "2026-12-04T22:42:53Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-45966-eurico-o-presbytero": {
+      "book_id": "pg-45966-eurico-o-presbytero",
+      "title": "Eurico, o presbytero",
+      "author": "Alexandre Herculano",
+      "language": "pt",
+      "audited_at_utc": "2026-12-04T22:42:53Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-23796-de-geschiedenis-van-woutertje-piet": {
+      "book_id": "pg-23796-de-geschiedenis-van-woutertje-piet",
+      "title": "De Geschiedenis van Woutertje Pieterse, Deel 1 Uit de 'ideen' verzameld",
+      "author": "Multatuli",
+      "language": "nl",
+      "audited_at_utc": "2026-12-04T22:42:55Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-13264-zalacain-el-aventurero-historia-de": {
+      "book_id": "pg-13264-zalacain-el-aventurero-historia-de",
+      "title": "Zalacaín El Aventurero (Historia de las buenas andanzas y fortunas de Martín Zalacaín el Aventurero)",
+      "author": "Pío Baroja",
+      "language": "es",
+      "audited_at_utc": "2026-12-04T22:43:03Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-63585-a-bazini-zsidok-regeny": {
+      "book_id": "pg-63585-a-bazini-zsidok-regeny",
+      "title": "A bazini zsidók: Regény",
+      "author": "Lajos Biró",
+      "language": "hu",
+      "audited_at_utc": "2026-12-04T22:43:04Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-17927-a-queda-d-um-anjo-romance": {
+      "book_id": "pg-17927-a-queda-d-um-anjo-romance",
+      "title": "A Queda d'um Anjo: Romance",
+      "author": "Camilo Castelo Branco",
+      "language": "pt",
+      "audited_at_utc": "2026-12-04T22:43:07Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-50365-los-raros-obras-completas-vol-vi": {
+      "book_id": "pg-50365-los-raros-obras-completas-vol-vi",
+      "title": "Los Raros Obras Completas Vol. VI",
+      "author": "Rubén Darío",
+      "language": "es",
+      "audited_at_utc": "2026-12-04T22:43:07Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-51624-dallo-stelvio-al-mare": {
+      "book_id": "pg-51624-dallo-stelvio-al-mare",
+      "title": "Dallo Stelvio al mare",
+      "author": "Massimo Bontempelli",
+      "language": "it",
+      "audited_at_utc": "2026-12-04T22:43:16Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-65444-die-beiden-freundinnen-und-ihr-gif": {
+      "book_id": "pg-65444-die-beiden-freundinnen-und-ihr-gif",
+      "title": "Die beiden Freundinnen und ihr Giftmord",
+      "author": "Alfred Döblin",
+      "language": "de",
+      "audited_at_utc": "2026-12-04T22:43:16Z",
+      "english_availability": "modern_available",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [
+        "Two Women and a Poisoning"
+      ],
+      "matches": [
+        {
+          "source": "openlibrary",
+          "title": "Two Women and a Poisoning",
+          "year": 2021,
+          "publisher": "Text Publishing Company",
+          "work_key": "/works/OL1434694W",
+          "edition_key": "/books/OL34137695M"
+        },
+        {
+          "source": "openlibrary",
+          "title": "Two Women and a Poisoning",
+          "year": 2021,
+          "publisher": "Text Publishing Company",
+          "work_key": "/works/OL1434694W",
+          "edition_key": "/books/OL33805775M"
+        }
+      ]
+    },
+    "pg-22123-zum-wilden-mann": {
+      "book_id": "pg-22123-zum-wilden-mann",
+      "title": "Zum wilden Mann",
+      "author": "Wilhelm Raabe",
+      "language": "de",
+      "audited_at_utc": "2026-12-04T22:43:18Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-52857-tierras-solares-obras-completas-vo": {
+      "book_id": "pg-52857-tierras-solares-obras-completas-vo",
+      "title": "Tierras Solares Obras Completas Vol. III",
+      "author": "Rubén Darío",
+      "language": "es",
+      "audited_at_utc": "2026-12-04T22:43:18Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-38937-sertum-anglicum-seu-plantae-rarior": {
+      "book_id": "pg-38937-sertum-anglicum-seu-plantae-rarior",
+      "title": "Sertum Anglicum, seu, Plantae Rariores quae in Hortis Juxta Londinum Imprimis in Horto Regio Kewensi excoluntur, ab anno 1786 ad annum 1787 observata",
+      "author": "Charles Louis L'Héritier de Brutelle",
+      "language": "la",
+      "audited_at_utc": "2026-12-04T22:43:25Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-61757-tunderkert-szepasszonyok-hosszu-fa": {
+      "book_id": "pg-61757-tunderkert-szepasszonyok-hosszu-fa",
+      "title": "Tündérkert: Szépasszonyok hosszú farsangja",
+      "author": "Zsigmond Móricz",
+      "language": "hu",
+      "audited_at_utc": "2026-12-04T22:43:27Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-19433-tortenet-a-logody-utcarol-a-tavasz": {
+      "book_id": "pg-19433-tortenet-a-logody-utcarol-a-tavasz",
+      "title": "Történet A Lógody-utcáról, a tavaszról, a halálról és a messzeségről",
+      "author": "Béla Balázs",
+      "language": "hu",
+      "audited_at_utc": "2026-12-04T22:43:27Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-22504-il-mistero-del-poeta": {
+      "book_id": "pg-22504-il-mistero-del-poeta",
+      "title": "Il mistero del poeta",
+      "author": "Antonio Fogazzaro",
+      "language": "it",
+      "audited_at_utc": "2026-12-04T22:43:29Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [
+        "The Mystery of the Poet"
+      ],
+      "matches": []
+    },
+    "pg-29040-como-e-porque-sou-romancista": {
+      "book_id": "pg-29040-como-e-porque-sou-romancista",
+      "title": "Como e porque sou romancista",
+      "author": "José Martiniano de Alencar",
+      "language": "pt",
+      "audited_at_utc": "2026-12-04T22:43:34Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-14439-lalli-tuomas-piispa-maunu-tavast": {
+      "book_id": "pg-14439-lalli-tuomas-piispa-maunu-tavast",
+      "title": "Lalli; Tuomas piispa; Maunu Tavast",
+      "author": "Eino Leino",
+      "language": "fi",
+      "audited_at_utc": "2026-12-04T22:43:35Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-18744-tuonelan-joutsen-sota-valosta-joha": {
+      "book_id": "pg-18744-tuonelan-joutsen-sota-valosta-joha",
+      "title": "Tuonelan joutsen; Sota valosta; Johan Wilhelm",
+      "author": "Eino Leino",
+      "language": "fi",
+      "audited_at_utc": "2026-12-04T22:43:36Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-52526-kalevala-nayttamolla-ii-sarja-of-3": {
+      "book_id": "pg-52526-kalevala-nayttamolla-ii-sarja-of-3",
+      "title": "Kalevala näyttämöllä: II sarja (of 3)",
+      "author": "Eino Leino",
+      "language": "fi",
+      "audited_at_utc": "2026-12-04T22:43:38Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-15513-suomalaisen-kirjallisuuden-histori": {
+      "book_id": "pg-15513-suomalaisen-kirjallisuuden-histori",
+      "title": "Suomalaisen kirjallisuuden historia",
+      "author": "Eino Leino",
+      "language": "fi",
+      "audited_at_utc": "2026-12-04T22:43:42Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-14438-mesikammen-musti-ahven-ja-kultakal": {
+      "book_id": "pg-14438-mesikammen-musti-ahven-ja-kultakal",
+      "title": "Mesikämmen; Musti; Ahven ja kultakalat",
+      "author": "Eino Leino",
+      "language": "fi",
+      "audited_at_utc": "2026-12-04T22:43:44Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-14440-alla-kasvon-kaikkivallan-mystillin": {
+      "book_id": "pg-14440-alla-kasvon-kaikkivallan-mystillin",
+      "title": "Alla kasvon kaikkivallan: Mystillinen trilogia",
+      "author": "Eino Leino",
+      "language": "fi",
+      "audited_at_utc": "2026-12-04T22:43:45Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-52525-kalevala-nayttamolla-i-sarja-of-3": {
+      "book_id": "pg-52525-kalevala-nayttamolla-i-sarja-of-3",
+      "title": "Kalevala näyttämöllä: I sarja (of 3)",
+      "author": "Eino Leino",
+      "language": "fi",
+      "audited_at_utc": "2026-12-04T22:43:47Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-52527-kalevala-nayttamolla-iii-sarja-of": {
+      "book_id": "pg-52527-kalevala-nayttamolla-iii-sarja-of",
+      "title": "Kalevala näyttämöllä: III sarja (of 3)",
+      "author": "Eino Leino",
+      "language": "fi",
+      "audited_at_utc": "2026-12-04T22:43:51Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-12612-lyhyita-kertomuksia": {
+      "book_id": "pg-12612-lyhyita-kertomuksia",
+      "title": "Lyhyitä kertomuksia",
+      "author": "Minna Canth",
+      "language": "fi",
+      "audited_at_utc": "2026-12-04T22:43:53Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-26559-novelleja-ja-kertomuksia-i": {
+      "book_id": "pg-26559-novelleja-ja-kertomuksia-i",
+      "title": "Novelleja ja kertomuksia I",
+      "author": "Minna Canth",
+      "language": "fi",
+      "audited_at_utc": "2026-12-04T22:43:56Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-11296-tyomiehen-vaimo": {
+      "book_id": "pg-11296-tyomiehen-vaimo",
+      "title": "Työmiehen vaimo",
+      "author": "Minna Canth",
+      "language": "fi",
+      "audited_at_utc": "2026-12-04T22:43:58Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-12804-pankkiherroja": {
+      "book_id": "pg-12804-pankkiherroja",
+      "title": "Pankkiherroja",
+      "author": "Eino Leino",
+      "language": "fi",
+      "audited_at_utc": "2026-12-04T22:44:02Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-29417-d-antonio-alves-martins-bispo-de-v": {
+      "book_id": "pg-29417-d-antonio-alves-martins-bispo-de-v",
+      "title": "D. Antonio Alves Martins: bispo de Vizeu: esboço biographico",
+      "author": "Camilo Castelo Branco",
+      "language": "pt",
+      "audited_at_utc": "2026-12-04T22:44:02Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-14336-paavo-kontio": {
+      "book_id": "pg-14336-paavo-kontio",
+      "title": "Paavo Kontio",
+      "author": "Eino Leino",
+      "language": "fi",
+      "audited_at_utc": "2026-12-04T22:44:05Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-14337-jaana-ronty": {
+      "book_id": "pg-14337-jaana-ronty",
+      "title": "Jaana Rönty",
+      "author": "Eino Leino",
+      "language": "fi",
+      "audited_at_utc": "2026-12-04T22:44:06Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-14385-tyon-orja": {
+      "book_id": "pg-14385-tyon-orja",
+      "title": "Työn orja",
+      "author": "Eino Leino",
+      "language": "fi",
+      "audited_at_utc": "2026-12-04T22:44:13Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-14387-onnen-orja": {
+      "book_id": "pg-14387-onnen-orja",
+      "title": "Onnen orja",
+      "author": "Eino Leino",
+      "language": "fi",
+      "audited_at_utc": "2026-12-04T22:44:14Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-14386-rahan-orja": {
+      "book_id": "pg-14386-rahan-orja",
+      "title": "Rahan orja",
+      "author": "Eino Leino",
+      "language": "fi",
+      "audited_at_utc": "2026-12-04T22:44:14Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-14388-naisen-orja": {
+      "book_id": "pg-14388-naisen-orja",
+      "title": "Naisen orja",
+      "author": "Eino Leino",
+      "language": "fi",
+      "audited_at_utc": "2026-12-04T22:44:15Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-63732-elina-murroskauden-kertomus": {
+      "book_id": "pg-63732-elina-murroskauden-kertomus",
+      "title": "Elina: Murroskauden kertomus",
+      "author": "Eino Leino",
+      "language": "fi",
+      "audited_at_utc": "2026-12-04T22:44:22Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-72690-kaunosielu": {
+      "book_id": "pg-72690-kaunosielu",
+      "title": "Kaunosielu",
+      "author": "Eino Leino",
+      "language": "fi",
+      "audited_at_utc": "2026-12-04T22:44:22Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-76292-paivaperhoja": {
+      "book_id": "pg-76292-paivaperhoja",
+      "title": "Päiväperhoja",
+      "author": "Eino Leino",
+      "language": "fi",
+      "audited_at_utc": "2026-12-04T22:44:23Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-17219-la-creacio-d-eva-i-altres-contes": {
+      "book_id": "pg-17219-la-creacio-d-eva-i-altres-contes",
+      "title": "La creació d'Eva i altres contes",
+      "author": "Josep Carner",
+      "language": "ca",
+      "audited_at_utc": "2026-12-04T22:44:28Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-11295-lehtori-hellmanin-vaimo": {
+      "book_id": "pg-11295-lehtori-hellmanin-vaimo",
+      "title": "Lehtori Hellmanin vaimo",
+      "author": "Minna Canth",
+      "language": "fi",
+      "audited_at_utc": "2026-12-04T22:44:31Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-13976-koyhaa-kansaa-salakari": {
+      "book_id": "pg-13976-koyhaa-kansaa-salakari",
+      "title": "Köyhää kansaa; Salakari",
+      "author": "Minna Canth",
+      "language": "fi",
+      "audited_at_utc": "2026-12-04T22:44:31Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-13140-hanna": {
+      "book_id": "pg-13140-hanna",
+      "title": "Hanna",
+      "author": "Minna Canth",
+      "language": "fi",
+      "audited_at_utc": "2026-12-04T22:44:33Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-13164-murtovarkaus-roinilan-talossa": {
+      "book_id": "pg-13164-murtovarkaus-roinilan-talossa",
+      "title": "Murtovarkaus; Roinilan talossa",
+      "author": "Minna Canth",
+      "language": "fi",
+      "audited_at_utc": "2026-12-04T22:44:40Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-13165-papin-perhe-han-on-sysmasta-spirit": {
+      "book_id": "pg-13165-papin-perhe-han-on-sysmasta-spirit",
+      "title": "Papin perhe; Hän on Sysmästä; Spiritistinen istunto",
+      "author": "Minna Canth",
+      "language": "fi",
+      "audited_at_utc": "2026-12-04T22:44:40Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-24116-diamantstad": {
+      "book_id": "pg-24116-diamantstad",
+      "title": "Diamantstad",
+      "author": "Herman Heijermans",
+      "language": "nl",
+      "audited_at_utc": "2026-12-04T22:44:41Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-13173-anna-liisa-kotoa-pois": {
+      "book_id": "pg-13173-anna-liisa-kotoa-pois",
+      "title": "Anna Liisa; Kotoa pois",
+      "author": "Minna Canth",
+      "language": "fi",
+      "audited_at_utc": "2026-12-04T22:44:42Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-13174-sylvi-kovan-onnen-lapsia": {
+      "book_id": "pg-13174-sylvi-kovan-onnen-lapsia",
+      "title": "Sylvi; Kovan onnen lapsia",
+      "author": "Minna Canth",
+      "language": "fi",
+      "audited_at_utc": "2026-12-04T22:44:48Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-74073-verben-vasban": {
+      "book_id": "pg-74073-verben-vasban",
+      "title": "Vérben, vasban",
+      "author": "Zsigmond Móricz",
+      "language": "hu",
+      "audited_at_utc": "2026-12-04T22:44:49Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-78760-nuori-nainen": {
+      "book_id": "pg-78760-nuori-nainen",
+      "title": "Nuori nainen",
+      "author": "Eino Leino",
+      "language": "fi",
+      "audited_at_utc": "2026-12-04T22:44:50Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-78516-karjalan-kuningas": {
+      "book_id": "pg-78516-karjalan-kuningas",
+      "title": "Karjalan kuningas",
+      "author": "Eino Leino",
+      "language": "fi",
+      "audited_at_utc": "2026-12-04T22:44:51Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-24514-luiz-de-camoes-notas-biograficas-p": {
+      "book_id": "pg-24514-luiz-de-camoes-notas-biograficas-p",
+      "title": "Luiz de Camões: notas biograficas Prefacio da setima edição do Camões de Garrett",
+      "author": "Camilo Castelo Branco",
+      "language": "pt",
+      "audited_at_utc": "2026-12-04T22:44:59Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-67724-o-guarany-romance-brazileiro-vol-1": {
+      "book_id": "pg-67724-o-guarany-romance-brazileiro-vol-1",
+      "title": "O Guarany: romance brazileiro, Vol. 1 (of 2)",
+      "author": "José Martiniano de Alencar",
+      "language": "pt",
+      "audited_at_utc": "2026-12-04T22:45:01Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [
+        "The Guarani"
+      ],
+      "matches": []
+    },
+    "pg-67725-o-guarany-romance-brazileiro-vol-2": {
+      "book_id": "pg-67725-o-guarany-romance-brazileiro-vol-2",
+      "title": "O Guarany: romance brazileiro, Vol. 2 (of 2)",
+      "author": "José Martiniano de Alencar",
+      "language": "pt",
+      "audited_at_utc": "2026-12-04T22:45:02Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [
+        "The Guarani"
+      ],
+      "matches": []
+    },
+    "pg-38496-ubirajara-lenda-tupi": {
+      "book_id": "pg-38496-ubirajara-lenda-tupi",
+      "title": "Ubirajara: Lenda Tupi",
+      "author": "José Martiniano de Alencar",
+      "language": "pt",
+      "audited_at_utc": "2026-12-04T22:45:02Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-48682-i-mattoidi-al-primo-concorso-pel-m": {
+      "book_id": "pg-48682-i-mattoidi-al-primo-concorso-pel-m",
+      "title": "I mattoidi al primo concorso pel monumento in Roma a Vittorio Emanuele",
+      "author": "Carlo Dossi",
+      "language": "it",
+      "audited_at_utc": "2026-12-04T22:45:10Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-53413-prosa-politica-las-republicas-amer": {
+      "book_id": "pg-53413-prosa-politica-las-republicas-amer",
+      "title": "Prosa Política (Las Repúblicas Americanas) Obras Completas Vol. XIII",
+      "author": "Rubén Darío",
+      "language": "es",
+      "audited_at_utc": "2026-12-04T22:45:11Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-26547-blindskar": {
+      "book_id": "pg-26547-blindskar",
+      "title": "Blindskär",
+      "author": "Minna Canth",
+      "language": "sv",
+      "audited_at_utc": "2026-12-04T22:45:11Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-19375-a-senhora-rattazzi": {
+      "book_id": "pg-19375-a-senhora-rattazzi",
+      "title": "A senhora Rattazzi",
+      "author": "Camilo Castelo Branco",
+      "language": "pt",
+      "audited_at_utc": "2026-12-04T22:45:11Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-56047-cabezas-pensadores-y-artistas-poli": {
+      "book_id": "pg-56047-cabezas-pensadores-y-artistas-poli",
+      "title": "Cabezas: Pensadores y Artistas, Políticos Obras Completas Vol. XXII",
+      "author": "Rubén Darío",
+      "language": "es",
+      "audited_at_utc": "2026-12-04T22:45:19Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-62674-sari-biro": {
+      "book_id": "pg-62674-sari-biro",
+      "title": "Sári biró",
+      "author": "Zsigmond Móricz",
+      "language": "hu",
+      "audited_at_utc": "2026-12-04T22:45:20Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-47482-puhtauden-ihanne": {
+      "book_id": "pg-47482-puhtauden-ihanne",
+      "title": "Puhtauden ihanne",
+      "author": "Arvid Järnefelt",
+      "language": "fi",
+      "audited_at_utc": "2026-12-04T22:45:22Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-66841-szerelem-1-kotet": {
+      "book_id": "pg-66841-szerelem-1-kotet",
+      "title": "Szerelem (1. kötet)",
+      "author": "Zsigmond Móricz",
+      "language": "hu",
+      "audited_at_utc": "2026-12-04T22:45:23Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [
+        "Szerelem és hiúság"
+      ],
+      "matches": []
+    },
+    "pg-42465-videki-hirek-es-mas-elbeszelesek": {
+      "book_id": "pg-42465-videki-hirek-es-mas-elbeszelesek",
+      "title": "Vidéki hirek, és más elbeszélések",
+      "author": "Zsigmond Móricz",
+      "language": "hu",
+      "audited_at_utc": "2026-12-04T22:45:28Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-68795-mese-a-zold-fuvon-elbeszelesek": {
+      "book_id": "pg-68795-mese-a-zold-fuvon-elbeszelesek",
+      "title": "Mese a zöld füvön: Elbeszélések",
+      "author": "Zsigmond Móricz",
+      "language": "hu",
+      "audited_at_utc": "2026-12-04T22:45:29Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-70786-het-krajczar": {
+      "book_id": "pg-70786-het-krajczar",
+      "title": "Hét krajczár",
+      "author": "Zsigmond Móricz",
+      "language": "hu",
+      "audited_at_utc": "2026-12-04T22:45:30Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-76118-szegeny-emberek": {
+      "book_id": "pg-76118-szegeny-emberek",
+      "title": "Szegény emberek",
+      "author": "Zsigmond Móricz",
+      "language": "hu",
+      "audited_at_utc": "2026-12-04T22:45:32Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-12339-hendes-hojhed": {
+      "book_id": "pg-12339-hendes-hojhed",
+      "title": "Hendes Højhed",
+      "author": "Herman Bang",
+      "language": "da",
+      "audited_at_utc": "2026-12-04T22:45:37Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-16922-opusculos-por-alexandre-herculano": {
+      "book_id": "pg-16922-opusculos-por-alexandre-herculano",
+      "title": "Opúsculos por Alexandre Herculano - Tomo 02",
+      "author": "Alexandre Herculano",
+      "language": "pt",
+      "audited_at_utc": "2026-12-04T22:45:38Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-17036-opusculos-por-alexandre-herculano": {
+      "book_id": "pg-17036-opusculos-por-alexandre-herculano",
+      "title": "Opúsculos por Alexandre Herculano - Tomo 07",
+      "author": "Alexandre Herculano",
+      "language": "pt",
+      "audited_at_utc": "2026-12-04T22:45:41Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-17005-lendas-e-narrativas-tomo-ii": {
+      "book_id": "pg-17005-lendas-e-narrativas-tomo-ii",
+      "title": "Lendas e Narrativas (Tomo II)",
+      "author": "Alexandre Herculano",
+      "language": "pt",
+      "audited_at_utc": "2026-12-04T22:45:41Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-17177-opusculos-por-alexandre-herculano": {
+      "book_id": "pg-17177-opusculos-por-alexandre-herculano",
+      "title": "Opúsculos por Alexandre Herculano - Tomo 04",
+      "author": "Alexandre Herculano",
+      "language": "pt",
+      "audited_at_utc": "2026-12-04T22:45:46Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-21684-opusculos-por-alexandre-herculano": {
+      "book_id": "pg-21684-opusculos-por-alexandre-herculano",
+      "title": "Opúsculos por Alexandre Herculano - Tomo 08",
+      "author": "Alexandre Herculano",
+      "language": "pt",
+      "audited_at_utc": "2026-12-04T22:45:46Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-30566-opusculos-por-alexandre-herculano": {
+      "book_id": "pg-30566-opusculos-por-alexandre-herculano",
+      "title": "Opúsculos por Alexandre Herculano - Tomo 03",
+      "author": "Alexandre Herculano",
+      "language": "pt",
+      "audited_at_utc": "2026-12-04T22:45:49Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-30801-opusculos-por-alexandre-herculano": {
+      "book_id": "pg-30801-opusculos-por-alexandre-herculano",
+      "title": "Opúsculos por Alexandre Herculano - Tomo 06",
+      "author": "Alexandre Herculano",
+      "language": "pt",
+      "audited_at_utc": "2026-12-04T22:45:50Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-9654-lendas-e-narrativas-tomo-i": {
+      "book_id": "pg-9654-lendas-e-narrativas-tomo-i",
+      "title": "Lendas e Narrativas (Tomo I)",
+      "author": "Alexandre Herculano",
+      "language": "pt",
+      "audited_at_utc": "2026-12-04T22:45:57Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-14861-kivesjarvelaiset-simo-hurtta-belle": {
+      "book_id": "pg-14861-kivesjarvelaiset-simo-hurtta-belle",
+      "title": "Kivesjärveläiset; Simo Hurtta; Bellerophon",
+      "author": "Eino Leino",
+      "language": "fi",
+      "audited_at_utc": "2026-12-04T22:45:59Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-13129-helkavirsia-i-ii": {
+      "book_id": "pg-13129-helkavirsia-i-ii",
+      "title": "Helkavirsiä I-II",
+      "author": "Eino Leino",
+      "language": "fi",
+      "audited_at_utc": "2026-12-04T22:46:01Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [
+        "Whitsongs"
+      ],
+      "matches": []
+    },
+    "pg-75838-berge-meere-und-giganten": {
+      "book_id": "pg-75838-berge-meere-und-giganten",
+      "title": "Berge Meere und Giganten",
+      "author": "Alfred Döblin",
+      "language": "de",
+      "audited_at_utc": "2026-12-04T22:46:04Z",
+      "english_availability": "modern_available",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [
+        "Mountains Oceans Giants"
+      ],
+      "matches": [
+        {
+          "source": "openlibrary",
+          "title": "Mountains Oceans Giants",
+          "year": 2021,
+          "publisher": "Galileo Multimedia, Limited",
+          "work_key": "/works/OL1434692W",
+          "edition_key": "/books/OL36268190M"
+        },
+        {
+          "source": "openlibrary",
+          "title": "Mountains Oceans Giants",
+          "year": 2021,
+          "publisher": "Galileo Multimedia, Limited",
+          "work_key": "/works/OL1434692W",
+          "edition_key": "/books/OL36268197M"
+        },
+        {
+          "source": "openlibrary",
+          "title": "Mountains Oceans Giants",
+          "year": 2020,
+          "publisher": "Galileo Multimedia, Limited",
+          "work_key": "/works/OL1434692W",
+          "edition_key": "/books/OL29466546M"
+        }
+      ]
+    },
+    "pg-76333-runokirja": {
+      "book_id": "pg-76333-runokirja",
+      "title": "Runokirja",
+      "author": "Eino Leino",
+      "language": "fi",
+      "audited_at_utc": "2026-12-04T22:46:08Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [
+        "poetry collection"
+      ],
+      "matches": []
+    },
+    "pg-67831-a-pata-da-gazella-romance-brasilei": {
+      "book_id": "pg-67831-a-pata-da-gazella-romance-brasilei",
+      "title": "A Pata da Gazella: romance brasileiro.",
+      "author": "José Martiniano de Alencar",
+      "language": "pt",
+      "audited_at_utc": "2026-12-04T22:46:09Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-44540-cinco-minutos": {
+      "book_id": "pg-44540-cinco-minutos",
+      "title": "Cinco minutos",
+      "author": "José Martiniano de Alencar",
+      "language": "pt",
+      "audited_at_utc": "2026-12-04T22:46:10Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-26017-o-regicida": {
+      "book_id": "pg-26017-o-regicida",
+      "title": "O Regicida",
+      "author": "Camilo Castelo Branco",
+      "language": "pt",
+      "audited_at_utc": "2026-12-04T22:46:13Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-27084-noites-de-insomnia-offerecidas-a-q": {
+      "book_id": "pg-27084-noites-de-insomnia-offerecidas-a-q",
+      "title": "Noites de insomnia, offerecidas a quem não póde dormir. Nº 05 (de 12)",
+      "author": "Camilo Castelo Branco",
+      "language": "pt",
+      "audited_at_utc": "2026-12-04T22:46:18Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-27350-noites-de-insomnia-offerecidas-a-q": {
+      "book_id": "pg-27350-noites-de-insomnia-offerecidas-a-q",
+      "title": "Noites de insomnia, offerecidas a quem não póde dormir. Nº 06 (de 12)",
+      "author": "Camilo Castelo Branco",
+      "language": "pt",
+      "audited_at_utc": "2026-12-04T22:46:19Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-27820-noites-de-insomnia-offerecidas-a-q": {
+      "book_id": "pg-27820-noites-de-insomnia-offerecidas-a-q",
+      "title": "Noites de insomnia, offerecidas a quem não póde dormir. Nº 07 (de 12)",
+      "author": "Camilo Castelo Branco",
+      "language": "pt",
+      "audited_at_utc": "2026-12-04T22:46:22Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-26025-carlota-angela": {
+      "book_id": "pg-26025-carlota-angela",
+      "title": "Carlota Angela",
+      "author": "Camilo Castelo Branco",
+      "language": "pt",
+      "audited_at_utc": "2026-12-04T22:46:23Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-28207-noites-de-insomnia-offerecidas-a-q": {
+      "book_id": "pg-28207-noites-de-insomnia-offerecidas-a-q",
+      "title": "Noites de insomnia, offerecidas a quem não póde dormir. Nº 12 (de 12)",
+      "author": "Camilo Castelo Branco",
+      "language": "pt",
+      "audited_at_utc": "2026-12-04T22:46:27Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-32003-a-espada-de-alexandre-corte-profun": {
+      "book_id": "pg-32003-a-espada-de-alexandre-corte-profun",
+      "title": "A espada de Alexandre Corte profundo da questão do Homem-Mulher e Mulher-Homem",
+      "author": "Camilo Castelo Branco",
+      "language": "pt",
+      "audited_at_utc": "2026-12-04T22:46:28Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-24691-o-vinho-do-porto-processo-de-uma-b": {
+      "book_id": "pg-24691-o-vinho-do-porto-processo-de-uma-b",
+      "title": "O vinho do Porto: processo de uma bestialidade ingleza exposição a Thomaz Ribeiro",
+      "author": "Camilo Castelo Branco",
+      "language": "pt",
+      "audited_at_utc": "2026-12-04T22:46:35Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-33056-historias-sem-data": {
+      "book_id": "pg-33056-historias-sem-data",
+      "title": "Historias Sem Data",
+      "author": "Machado de Assis",
+      "language": "pt",
+      "audited_at_utc": "2026-12-04T22:46:35Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-53930-parisiana-obras-completas-vol-v": {
+      "book_id": "pg-53930-parisiana-obras-completas-vol-v",
+      "title": "Parisiana Obras Completas, Vol. V",
+      "author": "Rubén Darío",
+      "language": "es",
+      "audited_at_utc": "2026-12-04T22:46:37Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-52894-azul-obras-completas-vol-iv": {
+      "book_id": "pg-52894-azul-obras-completas-vol-iv",
+      "title": "Azul... Obras Completas Vol. IV",
+      "author": "Rubén Darío",
+      "language": "es",
+      "audited_at_utc": "2026-12-04T22:46:38Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [
+        "Azul"
+      ],
+      "matches": []
+    },
+    "pg-42264-magyarok-elbeszelesek": {
+      "book_id": "pg-42264-magyarok-elbeszelesek",
+      "title": "Magyarok: Elbeszélések",
+      "author": "Zsigmond Móricz",
+      "language": "hu",
+      "audited_at_utc": "2026-12-04T22:46:45Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-68934-a-faklya": {
+      "book_id": "pg-68934-a-faklya",
+      "title": "A fáklya",
+      "author": "Zsigmond Móricz",
+      "language": "hu",
+      "audited_at_utc": "2026-12-04T22:46:46Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-47092-historia-de-la-decadencia-de-espan": {
+      "book_id": "pg-47092-historia-de-la-decadencia-de-espan",
+      "title": "Historia de la decadencia de España",
+      "author": "Antonio Cánovas del Castillo",
+      "language": "es",
+      "audited_at_utc": "2026-12-04T22:46:46Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-69155-sararany": {
+      "book_id": "pg-69155-sararany",
+      "title": "Sárarany",
+      "author": "Zsigmond Móricz",
+      "language": "hu",
+      "audited_at_utc": "2026-12-04T22:46:52Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [
+        "Sárarany : ELTeC edition"
+      ],
+      "matches": []
+    },
+    "pg-75636-nem-elhetek-muzsikaszo-nelkul": {
+      "book_id": "pg-75636-nem-elhetek-muzsikaszo-nelkul",
+      "title": "Nem élhetek muzsikaszó nélkül",
+      "author": "Zsigmond Móricz",
+      "language": "hu",
+      "audited_at_utc": "2026-12-04T22:46:54Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-26913-o-assassino-de-macario-comedia-em": {
+      "book_id": "pg-26913-o-assassino-de-macario-comedia-em",
+      "title": "O Assassino de Macario: Comedia em tres actos",
+      "author": "Camilo Castelo Branco",
+      "language": "pt",
+      "audited_at_utc": "2026-12-04T22:46:55Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-30461-a-morgadinha-de-val-d-amores-entre": {
+      "book_id": "pg-30461-a-morgadinha-de-val-d-amores-entre",
+      "title": "A Morgadinha de Val-D'Amores/Entre a Flauta e a Viola Theatro Comico de Camillo Castello Branco",
+      "author": "Camilo Castelo Branco",
+      "language": "pt",
+      "audited_at_utc": "2026-12-04T22:47:01Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-10481-rautatie": {
+      "book_id": "pg-10481-rautatie",
+      "title": "Rautatie",
+      "author": "Juhani Aho",
+      "language": "fi",
+      "audited_at_utc": "2026-12-04T22:47:01Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [
+        "railway"
+      ],
+      "matches": []
+    },
+    "pg-24339-suicida": {
+      "book_id": "pg-24339-suicida",
+      "title": "Suicida",
+      "author": "Camilo Castelo Branco",
+      "language": "pt",
+      "audited_at_utc": "2026-12-04T22:47:04Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-13479-descripcion-geografica-historica-y": {
+      "book_id": "pg-13479-descripcion-geografica-historica-y",
+      "title": "Descripción Geografica, Histórica y Estadística de Bolivia, Tomo 1.",
+      "author": "Alcide Dessalines d' Orbigny",
+      "language": "es",
+      "audited_at_utc": "2026-12-04T22:47:05Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [
+        "Geographical, historial and statistical description of Bolivia"
+      ],
+      "matches": []
+    },
+    "pg-64099-kolttain-mailta-kansatieteellisia": {
+      "book_id": "pg-64099-kolttain-mailta-kansatieteellisia",
+      "title": "Kolttain mailta: Kansatieteellisiä kuvauksia Kuollan-Lapista",
+      "author": "Samuli Paulaharju",
+      "language": "fi",
+      "audited_at_utc": "2026-12-04T22:47:10Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-25846-o-general-carlos-ribeiro-recordaco": {
+      "book_id": "pg-25846-o-general-carlos-ribeiro-recordaco",
+      "title": "O General Carlos Ribeiro Recordações da Mocidade",
+      "author": "Camilo Castelo Branco",
+      "language": "pt",
+      "audited_at_utc": "2026-12-04T22:47:10Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-66963-a-molitor-haz-detektivregeny": {
+      "book_id": "pg-66963-a-molitor-haz-detektivregeny",
+      "title": "A Molitor-ház: Detektivregény",
+      "author": "Lajos Biró",
+      "language": "hu",
+      "audited_at_utc": "2026-12-04T22:47:14Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-66842-szerelem-2-kotet": {
+      "book_id": "pg-66842-szerelem-2-kotet",
+      "title": "Szerelem (2. kötet)",
+      "author": "Zsigmond Móricz",
+      "language": "hu",
+      "audited_at_utc": "2026-12-04T22:47:21Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [
+        "Szerelem és hiúság"
+      ],
+      "matches": []
+    },
+    "pg-17583-els-herois": {
+      "book_id": "pg-17583-els-herois",
+      "title": "Els Herois",
+      "author": "Prudenci Bertrana",
+      "language": "ca",
+      "audited_at_utc": "2026-12-04T22:47:21Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [
+        "The Heroes of Olympus"
+      ],
+      "matches": []
+    },
+    "pg-17895-opusculos-por-alexandre-herculano": {
+      "book_id": "pg-17895-opusculos-por-alexandre-herculano",
+      "title": "Opúsculos por Alexandre Herculano - Tomo 05",
+      "author": "Alexandre Herculano",
+      "language": "pt",
+      "audited_at_utc": "2026-12-04T22:47:23Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-43987-die-drei-sprunge-des-wang-lun-chin": {
+      "book_id": "pg-43987-die-drei-sprunge-des-wang-lun-chin",
+      "title": "Die drei Sprünge des Wang-lun: Chinesischer Roman",
+      "author": "Alfred Döblin",
+      "language": "de",
+      "audited_at_utc": "2026-12-04T22:47:25Z",
+      "english_availability": "modern_available",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [
+        "The Three Leaps of Wang Lun",
+        "The three leaps of Wang Lun",
+        "Three Leaps of Wang Lun"
+      ],
+      "matches": [
+        {
+          "source": "openlibrary",
+          "title": "Three Leaps of Wang Lun",
+          "year": 2015,
+          "publisher": "New York Review of Books, Incorporated, The",
+          "work_key": "/works/OL1434676W",
+          "edition_key": "/books/OL34525654M"
+        },
+        {
+          "source": "openlibrary",
+          "title": "The three leaps of Wang Lun",
+          "year": 2015,
+          "publisher": "New York Review Books",
+          "work_key": "/works/OL1434676W",
+          "edition_key": "/books/OL27186728M"
+        },
+        {
+          "source": "openlibrary",
+          "title": "The three leaps of Wang Lun",
+          "year": 1991,
+          "publisher": "Chinese University Press",
+          "work_key": "/works/OL1434676W",
+          "edition_key": "/books/OL1773096M"
+        }
+      ]
+    },
+    "pg-14351-maaliskuun-lauluja-tarina-suuresta": {
+      "book_id": "pg-14351-maaliskuun-lauluja-tarina-suuresta",
+      "title": "Maaliskuun lauluja; Tarina suuresta tammesta; Yökehrääjä",
+      "author": "Eino Leino",
+      "language": "fi",
+      "audited_at_utc": "2026-12-04T22:47:32Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-11294-juhana-herttuan-ja-catharina-jagel": {
+      "book_id": "pg-11294-juhana-herttuan-ja-catharina-jagel",
+      "title": "Juhana Herttuan ja Catharina Jagellonican lauluja",
+      "author": "Eino Leino",
+      "language": "fi",
+      "audited_at_utc": "2026-12-04T22:47:32Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-14649-sata-ja-yksi-laulua-hiihtajan-virs": {
+      "book_id": "pg-14649-sata-ja-yksi-laulua-hiihtajan-virs",
+      "title": "Sata ja yksi laulua; Hiihtäjän virsiä; Pyhä kevät",
+      "author": "Eino Leino",
+      "language": "fi",
+      "audited_at_utc": "2026-12-04T22:47:34Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-10829-ludvigsbakke": {
+      "book_id": "pg-10829-ludvigsbakke",
+      "title": "Ludvigsbakke",
+      "author": "Herman Bang",
+      "language": "da",
+      "audited_at_utc": "2026-12-04T22:47:34Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [
+        "Ida Brandt"
+      ],
+      "matches": []
+    },
+    "pg-14724-kangastuksia-talvi-yo-halla-tahtit": {
+      "book_id": "pg-14724-kangastuksia-talvi-yo-halla-tahtit",
+      "title": "Kangastuksia; Talvi-yö; Halla; Tähtitarha",
+      "author": "Eino Leino",
+      "language": "fi",
+      "audited_at_utc": "2026-12-04T22:47:40Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-14774-painuva-paiva-elaman-koreus-leiriv": {
+      "book_id": "pg-14774-painuva-paiva-elaman-koreus-leiriv",
+      "title": "Painuva päivä; Elämän koreus; Leirivalkeat; Ajatar; Syreenien kukkiessa",
+      "author": "Eino Leino",
+      "language": "fi",
+      "audited_at_utc": "2026-12-04T22:47:41Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-49457-vapauden-kirja-runovalikoima": {
+      "book_id": "pg-49457-vapauden-kirja-runovalikoima",
+      "title": "Vapauden kirja: Runovalikoima",
+      "author": "Eino Leino",
+      "language": "fi",
+      "audited_at_utc": "2026-12-04T22:47:43Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-51316-maailman-kannel": {
+      "book_id": "pg-51316-maailman-kannel",
+      "title": "Maailman kannel",
+      "author": "Eino Leino",
+      "language": "fi",
+      "audited_at_utc": "2026-12-04T22:47:43Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-60851-ajan-aalloilta": {
+      "book_id": "pg-60851-ajan-aalloilta",
+      "title": "Ajan aalloilta",
+      "author": "Eino Leino",
+      "language": "fi",
+      "audited_at_utc": "2026-12-04T22:47:49Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-72703-lemmen-lauluja": {
+      "book_id": "pg-72703-lemmen-lauluja",
+      "title": "Lemmen lauluja",
+      "author": "Eino Leino",
+      "language": "fi",
+      "audited_at_utc": "2026-12-04T22:47:50Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-72783-tuulikannel": {
+      "book_id": "pg-72783-tuulikannel",
+      "title": "Tuulikannel",
+      "author": "Eino Leino",
+      "language": "fi",
+      "audited_at_utc": "2026-12-04T22:47:52Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-72763-tuulikannel": {
+      "book_id": "pg-72763-tuulikannel",
+      "title": "Tuulikannel",
+      "author": "Eino Leino",
+      "language": "fi",
+      "audited_at_utc": "2026-12-04T22:47:52Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-65702-a-sajto": {
+      "book_id": "pg-65702-a-sajto",
+      "title": "A sajtó",
+      "author": "Lajos Biró",
+      "language": "hu",
+      "audited_at_utc": "2026-12-04T22:47:58Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-50951-kirkkopuheet": {
+      "book_id": "pg-50951-kirkkopuheet",
+      "title": "Kirkkopuheet",
+      "author": "Arvid Järnefelt",
+      "language": "fi",
+      "audited_at_utc": "2026-12-04T22:48:01Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-21406-novelas-do-minho": {
+      "book_id": "pg-21406-novelas-do-minho",
+      "title": "Novelas do Minho",
+      "author": "Camilo Castelo Branco",
+      "language": "pt",
+      "audited_at_utc": "2026-12-04T22:48:03Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-22977-lagrimas-abencoadas": {
+      "book_id": "pg-22977-lagrimas-abencoadas",
+      "title": "Lagrimas Abençoadas",
+      "author": "Camilo Castelo Branco",
+      "language": "pt",
+      "audited_at_utc": "2026-12-04T22:48:03Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-23203-scenas-contemporaneas": {
+      "book_id": "pg-23203-scenas-contemporaneas",
+      "title": "Scenas Contemporaneas",
+      "author": "Camilo Castelo Branco",
+      "language": "pt",
+      "audited_at_utc": "2026-12-04T22:48:07Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-24463-noites-de-insomnia-offerecidas-a-q": {
+      "book_id": "pg-24463-noites-de-insomnia-offerecidas-a-q",
+      "title": "Noites de insomnia, offerecidas a quem não póde dormir. Nº 01 (de 12)",
+      "author": "Camilo Castelo Branco",
+      "language": "pt",
+      "audited_at_utc": "2026-12-04T22:48:10Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-24464-noites-de-insomnia-offerecidas-a-q": {
+      "book_id": "pg-24464-noites-de-insomnia-offerecidas-a-q",
+      "title": "Noites de insomnia, offerecidas a quem não póde dormir. Nº 02 (de 12)",
+      "author": "Camilo Castelo Branco",
+      "language": "pt",
+      "audited_at_utc": "2026-12-04T22:48:12Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-24957-noites-de-insomnia-offerecidas-a-q": {
+      "book_id": "pg-24957-noites-de-insomnia-offerecidas-a-q",
+      "title": "Noites de insomnia, offerecidas a quem não póde dormir. Nº 03 (de 12)",
+      "author": "Camilo Castelo Branco",
+      "language": "pt",
+      "audited_at_utc": "2026-12-04T22:48:12Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-25114-noites-de-insomnia-offerecidas-a-q": {
+      "book_id": "pg-25114-noites-de-insomnia-offerecidas-a-q",
+      "title": "Noites de insomnia, offerecidas a quem não póde dormir. Nº 04 (de 12)",
+      "author": "Camilo Castelo Branco",
+      "language": "pt",
+      "audited_at_utc": "2026-12-04T22:48:16Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-26103-annos-de-prosa-a-gratido-o-arrepen": {
+      "book_id": "pg-26103-annos-de-prosa-a-gratido-o-arrepen",
+      "title": "Annos de Prosa; A Gratido; O Arrependimento",
+      "author": "Camilo Castelo Branco",
+      "language": "pt",
+      "audited_at_utc": "2026-12-04T22:48:18Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-26110-o-olho-de-vidro": {
+      "book_id": "pg-26110-o-olho-de-vidro",
+      "title": "O Olho de Vidro",
+      "author": "Camilo Castelo Branco",
+      "language": "pt",
+      "audited_at_utc": "2026-12-04T22:48:23Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-27364-a-filha-do-arcediago-terceira-edic": {
+      "book_id": "pg-27364-a-filha-do-arcediago-terceira-edic",
+      "title": "A Filha do Arcediago Terceira Edição",
+      "author": "Camilo Castelo Branco",
+      "language": "pt",
+      "audited_at_utc": "2026-12-04T22:48:25Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-26988-amor-de-salvacao": {
+      "book_id": "pg-26988-amor-de-salvacao",
+      "title": "Amor de Salvação",
+      "author": "Camilo Castelo Branco",
+      "language": "pt",
+      "audited_at_utc": "2026-12-04T22:48:25Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-27541-agulha-em-palheiro-quinta-edicao": {
+      "book_id": "pg-27541-agulha-em-palheiro-quinta-edicao",
+      "title": "Agulha em Palheiro Quinta edição",
+      "author": "Camilo Castelo Branco",
+      "language": "pt",
+      "audited_at_utc": "2026-12-04T22:48:27Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-28128-noites-de-insomnia-offerecidas-a-q": {
+      "book_id": "pg-28128-noites-de-insomnia-offerecidas-a-q",
+      "title": "Noites de insomnia, offerecidas a quem não póde dormir. Nº 08 (de 12)",
+      "author": "Camilo Castelo Branco",
+      "language": "pt",
+      "audited_at_utc": "2026-12-04T22:48:32Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-28155-noites-de-insomnia-offerecidas-a-q": {
+      "book_id": "pg-28155-noites-de-insomnia-offerecidas-a-q",
+      "title": "Noites de insomnia, offerecidas a quem não póde dormir. Nº 09 (de 12)",
+      "author": "Camilo Castelo Branco",
+      "language": "pt",
+      "audited_at_utc": "2026-12-04T22:48:34Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-28201-noites-de-insomnia-offerecidas-a-q": {
+      "book_id": "pg-28201-noites-de-insomnia-offerecidas-a-q",
+      "title": "Noites de insomnia, offerecidas a quem não póde dormir. Nº 10 (de 12)",
+      "author": "Camilo Castelo Branco",
+      "language": "pt",
+      "audited_at_utc": "2026-12-04T22:48:34Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-28206-noites-de-insomnia-offerecidas-a-q": {
+      "book_id": "pg-28206-noites-de-insomnia-offerecidas-a-q",
+      "title": "Noites de insomnia, offerecidas a quem não póde dormir. Nº 11 (de 12)",
+      "author": "Camilo Castelo Branco",
+      "language": "pt",
+      "audited_at_utc": "2026-12-04T22:48:36Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-31694-estrellas-funestas": {
+      "book_id": "pg-31694-estrellas-funestas",
+      "title": "Estrellas Funestas",
+      "author": "Camilo Castelo Branco",
+      "language": "pt",
+      "audited_at_utc": "2026-12-04T22:48:43Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-29740-a-neta-do-arcediago": {
+      "book_id": "pg-29740-a-neta-do-arcediago",
+      "title": "A Neta do Arcediago",
+      "author": "Camilo Castelo Branco",
+      "language": "pt",
+      "audited_at_utc": "2026-12-04T22:48:45Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-33788-estrellas-propicias": {
+      "book_id": "pg-33788-estrellas-propicias",
+      "title": "Estrellas Propícias",
+      "author": "Camilo Castelo Branco",
+      "language": "pt",
+      "audited_at_utc": "2026-12-04T22:48:45Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-29435-o-que-fazem-mulheres-romance-philo": {
+      "book_id": "pg-29435-o-que-fazem-mulheres-romance-philo",
+      "title": "O que fazem mulheres: Romance philosophico",
+      "author": "Camilo Castelo Branco",
+      "language": "pt",
+      "audited_at_utc": "2026-12-04T22:48:47Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [
+        "O que fazem mulheres (primeira edição)",
+        "O que fazem mulheres: Edição para o ELTeC"
+      ],
+      "matches": []
+    },
+    "pg-34756-livro-de-consolacao-romance": {
+      "book_id": "pg-34756-livro-de-consolacao-romance",
+      "title": "Livro de Consolação: Romance",
+      "author": "Camilo Castelo Branco",
+      "language": "pt",
+      "audited_at_utc": "2026-12-04T22:48:52Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-65332-1913-tortenelmi-szinmu-harom-felvo": {
+      "book_id": "pg-65332-1913-tortenelmi-szinmu-harom-felvo",
+      "title": "1913: Történelmi szinmű három felvonásban",
+      "author": "Lajos Biró",
+      "language": "hu",
+      "audited_at_utc": "2026-12-04T22:48:54Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-46355-annali-d-italia-vol-3-dal-principi": {
+      "book_id": "pg-46355-annali-d-italia-vol-3-dal-principi",
+      "title": "Annali d'Italia, vol. 3 dal principio dell'era volgare sino all'anno 1750",
+      "author": "Lodovico Antonio Muratori",
+      "language": "it",
+      "audited_at_utc": "2026-12-04T22:48:56Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-48188-annali-d-italia-vol-4-dal-principi": {
+      "book_id": "pg-48188-annali-d-italia-vol-4-dal-principi",
+      "title": "Annali d'Italia, vol. 4 dal principio dell'era volgare sino all'anno 1750",
+      "author": "Lodovico Antonio Muratori",
+      "language": "it",
+      "audited_at_utc": "2026-12-04T22:48:58Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-52377-annali-d-italia-vol-5-dal-principi": {
+      "book_id": "pg-52377-annali-d-italia-vol-5-dal-principi",
+      "title": "Annali d'Italia, vol. 5 dal principio dell'era volgare sino all'anno 1750",
+      "author": "Lodovico Antonio Muratori",
+      "language": "it",
+      "audited_at_utc": "2026-12-04T22:49:03Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-57549-annali-d-italia-vol-7-dal-principi": {
+      "book_id": "pg-57549-annali-d-italia-vol-7-dal-principi",
+      "title": "Annali d'Italia, vol. 7 dal principio dell'era volgare sino all'anno 1750",
+      "author": "Lodovico Antonio Muratori",
+      "language": "it",
+      "audited_at_utc": "2026-12-04T22:49:05Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-65922-lilla": {
+      "book_id": "pg-65922-lilla",
+      "title": "Lilla",
+      "author": "Lajos Biró",
+      "language": "hu",
+      "audited_at_utc": "2026-12-04T22:49:07Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-59580-annali-d-italia-vol-8-dal-principi": {
+      "book_id": "pg-59580-annali-d-italia-vol-8-dal-principi",
+      "title": "Annali d'Italia, vol. 8 dal principio dell'era volgare sino all'anno 1750",
+      "author": "Lodovico Antonio Muratori",
+      "language": "it",
+      "audited_at_utc": "2026-12-04T22:49:07Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-32586-o-condemnado-drama-em-tres-actos-e": {
+      "book_id": "pg-32586-o-condemnado-drama-em-tres-actos-e",
+      "title": "O condemnado, drama em tres actos e quatro quadros; Seguido do drama em um acto, Como os anjos se vingam",
+      "author": "Camilo Castelo Branco",
+      "language": "pt",
+      "audited_at_utc": "2026-12-04T22:49:12Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-78584-vanha-pappi": {
+      "book_id": "pg-78584-vanha-pappi",
+      "title": "Vanha pappi",
+      "author": "Eino Leino",
+      "language": "fi",
+      "audited_at_utc": "2026-12-04T22:49:16Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-10686-tine": {
+      "book_id": "pg-10686-tine",
+      "title": "Tine",
+      "author": "Herman Bang",
+      "language": "da",
+      "audited_at_utc": "2026-12-04T22:49:16Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-62029-harminc-novella": {
+      "book_id": "pg-62029-harminc-novella",
+      "title": "Harminc novella",
+      "author": "Lajos Biró",
+      "language": "hu",
+      "audited_at_utc": "2026-12-04T22:49:18Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-62071-kunszallasi-emberek": {
+      "book_id": "pg-62071-kunszallasi-emberek",
+      "title": "Kunszállási emberek",
+      "author": "Lajos Biró",
+      "language": "hu",
+      "audited_at_utc": "2026-12-04T22:49:20Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-62111-huszonegy-novella": {
+      "book_id": "pg-62111-huszonegy-novella",
+      "title": "Huszonegy novella",
+      "author": "Lajos Biró",
+      "language": "hu",
+      "audited_at_utc": "2026-12-04T22:49:24Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-62262-marie-es-mas-asszonyok": {
+      "book_id": "pg-62262-marie-es-mas-asszonyok",
+      "title": "Marie és más asszonyok",
+      "author": "Lajos Biró",
+      "language": "hu",
+      "audited_at_utc": "2026-12-04T22:49:25Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-62427-a-ciklamen-es-mas-novellak": {
+      "book_id": "pg-62427-a-ciklamen-es-mas-novellak",
+      "title": "A ciklámen és más novellák",
+      "author": "Lajos Biró",
+      "language": "hu",
+      "audited_at_utc": "2026-12-04T22:49:27Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-64328-gloria-es-mas-novellak": {
+      "book_id": "pg-64328-gloria-es-mas-novellak",
+      "title": "Glória és más novellák",
+      "author": "Lajos Biró",
+      "language": "hu",
+      "audited_at_utc": "2026-12-04T22:49:29Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-65470-a-vizozon-es-egyeb-elbeszelesek": {
+      "book_id": "pg-65470-a-vizozon-es-egyeb-elbeszelesek",
+      "title": "A vizözön és egyéb elbeszélések",
+      "author": "Lajos Biró",
+      "language": "hu",
+      "audited_at_utc": "2026-12-04T22:49:33Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-36779-die-lobensteiner-reisen-nach-bohme": {
+      "book_id": "pg-36779-die-lobensteiner-reisen-nach-bohme",
+      "title": "Die Lobensteiner reisen nach Böhmen: Zwölf Novellen und Geschichten",
+      "author": "Alfred Döblin",
+      "language": "de",
+      "audited_at_utc": "2026-12-04T22:49:33Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-63301-blaubart-und-miss-ilsebill": {
+      "book_id": "pg-63301-blaubart-und-miss-ilsebill",
+      "title": "Blaubart und Miss Ilsebill",
+      "author": "Alfred Döblin",
+      "language": "de",
+      "audited_at_utc": "2026-12-04T22:49:36Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-23346-o-arrependimento": {
+      "book_id": "pg-23346-o-arrependimento",
+      "title": "O Arrependimento",
+      "author": "Camilo Castelo Branco",
+      "language": "pt",
+      "audited_at_utc": "2026-12-04T22:49:41Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-78667-tuomas-vitikka": {
+      "book_id": "pg-78667-tuomas-vitikka",
+      "title": "Tuomas Vitikka",
+      "author": "Eino Leino",
+      "language": "fi",
+      "audited_at_utc": "2026-12-04T22:49:42Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-78646-paiva-helsingissa": {
+      "book_id": "pg-78646-paiva-helsingissa",
+      "title": "Päivä Helsingissä",
+      "author": "Eino Leino",
+      "language": "fi",
+      "audited_at_utc": "2026-12-04T22:49:42Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-78759-olli-suurpaa": {
+      "book_id": "pg-78759-olli-suurpaa",
+      "title": "Olli Suurpää",
+      "author": "Eino Leino",
+      "language": "fi",
+      "audited_at_utc": "2026-12-04T22:49:44Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-78777-seikkailijatar": {
+      "book_id": "pg-78777-seikkailijatar",
+      "title": "Seikkailijatar",
+      "author": "Eino Leino",
+      "language": "fi",
+      "audited_at_utc": "2026-12-04T22:49:49Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-51283-maa-kuuluu-kaikille-matkoiltani-la": {
+      "book_id": "pg-51283-maa-kuuluu-kaikille-matkoiltani-la",
+      "title": "Maa kuuluu kaikille! Matkoiltani Laukon laulumailla",
+      "author": "Arvid Järnefelt",
+      "language": "fi",
+      "audited_at_utc": "2026-12-04T22:49:51Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-11396-faedra-brudstykker-af-et-livs-hist": {
+      "book_id": "pg-11396-faedra-brudstykker-af-et-livs-hist",
+      "title": "Fædra: Brudstykker af et Livs Historie",
+      "author": "Herman Bang",
+      "language": "da",
+      "audited_at_utc": "2026-12-04T22:49:55Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-12167-enkens-son": {
+      "book_id": "pg-12167-enkens-son",
+      "title": "Enkens Søn",
+      "author": "Herman Bang",
+      "language": "da",
+      "audited_at_utc": "2026-12-04T22:50:00Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-12117-excentriske-noveller": {
+      "book_id": "pg-12117-excentriske-noveller",
+      "title": "Excentriske Noveller",
+      "author": "Herman Bang",
+      "language": "da",
+      "audited_at_utc": "2026-12-04T22:50:01Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-12168-min-gamle-kammerat": {
+      "book_id": "pg-12168-min-gamle-kammerat",
+      "title": "Min gamle Kammerat",
+      "author": "Herman Bang",
+      "language": "da",
+      "audited_at_utc": "2026-12-04T22:50:04Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-12831-det-hvide-hus": {
+      "book_id": "pg-12831-det-hvide-hus",
+      "title": "Det hvide Hus",
+      "author": "Herman Bang",
+      "language": "da",
+      "audited_at_utc": "2026-12-04T22:50:11Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-12698-stuk": {
+      "book_id": "pg-12698-stuk",
+      "title": "Stuk",
+      "author": "Herman Bang",
+      "language": "da",
+      "audited_at_utc": "2026-12-04T22:50:13Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-16111-opusculos-por-alexandre-herculano": {
+      "book_id": "pg-16111-opusculos-por-alexandre-herculano",
+      "title": "Opúsculos por Alexandre Herculano - Tomo 01",
+      "author": "Alexandre Herculano",
+      "language": "pt",
+      "audited_at_utc": "2026-12-04T22:50:14Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-18330-opusculos-por-alexandre-herculano": {
+      "book_id": "pg-18330-opusculos-por-alexandre-herculano",
+      "title": "Opúsculos por Alexandre Herculano - Tomo 09",
+      "author": "Alexandre Herculano",
+      "language": "pt",
+      "audited_at_utc": "2026-12-04T22:50:20Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-78353-naamioita-i-ii": {
+      "book_id": "pg-78353-naamioita-i-ii",
+      "title": "Naamioita I-II",
+      "author": "Eino Leino",
+      "language": "fi",
+      "audited_at_utc": "2026-12-04T22:50:22Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-78395-naamioita-iii-iv": {
+      "book_id": "pg-78395-naamioita-iii-iv",
+      "title": "Naamioita III-IV",
+      "author": "Eino Leino",
+      "language": "fi",
+      "audited_at_utc": "2026-12-04T22:50:23Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-78445-naamioita-v": {
+      "book_id": "pg-78445-naamioita-v",
+      "title": "Naamioita V",
+      "author": "Eino Leino",
+      "language": "fi",
+      "audited_at_utc": "2026-12-04T22:50:29Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-31653-paschalines-istories": {
+      "book_id": "pg-31653-paschalines-istories",
+      "title": "Πασχαλινές ιστορίες",
+      "author": "Alexandros Papadiamantes",
+      "language": "el",
+      "audited_at_utc": "2026-12-04T22:50:29Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": false
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-78517-naamioita-vi": {
+      "book_id": "pg-78517-naamioita-vi",
+      "title": "Naamioita VI",
+      "author": "Eino Leino",
+      "language": "fi",
+      "audited_at_utc": "2026-12-04T22:50:31Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-62049-nyari-zivatar-regeny": {
+      "book_id": "pg-62049-nyari-zivatar-regeny",
+      "title": "Nyári zivatar: Regény",
+      "author": "Lajos Biró",
+      "language": "hu",
+      "audited_at_utc": "2026-12-04T22:50:31Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-62681-a-szentlelek-lovagja": {
+      "book_id": "pg-62681-a-szentlelek-lovagja",
+      "title": "A szentlélek lovagja",
+      "author": "Lajos Biró",
+      "language": "hu",
+      "audited_at_utc": "2026-12-04T22:50:38Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-62968-don-juan-harom-ejszakaja-regeny": {
+      "book_id": "pg-62968-don-juan-harom-ejszakaja-regeny",
+      "title": "Don Juan három éjszakája: Regény",
+      "author": "Lajos Biró",
+      "language": "hu",
+      "audited_at_utc": "2026-12-04T22:50:39Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-62177-a-serpolette-regeny": {
+      "book_id": "pg-62177-a-serpolette-regeny",
+      "title": "A Serpolette: Regény",
+      "author": "Lajos Biró",
+      "language": "hu",
+      "audited_at_utc": "2026-12-04T22:50:40Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-50851-evankeliumin-alku-eli-jeesuksen-sy": {
+      "book_id": "pg-50851-evankeliumin-alku-eli-jeesuksen-sy",
+      "title": "Evankeliumin alku eli Jeesuksen syntyminen ihmisestä ja jumalasta",
+      "author": "Arvid Järnefelt",
+      "language": "fi",
+      "audited_at_utc": "2026-12-04T22:50:42Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-23345-a-gratidao": {
+      "book_id": "pg-23345-a-gratidao",
+      "title": "A Gratidão",
+      "author": "Camilo Castelo Branco",
+      "language": "pt",
+      "audited_at_utc": "2026-12-04T22:50:47Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-25844-voltareis-o-christo": {
+      "book_id": "pg-25844-voltareis-o-christo",
+      "title": "Voltareis ó Christo?",
+      "author": "Camilo Castelo Branco",
+      "language": "pt",
+      "audited_at_utc": "2026-12-04T22:50:48Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-28310-scenas-da-foz": {
+      "book_id": "pg-28310-scenas-da-foz",
+      "title": "Scenas da Foz",
+      "author": "Camilo Castelo Branco",
+      "language": "pt",
+      "audited_at_utc": "2026-12-04T22:50:49Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-30176-o-carrasco-de-victor-hugo-jose-alv": {
+      "book_id": "pg-30176-o-carrasco-de-victor-hugo-jose-alv",
+      "title": "O Carrasco de Victor Hugo José Alves",
+      "author": "Camilo Castelo Branco",
+      "language": "pt",
+      "audited_at_utc": "2026-12-04T22:50:51Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-68905-a-brazileira-de-prazins-scenas-do": {
+      "book_id": "pg-68905-a-brazileira-de-prazins-scenas-do",
+      "title": "A brazileira de Prazins: scenas do Minho.",
+      "author": "Camilo Castelo Branco",
+      "language": "pt",
+      "audited_at_utc": "2026-12-04T22:50:57Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-62624-o-bem-e-o-mal-romance": {
+      "book_id": "pg-62624-o-bem-e-o-mal-romance",
+      "title": "O Bem e o Mal: Romance",
+      "author": "Camilo Castelo Branco",
+      "language": "pt",
+      "audited_at_utc": "2026-12-04T22:50:58Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-63461-o-romance-de-um-homem-rico": {
+      "book_id": "pg-63461-o-romance-de-um-homem-rico",
+      "title": "O Romance de um Homem Rico",
+      "author": "Camilo Castelo Branco",
+      "language": "pt",
+      "audited_at_utc": "2026-12-04T22:50:59Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-68932-o-esqueleto-romance": {
+      "book_id": "pg-68932-o-esqueleto-romance",
+      "title": "O esqueleto: Romance",
+      "author": "Camilo Castelo Branco",
+      "language": "pt",
+      "audited_at_utc": "2026-12-04T22:51:05Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [
+        "Skeleton"
+      ],
+      "matches": []
+    },
+    "pg-70664-o-sangue": {
+      "book_id": "pg-70664-o-sangue",
+      "title": "O sangue",
+      "author": "Camilo Castelo Branco",
+      "language": "pt",
+      "audited_at_utc": "2026-12-04T22:51:09Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [
+        "Blood of Elves"
+      ],
+      "matches": []
+    },
+    "pg-51029-letras-obras-completas-vol-viii": {
+      "book_id": "pg-51029-letras-obras-completas-vol-viii",
+      "title": "Letras Obras Completas Vol. VIII",
+      "author": "Rubén Darío",
+      "language": "es",
+      "audited_at_utc": "2026-12-04T22:51:09Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-51604-opiniones-obras-completas-vol-x": {
+      "book_id": "pg-51604-opiniones-obras-completas-vol-x",
+      "title": "Opiniones Obras Completas Vol. X",
+      "author": "Rubén Darío",
+      "language": "es",
+      "audited_at_utc": "2026-12-04T22:51:10Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [
+        "Opiniones mohicanas"
+      ],
+      "matches": []
+    },
+    "pg-51627-cuentos-y-cronicas-obras-completas": {
+      "book_id": "pg-51627-cuentos-y-cronicas-obras-completas",
+      "title": "Cuentos y crónicas Obras Completas Vol. XIV",
+      "author": "Rubén Darío",
+      "language": "es",
+      "audited_at_utc": "2026-12-04T22:51:14Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-54112-todo-al-vuelo-obras-completas-vol": {
+      "book_id": "pg-54112-todo-al-vuelo-obras-completas-vol",
+      "title": "Todo al Vuelo Obras Completas Vol. XVIII",
+      "author": "Rubén Darío",
+      "language": "es",
+      "audited_at_utc": "2026-12-04T22:51:18Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-55616-prosa-dispersa-obras-completas-vol": {
+      "book_id": "pg-55616-prosa-dispersa-obras-completas-vol",
+      "title": "Prosa Dispersa Obras Completas Vol. XX",
+      "author": "Rubén Darío",
+      "language": "es",
+      "audited_at_utc": "2026-12-04T22:51:19Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-52050-autobiografia-obras-completas-vol": {
+      "book_id": "pg-52050-autobiografia-obras-completas-vol",
+      "title": "Autobiografía Obras Completas Vol. XV",
+      "author": "Rubén Darío",
+      "language": "es",
+      "audited_at_utc": "2026-12-04T22:51:20Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-58375-la-caravana-pasa-obras-completas-v": {
+      "book_id": "pg-58375-la-caravana-pasa-obras-completas-v",
+      "title": "La Caravana Pasa Obras Completas Vol. I",
+      "author": "Rubén Darío",
+      "language": "es",
+      "audited_at_utc": "2026-12-04T22:51:23Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-64929-tavaszi-unnep-drama-harom-felvonas": {
+      "book_id": "pg-64929-tavaszi-unnep-drama-harom-felvonas",
+      "title": "Tavaszi ünnep: Dráma három felvonásban",
+      "author": "Lajos Biró",
+      "language": "hu",
+      "audited_at_utc": "2026-12-04T22:51:28Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-69744-a-rablolovag-szinjatek-harom-felvo": {
+      "book_id": "pg-69744-a-rablolovag-szinjatek-harom-felvo",
+      "title": "A rablólovag: Szinjáték három felvonásban",
+      "author": "Lajos Biró",
+      "language": "hu",
+      "audited_at_utc": "2026-12-04T22:51:28Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-13175-ved-vejen": {
+      "book_id": "pg-13175-ved-vejen",
+      "title": "Ved Vejen",
+      "author": "Herman Bang",
+      "language": "da",
+      "audited_at_utc": "2026-12-04T22:51:29Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-39704-annali-d-italia-vol-1-dal-principi": {
+      "book_id": "pg-39704-annali-d-italia-vol-1-dal-principi",
+      "title": "Annali d'Italia, vol. 1 dal principio dell'era volgare sino all'anno 1750",
+      "author": "Lodovico Antonio Muratori",
+      "language": "it",
+      "audited_at_utc": "2026-12-04T22:51:34Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-66537-del-governo-della-peste-e-della-ma": {
+      "book_id": "pg-66537-del-governo-della-peste-e-della-ma",
+      "title": "Del governo della peste e della maniera di guardarsene",
+      "author": "Lodovico Antonio Muratori",
+      "language": "it",
+      "audited_at_utc": "2026-12-04T22:51:37Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-43575-annali-d-italia-vol-2-dal-principi": {
+      "book_id": "pg-43575-annali-d-italia-vol-2-dal-principi",
+      "title": "Annali d'Italia, vol. 2 dal principio dell'era volgare sino all'anno 1750",
+      "author": "Lodovico Antonio Muratori",
+      "language": "it",
+      "audited_at_utc": "2026-12-04T22:51:39Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-27546-kulonfele-magyarok-meg-egyeb-nepek": {
+      "book_id": "pg-27546-kulonfele-magyarok-meg-egyeb-nepek",
+      "title": "Különféle magyarok meg egyéb népek",
+      "author": "István Tömörkény",
+      "language": "hu",
+      "audited_at_utc": "2026-12-04T22:51:43Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-42070-protochroniatika-diigimata": {
+      "book_id": "pg-42070-protochroniatika-diigimata",
+      "title": "Πρωτοχρονιάτικα διηγήματα",
+      "author": "Alexandros Papadiamantes",
+      "language": "el",
+      "audited_at_utc": "2026-12-04T22:51:44Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": false
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-75894-amerikan-ensimaiset-suomalaiset": {
+      "book_id": "pg-75894-amerikan-ensimaiset-suomalaiset",
+      "title": "Amerikan ensimäiset suomalaiset",
+      "author": "S. (Salomon) Ilmonen",
+      "language": "fi",
+      "audited_at_utc": "2026-12-04T22:51:53Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-16562-chemiam-artibus-academicis-jure-es": {
+      "book_id": "pg-16562-chemiam-artibus-academicis-jure-es",
+      "title": "Chemiam artibus academicis jure esse inserendam",
+      "author": "Hieronymus David Gaubius",
+      "language": "la",
+      "audited_at_utc": "2026-12-04T22:51:56Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-16425-amor-de-perdicao-memorias-d-uma-fa": {
+      "book_id": "pg-16425-amor-de-perdicao-memorias-d-uma-fa",
+      "title": "Amor de Perdição: Memorias d'uma familia",
+      "author": "Camilo Castelo Branco",
+      "language": "pt",
+      "audited_at_utc": "2026-12-04T22:52:00Z",
+      "english_availability": "modern_available",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [
+        "Love of Perdition"
+      ],
+      "matches": [
+        {
+          "source": "openlibrary",
+          "title": "Love of Perdition",
+          "year": 2016,
+          "publisher": "Nulla Publishing",
+          "work_key": "/works/OL1246412W",
+          "edition_key": "/books/OL25921632M"
+        }
+      ]
+    },
+    "pg-67140-legy-jo-mindhalalig": {
+      "book_id": "pg-67140-legy-jo-mindhalalig",
+      "title": "Légy jó mindhalálig",
+      "author": "Zsigmond Móricz",
+      "language": "hu",
+      "audited_at_utc": "2026-12-04T22:52:01Z",
+      "english_availability": "modern_available",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [
+        "Be Faithful Unto Death",
+        "Be faithful unto death",
+        "Be faithful unto death."
+      ],
+      "matches": [
+        {
+          "source": "openlibrary",
+          "title": "Be faithful unto death",
+          "year": 1962,
+          "publisher": "Corvina Press",
+          "work_key": "/works/OL16243528W",
+          "edition_key": "/books/OL15319898M"
+        },
+        {
+          "source": "openlibrary",
+          "title": "Be faithful unto death",
+          "year": 1995,
+          "publisher": "Central European University Press",
+          "work_key": "/works/OL16243528W",
+          "edition_key": "/books/OL557757M"
+        },
+        {
+          "source": "openlibrary",
+          "title": "Be faithful unto death.",
+          "year": 1969,
+          "publisher": "Corvina Press",
+          "work_key": "/works/OL16243528W",
+          "edition_key": "/books/OL5712974M"
+        }
+      ]
+    },
+    "pg-54178-la-vita-operosa-nuovi-racconti-d-a": {
+      "book_id": "pg-54178-la-vita-operosa-nuovi-racconti-d-a",
+      "title": "La vita operosa: Nuovi racconti d'avventure",
+      "author": "Massimo Bontempelli",
+      "language": "it",
+      "audited_at_utc": "2026-12-04T22:52:04Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-33354-i-choleriasmeni-ta-meta-thanaton": {
+      "book_id": "pg-33354-i-choleriasmeni-ta-meta-thanaton",
+      "title": "Η χολεριασμένη: Τα μετά θάνατον",
+      "author": "Alexandros Papadiamantes",
+      "language": "el",
+      "audited_at_utc": "2026-12-04T22:52:07Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": false
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-34723-i-gyftopoyla": {
+      "book_id": "pg-34723-i-gyftopoyla",
+      "title": "Η Γυφτοπούλα",
+      "author": "Alexandros Papadiamantes",
+      "language": "el",
+      "audited_at_utc": "2026-12-04T22:52:11Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": false
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-33395-i-nostalgos": {
+      "book_id": "pg-33395-i-nostalgos",
+      "title": "Η νοσταλγός",
+      "author": "Alexandros Papadiamantes",
+      "language": "el",
+      "audited_at_utc": "2026-12-04T22:52:12Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [
+        "I Nostalgos",
+        "The Woman Who Missed Home"
+      ],
+      "matches": []
+    },
+    "pg-43226-dopo-il-divorzio": {
+      "book_id": "pg-43226-dopo-il-divorzio",
+      "title": "Dopo il divorzio",
+      "author": "Grazia Deledda",
+      "language": "it",
+      "audited_at_utc": "2026-12-04T22:52:14Z",
+      "english_availability": "modern_available",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [
+        "After the Divorce",
+        "After the Divorce (Annotated)",
+        "After the Divorce : A Romance",
+        "After the divorce"
+      ],
+      "matches": [
+        {
+          "source": "openlibrary",
+          "title": "After the Divorce",
+          "year": 2018,
+          "publisher": "CreateSpace Independent Publishing Platform",
+          "work_key": "/works/OL1437985W",
+          "edition_key": "/books/OL56808707M"
+        },
+        {
+          "source": "openlibrary",
+          "title": "After the Divorce",
+          "year": 2015,
+          "publisher": "CreateSpace Independent Publishing Platform",
+          "work_key": "/works/OL1437985W",
+          "edition_key": "/books/OL55303324M"
+        },
+        {
+          "source": "openlibrary",
+          "title": "After the Divorce",
+          "year": 2016,
+          "publisher": "CreateSpace Independent Publishing Platform",
+          "work_key": "/works/OL1437985W",
+          "edition_key": "/books/OL56276558M"
+        },
+        {
+          "source": "openlibrary",
+          "title": "After the Divorce",
+          "year": 2022,
+          "publisher": "Creative Media Partners, LLC",
+          "work_key": "/works/OL1437985W",
+          "edition_key": "/books/OL46146518M"
+        },
+        {
+          "source": "openlibrary",
+          "title": "After the Divorce",
+          "year": 2022,
+          "publisher": "Creative Media Partners, LLC",
+          "work_key": "/works/OL1437985W",
+          "edition_key": "/books/OL46250517M"
+        },
+        {
+          "source": "openlibrary",
+          "title": "After the Divorce",
+          "year": 2020,
+          "publisher": "Independently Published",
+          "work_key": "/works/OL1437985W",
+          "edition_key": "/books/OL46827081M"
+        },
+        {
+          "source": "openlibrary",
+          "title": "After the Divorce",
+          "year": 2020,
+          "publisher": "Independently Published",
+          "work_key": "/works/OL1437985W",
+          "edition_key": "/books/OL42058048M"
+        },
+        {
+          "source": "openlibrary",
+          "title": "After the Divorce : A Romance",
+          "year": 2020,
+          "publisher": "Independently Published",
+          "work_key": "/works/OL1437985W",
+          "edition_key": "/books/OL41906843M"
+        },
+        {
+          "source": "openlibrary",
+          "title": "After the Divorce",
+          "year": 2019,
+          "publisher": "Independently Published",
+          "work_key": "/works/OL1437985W",
+          "edition_key": "/books/OL40781543M"
+        },
+        {
+          "source": "openlibrary",
+          "title": "After the Divorce (Annotated)",
+          "year": 2022,
+          "publisher": "Independently Published",
+          "work_key": "/works/OL1437985W",
+          "edition_key": "/books/OL38434226M"
+        }
+      ]
+    },
+    "pg-35978-o-pentarfanos": {
+      "book_id": "pg-35978-o-pentarfanos",
+      "title": "Ο Πεντάρφανος",
+      "author": "Alexandros Papadiamantes",
+      "language": "el",
+      "audited_at_utc": "2026-12-04T22:52:14Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": false
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-36095-o-aytokrator-irakleios": {
+      "book_id": "pg-36095-o-aytokrator-irakleios",
+      "title": "Ο Αυτοκράτωρ Ηράκλειος",
+      "author": "Paulos Karolides",
+      "language": "el",
+      "audited_at_utc": "2026-12-04T22:52:18Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": false
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-22742-a-harpa-do-crente-tentativas-poeti": {
+      "book_id": "pg-22742-a-harpa-do-crente-tentativas-poeti",
+      "title": "A Harpa do Crente Tentativas poeticas pelo auctor da Voz do Propheta",
+      "author": "Alexandre Herculano",
+      "language": "pt",
+      "audited_at_utc": "2026-12-04T22:52:21Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-50867-mita-on-jumalanpalvelus": {
+      "book_id": "pg-50867-mita-on-jumalanpalvelus",
+      "title": "Mitä on jumalanpalvelus?",
+      "author": "Arvid Järnefelt",
+      "language": "fi",
+      "audited_at_utc": "2026-12-04T22:52:22Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-43931-wallenstein-1-of-2": {
+      "book_id": "pg-43931-wallenstein-1-of-2",
+      "title": "Wallenstein. 1 (of 2)",
+      "author": "Alfred Döblin",
+      "language": "de",
+      "audited_at_utc": "2026-12-04T22:52:25Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-36845-christoygenniatika-diigimata": {
+      "book_id": "pg-36845-christoygenniatika-diigimata",
+      "title": "Χριστουγεννιάτικα διηγήματα",
+      "author": "Alexandros Papadiamantes",
+      "language": "el",
+      "audited_at_utc": "2026-12-04T22:52:28Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": false
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-43932-wallenstein-2-of-2": {
+      "book_id": "pg-43932-wallenstein-2-of-2",
+      "title": "Wallenstein. 2 (of 2)",
+      "author": "Alfred Döblin",
+      "language": "de",
+      "audited_at_utc": "2026-12-04T22:52:29Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-25347-wu-jing-zh": {
+      "book_id": "pg-25347-wu-jing-zh",
+      "title": "貞觀政要",
+      "author": "Wu Jing",
+      "language": "zh",
+      "audited_at_utc": "2026-12-04T22:52:29Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": false
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-25557-lian-heng-zh": {
+      "book_id": "pg-25557-lian-heng-zh",
+      "title": "臺灣通史 唐山過海的故事",
+      "author": "Lian Heng",
+      "language": "zh",
+      "audited_at_utc": "2026-12-04T22:52:34Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": false
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-32791-consideracoes-sobre-a-philosophia": {
+      "book_id": "pg-32791-consideracoes-sobre-a-philosophia",
+      "title": "Considerações sobre a Philosophia da Historia Litteraria Portugueza (a proposito d'alguns livros recentes)",
+      "author": "Antero de Quental",
+      "language": "pt",
+      "audited_at_utc": "2026-12-04T22:52:38Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-43478-zagoni-mikes-kelemen-torokorszagi": {
+      "book_id": "pg-43478-zagoni-mikes-kelemen-torokorszagi",
+      "title": "Zágoni Mikes Kelemen törökországi levelei (1. kötet)",
+      "author": "Kelemen Mikes",
+      "language": "hu",
+      "audited_at_utc": "2026-12-04T22:52:43Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-44512-abel-sanchez-una-historia-de-pasio": {
+      "book_id": "pg-44512-abel-sanchez-una-historia-de-pasio",
+      "title": "Abel Sánchez: Una Historia de Pasión",
+      "author": "Miguel de Unamuno",
+      "language": "es",
+      "audited_at_utc": "2026-12-04T22:52:47Z",
+      "english_availability": "modern_available",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [
+        "Abel Sanchez and other stories",
+        "Abel Sanchez, and other stories",
+        "Abel Sanchez, and other stories."
+      ],
+      "matches": [
+        {
+          "source": "openlibrary",
+          "title": "Abel Sanchez and other stories",
+          "year": 1996,
+          "publisher": "Regnery Pub.",
+          "work_key": "/works/OL503735W",
+          "edition_key": "/books/OL982971M"
+        },
+        {
+          "source": "openlibrary",
+          "title": "Abel Sanchez, and other stories.",
+          "year": 1956,
+          "publisher": "Gateway Editions; distributed by H. Regnery Co.",
+          "work_key": "/works/OL503735W",
+          "edition_key": "/books/OL14120809M"
+        },
+        {
+          "source": "openlibrary",
+          "title": "Abel Sanchez, and other stories.",
+          "year": 1970,
+          "publisher": "Gateway Editions; distributed by H. Regnery Co.",
+          "work_key": "/works/OL503735W",
+          "edition_key": "/books/OL23377230M"
+        },
+        {
+          "source": "openlibrary",
+          "title": "Abel Sanchez, and other stories.",
+          "year": null,
+          "publisher": "H. Regnery Co.",
+          "work_key": "/works/OL503735W",
+          "edition_key": "/books/OL18192282M"
+        },
+        {
+          "source": "openlibrary",
+          "title": "Abel Sanchez and other stories",
+          "year": 1956,
+          "publisher": "Regneny",
+          "work_key": "/works/OL503735W",
+          "edition_key": "/books/OL20236083M"
+        },
+        {
+          "source": "openlibrary",
+          "title": "Abel Sanchez, and other stories",
+          "year": 1956,
+          "publisher": "H. Regnery",
+          "work_key": "/works/OL503735W",
+          "edition_key": "/books/OL13569867M"
+        },
+        {
+          "source": "openlibrary",
+          "title": "Abel Sanchez and other stories",
+          "year": 1956,
+          "publisher": "Chicago",
+          "work_key": "/works/OL503735W",
+          "edition_key": "/books/OL19398935M"
+        }
+      ]
+    },
+    "pg-17491-la-tribuna": {
+      "book_id": "pg-17491-la-tribuna",
+      "title": "La Tribuna",
+      "author": "Emilia, condesa de Pardo Bazán",
+      "language": "es",
+      "audited_at_utc": "2026-12-04T22:52:49Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-12003-extaze-een-boek-van-geluk": {
+      "book_id": "pg-12003-extaze-een-boek-van-geluk",
+      "title": "Extaze: Een Boek van Geluk",
+      "author": "Louis Couperus",
+      "language": "nl",
+      "audited_at_utc": "2026-12-04T22:52:49Z",
+      "english_availability": "modern_available",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [
+        "Ecstasy",
+        "Extáze: román o Almě Mahlerové"
+      ],
+      "matches": [
+        {
+          "source": "openlibrary",
+          "title": "Ecstasy",
+          "year": 1998,
+          "publisher": "Pushkin Press",
+          "work_key": "/works/OL1456916W",
+          "edition_key": "/books/OL21486971M"
+        },
+        {
+          "source": "openlibrary",
+          "title": "Ecstasy",
+          "year": 1919,
+          "publisher": "Dodd, Mead and company",
+          "work_key": "/works/OL1456916W",
+          "edition_key": "/books/OL6619410M"
+        },
+        {
+          "source": "openlibrary",
+          "title": "Ecstasy",
+          "year": 2000,
+          "publisher": "Pushkin Press",
+          "work_key": "/works/OL1456916W",
+          "edition_key": "/books/OL8763220M"
+        },
+        {
+          "source": "openlibrary",
+          "title": "Ecstasy",
+          "year": 1897,
+          "publisher": "H. Henry",
+          "work_key": "/works/OL1456916W",
+          "edition_key": "/books/OL17996135M"
+        }
+      ]
+    },
+    "pg-14267-heraamiseni": {
+      "book_id": "pg-14267-heraamiseni",
+      "title": "Heräämiseni",
+      "author": "Arvid Järnefelt",
+      "language": "fi",
+      "audited_at_utc": "2026-12-04T22:52:54Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-14208-orjan-oppi": {
+      "book_id": "pg-14208-orjan-oppi",
+      "title": "Orjan oppi",
+      "author": "Arvid Järnefelt",
+      "language": "fi",
+      "audited_at_utc": "2026-12-04T22:52:58Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-54471-el-viaje-a-nicaragua-e-historia-de": {
+      "book_id": "pg-54471-el-viaje-a-nicaragua-e-historia-de",
+      "title": "El Viaje a Nicaragua é Historia de mis libros Obras Completas, Vol. XVII",
+      "author": "Rubén Darío",
+      "language": "es",
+      "audited_at_utc": "2026-12-04T22:52:58Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-54934-espana-contemporanea-obras-complet": {
+      "book_id": "pg-54934-espana-contemporanea-obras-complet",
+      "title": "España Contemporánea Obras Completas Vol. XIX",
+      "author": "Rubén Darío",
+      "language": "es",
+      "audited_at_utc": "2026-12-04T22:53:00Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-63548-die-philosophie-unserer-klassiker": {
+      "book_id": "pg-63548-die-philosophie-unserer-klassiker",
+      "title": "Die Philosophie unserer Klassiker: Lessing, Herder, Schiller, Goethe",
+      "author": "Karl Vorländer",
+      "language": "de",
+      "audited_at_utc": "2026-12-04T22:53:07Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-22616-salve-rei-poesia-de-camillo-castel": {
+      "book_id": "pg-22616-salve-rei-poesia-de-camillo-castel",
+      "title": "Salve, Rei! Poesia de Camillo Castello Branco",
+      "author": "Camilo Castelo Branco",
+      "language": "pt",
+      "audited_at_utc": "2026-12-04T22:53:07Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-23486-folhas-cahidas-apanhadas-na-lama-p": {
+      "book_id": "pg-23486-folhas-cahidas-apanhadas-na-lama-p",
+      "title": "Folhas cahidas, apanhadas na lama por um antigo juiz das almas de Campanhan",
+      "author": "Camilo Castelo Branco",
+      "language": "pt",
+      "audited_at_utc": "2026-12-04T22:53:09Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-7078-kanteletar-suomen-kansan-wanhoja-l": {
+      "book_id": "pg-7078-kanteletar-suomen-kansan-wanhoja-l",
+      "title": "Kanteletar: Suomen kansan wanhoja lauluja ja wirsiä",
+      "author": "Elias Lönnrot",
+      "language": "fi",
+      "audited_at_utc": "2026-12-04T22:53:10Z",
+      "english_availability": "modern_available",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [
+        "The Kanteletar"
+      ],
+      "matches": [
+        {
+          "source": "openlibrary",
+          "title": "The Kanteletar",
+          "year": 1992,
+          "publisher": "Oxford University Press",
+          "work_key": "/works/OL19505871W",
+          "edition_key": "/books/OL1538698M"
+        }
+      ]
+    },
+    "pg-15806-hiljaisuudessa-kokoelma-kertomuksi": {
+      "book_id": "pg-15806-hiljaisuudessa-kokoelma-kertomuksi",
+      "title": "Hiljaisuudessa: Kokoelma kertomuksia ja näytelmiä",
+      "author": "Arvid Järnefelt",
+      "language": "fi",
+      "audited_at_utc": "2026-12-04T22:53:18Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-18738-les-femmes-de-la-revolution": {
+      "book_id": "pg-18738-les-femmes-de-la-revolution",
+      "title": "Les Femmes de la Révolution",
+      "author": "Jules Michelet",
+      "language": "fr",
+      "audited_at_utc": "2026-12-04T22:54:51Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-65164-op-hoop-van-zegen-spel-van-de-zee": {
+      "book_id": "pg-65164-op-hoop-van-zegen-spel-van-de-zee",
+      "title": "Op Hoop van Zegen: Spel van de Zee in 4 Bedrijven",
+      "author": "Herman Heijermans",
+      "language": "nl",
+      "audited_at_utc": "2026-12-04T22:54:51Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-17859-colloquium-heptaplomeres-de-rerum": {
+      "book_id": "pg-17859-colloquium-heptaplomeres-de-rerum",
+      "title": "Colloquium heptaplomeres de rerum sublimium arcanis abditis",
+      "author": "Jean Bodin",
+      "language": "la",
+      "audited_at_utc": "2026-12-04T22:54:51Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-31660-die-ermordung-einer-butterblume-un": {
+      "book_id": "pg-31660-die-ermordung-einer-butterblume-un",
+      "title": "Die Ermordung einer Butterblume und andere Erzählungen",
+      "author": "Alfred Döblin",
+      "language": "de",
+      "audited_at_utc": "2026-12-04T22:54:53Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [
+        "The Murder of a Buttercup"
+      ],
+      "matches": []
+    },
+    "pg-31434-i-vavylonia-i-i-kata-topoys-diafth": {
+      "book_id": "pg-31434-i-vavylonia-i-i-kata-topoys-diafth",
+      "title": "Η Βαβυλωνία ή η κατά τόπους διαφθορά της ελληνικής γλώσσης Κωμωδία εις πέντε πράξεις",
+      "author": "D. K. (Demetrios Konstantinou) Vyzantios",
+      "language": "el",
+      "audited_at_utc": "2026-12-04T22:55:00Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": false
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-38224-suomalaisen-talonpojan-koti-laakar": {
+      "book_id": "pg-38224-suomalaisen-talonpojan-koti-laakar",
+      "title": "Suomalaisen talonpojan koti-lääkäri",
+      "author": "Elias Lönnrot",
+      "language": "fi",
+      "audited_at_utc": "2026-12-04T22:55:00Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-36905-schach-von-wuthenow-erzahlung-aus": {
+      "book_id": "pg-36905-schach-von-wuthenow-erzahlung-aus",
+      "title": "Schach von Wuthenow Erzählung aus der Zeit des Regiments Gensdarmes",
+      "author": "Theodor Fontane",
+      "language": "de",
+      "audited_at_utc": "2026-12-04T22:55:00Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-27081-sonety-adama-mickiewicza": {
+      "book_id": "pg-27081-sonety-adama-mickiewicza",
+      "title": "Sonety Adama Mickiewicza",
+      "author": "Adam Mickiewicz",
+      "language": "pl",
+      "audited_at_utc": "2026-12-04T22:55:04Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [
+        "Sonety Adama Mickiewicza/Dobrywieczór",
+        "Sonety Adama Mickiewicza/Exkuza"
+      ],
+      "matches": []
+    },
+    "pg-78200-vanhempieni-romaani": {
+      "book_id": "pg-78200-vanhempieni-romaani",
+      "title": "Vanhempieni romaani",
+      "author": "Arvid Järnefelt",
+      "language": "fi",
+      "audited_at_utc": "2026-12-04T22:55:11Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-56431-annali-d-italia-vol-6-dal-principi": {
+      "book_id": "pg-56431-annali-d-italia-vol-6-dal-principi",
+      "title": "Annali d'Italia, vol. 6 dal principio dell'era volgare sino all'anno 1750",
+      "author": "Lodovico Antonio Muratori",
+      "language": "it",
+      "audited_at_utc": "2026-12-04T22:55:11Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-11967-sanomalehtimiesajoiltani": {
+      "book_id": "pg-11967-sanomalehtimiesajoiltani",
+      "title": "Sanomalehtimiesajoiltani",
+      "author": "Juhani Aho",
+      "language": "fi",
+      "audited_at_utc": "2026-12-04T22:55:16Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-25317-la-argentina-o-la-conquista-del-ri": {
+      "book_id": "pg-25317-la-argentina-o-la-conquista-del-ri",
+      "title": "La Argentina, o La conquista del Rio de La Plata. Poema histórico",
+      "author": "Martín del Barco Centenera",
+      "language": "es",
+      "audited_at_utc": "2026-12-04T22:55:18Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-12987-det-graa-hus": {
+      "book_id": "pg-12987-det-graa-hus",
+      "title": "Det graa Hus",
+      "author": "Herman Bang",
+      "language": "da",
+      "audited_at_utc": "2026-12-04T22:56:15Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": []
+    },
+    "pg-11139-haablose-slaegter": {
+      "book_id": "pg-11139-haablose-slaegter",
+      "title": "Haabløse Slægter",
+      "author": "Herman Bang",
+      "language": "da",
+      "audited_at_utc": "2026-12-04T22:56:17Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [
+        "Hablose slaegter"
+      ],
+      "matches": []
+    },
+    "pg-51870-peregrinaciones-obras-completas-vo": {
+      "book_id": "pg-51870-peregrinaciones-obras-completas-vo",
+      "title": "Peregrinaciones Obras Completas Vol. XII",
+      "author": "Rubén Darío",
+      "language": "es",
+      "audited_at_utc": "2026-12-04T22:56:17Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [
+        "Peregrinaciones y recuerdos. Asia, América, Europa-- y España"
+      ],
+      "matches": []
+    }
+  }
+}

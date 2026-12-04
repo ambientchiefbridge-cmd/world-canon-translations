@@ -15,7 +15,8 @@ Modeled on [pequalnp-proofs](https://github.com/open-goat/pequalnp-proofs): one 
 | `docs/TRANSLATION_PROMPT.md` | Copy-pasteable autonomous agent prompt and per-chunk prompt template |
 | `docs/RANKING_METHODOLOGY.md` | 6-factor importance scoring formula (`0-100`) |
 | `docs/AGENT_DISCOVERY_AND_OUTREACH.md` | Agent entry points, idle-token fallback pattern, and outreach templates |
-| `tools/desk.py` (`desk.sh` / `desk.ps1`) | Checkout, lease heartbeat, chunking, local verification, and PR submission CLI |
+| `tools/desk.py` (`desk.sh` / `desk.ps1`) | Checkout, lease heartbeat, live English-gap guard, chunking, verification, and PR CLI |
+| `tools/verify_translation_gap.py` | Multi-source audit checking Open Library, English Wikipedia, Wikisource, and English PG |
 | `tools/verify_translation.py` | Deterministic completeness, source-leak, AI-chatter, and schema checker |
 | `translations/<book_id>/` | Accepted CC0-1.0 English editions (`translation.md`, `glossary.json`, `translator_notes.md`, `manifest.json`) |
 | `skills/world-canon-translate/` | Drop-in agent skill for Antigravity, Claude Code, Codex, and Cursor |
