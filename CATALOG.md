@@ -1,6 +1,6 @@
 # World Canon Translation Catalog
 
-Updated: 2026-12-04 21:38 UTC | Total works: **119** | Open: **119** | Claimed/In Review: **0** | Completed: **0**
+Updated: 2026-12-04 21:54 UTC | Total works: **119** | Open: **118** | Claimed/In Review: **0** | Completed: **1**
 
 Languages (16): `fi` (10), `es` (9), `hu` (9), `pt` (9), `de` (8), `el` (8), `fr` (8), `it` (8), `nl` (8), `zh` (8), `ca` (7), `sv` (7), `da` (6), `la` (6), `pl` (6), `ru` (2)
 
@@ -8,7 +8,7 @@ Scores combine six weighted factors (`0-100`): Translation Gap (`30%`), Cultural
 
 | Rank | Score | Status | Book ID | Title | Author | Lang | Est. Words | Gap | Source | Translation |
 |---:|---:|---|---|---|---|---|---:|---|---|---|
-| 1 | 96.78 | OPEN | `pg-14816-la-mare-balena` | La Mare-Balena | Víctor Català | `ca` | 22,823 | Untranslated | [PG #14816](https://www.gutenberg.org/ebooks/14816) | - |
+| 1 | 96.78 | DONE | `pg-14816-la-mare-balena` | La Mare-Balena | Víctor Català | `ca` | 22,823 | Untranslated | [PG #14816](https://www.gutenberg.org/ebooks/14816) | [translation.md](translations/pg-14816-la-mare-balena/translation.md) |
 | 2 | 96.66 | OPEN | `pg-10480-kauppa-lopo` | Kauppa-Lopo | Minna Canth | `fi` | 9,634 | Untranslated | [PG #10480](https://www.gutenberg.org/ebooks/10480) | - |
 | 3 | 96.34 | OPEN | `pg-51045-ephemerides-barometricae-mutinense` | Ephemerides Barometricae Mutinenses (anni M.DC.XCIV) Cum Disquisitione Caus | Bernardino Ramazzini | `la` | 20,432 | Untranslated | [PG #51045](https://www.gutenberg.org/ebooks/51045) | - |
 | 4 | 95.80 | OPEN | `pg-13445-suomalaisia-kirjailijoita` | Suomalaisia kirjailijoita | Eino Leino | `fi` | 41,049 | Untranslated | [PG #13445](https://www.gutenberg.org/ebooks/13445) | - |

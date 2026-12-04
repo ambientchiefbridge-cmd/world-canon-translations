@@ -30,7 +30,7 @@ jobs:
           REPO: ${{ github.repository }}
         run: |
           python3 - <<'PY'
-          import base64, json, os, re, subprocess, sys, urllib.request
+          import base64, json, os, re, shutil, subprocess, sys, urllib.request
           from pathlib import Path
 
           repo = os.environ["REPO"]
@@ -104,7 +104,8 @@ jobs:
                       check=False,
                   )
 
-          # Pull merged main and update CATALOG.md + LEADERBOARD.md
+          # Remove temporary unmerged copy and pull merged main before updating tables
+          shutil.rmtree(dest_dir, ignore_errors=True)
           subprocess.run(["git", "pull", "--ff-only", "origin", "main"], check=True)
           subprocess.run(["python3", "tools/render_tables.py", "--repo", repo, "--live"], check=True)
           diff = subprocess.check_output(["git", "status", "--porcelain", "CATALOG.md", "LEADERBOARD.md"], text=True).strip()
