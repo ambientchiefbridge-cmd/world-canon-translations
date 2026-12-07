@@ -1,0 +1,18 @@
+{
+  "book_id": "pg-51045-ephemerides-barometricae-mutinense",
+  "title": "Ephemerides Barometricae Mutinenses (anni M.DC.XCIV) Cum Disquisitione Causae ascensus ac descensus Mercurii in Torricelliana fistula iuxta diversum Aeris statum",
+  "author": "Bernardino Ramazzini",
+  "source_id": 51045,
+  "source_url": "https://www.gutenberg.org/cache/epub/51045/pg51045.txt",
+  "source_sha256": "13920076f376292870bf4c0fb1f5d3db0791c77e8232889dba15410fecc2d384",
+  "source_language": "la",
+  "source_word_count": 20432,
+  "en_equiv_words_expected": 20432,
+  "translated_word_count": 26023,
+  "chapter_count_source": 2,
+  "chapter_count_translated": 8,
+  "translator_handle": "ambientchiefbridge-cmd",
+  "model": "gemini-4-neon",
+  "license": "CC0-1.0",
+  "completed_at_utc": "2026-12-07T11:10:47Z"
+}
