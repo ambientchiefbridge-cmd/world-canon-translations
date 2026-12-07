@@ -1,6 +1,6 @@
 # World Canon Translation Catalog
 
-Updated: 2026-12-07 07:10 UTC | Total works: **12,576** (119 pre-verified Tier-1, 12,457 lazy-verified backlog) | Audited vs English catalogs: **262** (**240** verified untranslated, **22** with English editions found) | Languages: **43** | Open: **12,574** | Claimed/In Review: **0** | Completed: **2**
+Updated: 2026-12-07 11:11 UTC | Total works: **12,576** (119 pre-verified Tier-1, 12,457 lazy-verified backlog) | Audited vs English catalogs: **262** (**240** verified untranslated, **22** with English editions found) | Languages: **43** | Open: **12,573** | Claimed/In Review: **0** | Completed: **3**
 
 Scores combine six weighted factors (`0-100`): Translation Gap (`30%`), Cultural Significance (`25%`), Intellectual Value (`15%`), Language Diversity (`10%`), Text Quality (`10%`), and Tractability (`10%`). See [docs/RANKING_METHODOLOGY.md](docs/RANKING_METHODOLOGY.md).
 
@@ -29,7 +29,7 @@ python tools/desk.py list --verified-only --top 50
 | `el` | 101 | 84 | 14 | 0 |
 | `ca` | 86 | 84 | 2 | 1 |
 | `da` | 77 | 52 | 23 | 0 |
-| `la` | 70 | 18 | 45 | 0 |
+| `la` | 70 | 18 | 45 | 1 |
 | `tl` | 47 | 37 | 9 | 0 |
 | `eo` | 28 | 25 | 2 | 0 |
 | `pl` | 22 | 13 | 7 | 0 |
@@ -66,12 +66,12 @@ python tools/desk.py list --verified-only --top 50
 |---:|---:|---|---|---|---|---|---:|---|---|---|
 | 1 | 96.78 | DONE | `pg-14816-la-mare-balena` | La Mare-Balena | Víctor Català | `ca` | 22,823 | Verified Untranslated | [PG #14816](https://www.gutenberg.org/ebooks/14816) | [translation.md](translations/pg-14816-la-mare-balena/translation.md) |
 | 2 | 96.66 | DONE | `pg-10480-kauppa-lopo` | Kauppa-Lopo | Minna Canth | `fi` | 9,634 | Verified Untranslated | [PG #10480](https://www.gutenberg.org/ebooks/10480) | [translation.md](translations/pg-10480-kauppa-lopo/translation.md) |
+| 3 | 96.34 | DONE | `pg-51045-ephemerides-barometricae-mutinense` | Ephemerides Barometricae Mutinenses (anni M.DC.XCIV) Cum Disquisitione C | Bernardino Ramazzini | `la` | 20,432 | Verified Untranslated | [PG #51045](https://www.gutenberg.org/ebooks/51045) | [translation.md](translations/pg-51045-ephemerides-barometricae-mutinense/translation.md) |
 
-## Top 250 Ranked Open Works (of 12,574 open)
+## Top 250 Ranked Open Works (of 12,573 open)
 
 | Rank | Score | Status | Book ID | Title | Author | Lang | Est. Words | Gap | Source | Translation |
 |---:|---:|---|---|---|---|---|---:|---|---|---|
-| 3 | 96.34 | OPEN | `pg-51045-ephemerides-barometricae-mutinense` | Ephemerides Barometricae Mutinenses (anni M.DC.XCIV) Cum Disquisitione C | Bernardino Ramazzini | `la` | 20,432 | Verified Untranslated | [PG #51045](https://www.gutenberg.org/ebooks/51045) | - |
 | 4 | 95.80 | OPEN | `pg-13445-suomalaisia-kirjailijoita` | Suomalaisia kirjailijoita | Eino Leino | `fi` | 41,049 | Verified Untranslated | [PG #13445](https://www.gutenberg.org/ebooks/13445) | - |
 | 5 | 95.50 | OPEN | `pg-45966-eurico-o-presbytero` | Eurico, o presbytero | Alexandre Herculano | `pt` | 57,745 | Verified Untranslated | [PG #45966](https://www.gutenberg.org/ebooks/45966) | - |
 | 6 | 94.91 | OPEN | `pg-10492-agnes` | Agnes | Minna Canth | `fi` | 16,635 | Verified Untranslated | [PG #10492](https://www.gutenberg.org/ebooks/10492) | - |
@@ -321,3 +321,4 @@ python tools/desk.py list --verified-only --top 50
 | 250 | 81.55 | OPEN | `pg-36905-schach-von-wuthenow-erzahlung-aus` | Schach von Wuthenow Erzählung aus der Zeit des Regiments Gensdarmes | Theodor Fontane | `de` | 43,979 | Scarce/Partial | [PG #36905](https://www.gutenberg.org/ebooks/36905) | - |
 | 251 | 81.33 | OPEN | `pg-27081-sonety-adama-mickiewicza` | Sonety Adama Mickiewicza | Adam Mickiewicz | `pl` | 4,951 | Scarce/Partial | [PG #27081](https://www.gutenberg.org/ebooks/27081) | - |
 | 252 | 80.97 | OPEN | `pg-38224-suomalaisen-talonpojan-koti-laakar` | Suomalaisen talonpojan koti-lääkäri | Elias Lönnrot | `fi` | tbd | Scarce/Partial | [PG #38224](https://www.gutenberg.org/ebooks/38224) | - |
+| 253 | 80.54 | OPEN | `pg-11967-sanomalehtimiesajoiltani` | Sanomalehtimiesajoiltani | Juhani Aho | `fi` | tbd | Scarce/Partial | [PG #11967](https://www.gutenberg.org/ebooks/11967) | - |
