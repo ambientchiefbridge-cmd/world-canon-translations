@@ -1,0 +1,114 @@
+{
+  "entries": [
+    {
+      "source": "Ephemerides Barometricæ Mutinenses",
+      "translation": "Barometric Ephemerides of Modena",
+      "notes": "Title of Ramazzini's daily meteorological and barometric record for Modena across the year 1694."
+    },
+    {
+      "source": "Torricelliana fistula",
+      "translation": "Torricellian tube",
+      "notes": "The mercury barometer glass tube invented by Evangelista Torricelli; rendered consistently as 'Torricellian tube' (and 'glass tube' for 'vitrea fistula')."
+    },
+    {
+      "source": "Mercurius / Hydrargyrum",
+      "translation": "mercury / quicksilver",
+      "notes": "Rendered as 'mercury' throughout technical pressure discussions and 'quicksilver' where the text (or quoted French 'vif-argent') calls for traditional chymical idiom."
+    },
+    {
+      "source": "pyxis",
+      "translation": "cistern",
+      "notes": "The small reservoir or cup holding stagnant mercury at the base of the Torricellian barometer ('pyxide')."
+    },
+    {
+      "source": "pollices / lineæ",
+      "translation": "inches / lines",
+      "notes": "Historical barometer height divisions: 28 vertical inches plus 2 inches divided along the bent arm into 90 lines."
+    },
+    {
+      "source": "Nitrum / particulæ nitrosæ",
+      "translation": "nitre / nitrous particles",
+      "notes": "Key early-modern chemical concept ('aerial nitre', saltpetre/nitrate particles) central to Ramazzini's atmospheric weight theory; period spelling 'nitre' fits 17th-century English natural philosophy."
+    },
+    {
+      "source": "Aeris elater / vis elastica",
+      "translation": "elasticity of the air / elastic force",
+      "notes": "Pneumatic springiness of compressed air described by Boyle and Borelli."
+    },
+    {
+      "source": "Pluvia insensilis / vaporosa",
+      "translation": "insensible rain / vaporous rain",
+      "notes": "Torti's technical distinction between invisible pre-storm atmospheric dampness ('pluvia insensilis') and visible falling drops ('pluvia sensibilis')."
+    },
+    {
+      "source": "Auster / Boreas / Aquilo / Notus / Eurus / Africus / Corus / Euronotus",
+      "translation": "South wind (Auster) / North wind (Boreas) / North-northeast wind (Aquilo) / South wind (Notus) / East-southeast wind (Eurus) / Southwest wind (Africus) / Northwest wind (Corus) / Southeast wind (Euronotus)",
+      "notes": "Classical wind taxonomy kept clear for English readers, using directional English names on routine occurrences and preserving classical wind names where etymology or poetic quotation demands it."
+    },
+    {
+      "source": "Cispadana, & Transpadana Regio",
+      "translation": "Cispadane and Transpadane regions",
+      "notes": "The Po Valley territories south and north of the Po River around Modena."
+    },
+    {
+      "source": "Mons Cimone",
+      "translation": "Mount Cimone",
+      "notes": "Highest peak of the Modenese Apennines, from whose summit Ramazzini notes the Adriatic ('Upper Sea') and Tyrrhenian ('Lower Sea') are visible in May–June."
+    },
+    {
+      "source": "Cucurbitula",
+      "translation": "cupping glass",
+      "notes": "Medical glass vessel heated by a small flame to draw skin inward via reduced internal air pressure, used by Boccabadati as an experimental analogue."
+    },
+    {
+      "source": "Oleum Tartari",
+      "translation": "oil of tartar",
+      "notes": "Concentrated potassium carbonate solution used as a precipitating reagent in 17th-century chymistry."
+    },
+    {
+      "source": "Aquæ fortes / Aqua Regia",
+      "translation": "aqua fortis / aqua regia",
+      "notes": "Period mineral acid names (nitric acid and nitro-hydrochloric acid) retained in standard early-modern English chymical nomenclature."
+    },
+    {
+      "source": "Stibium Diaphoreticum / Mercurius dulcis",
+      "translation": "diaphoretic antimony / sweet mercury",
+      "notes": "Early-modern pharmaceutical compounds cited by Ramazzini to demonstrate atmospheric reabsorption of volatile principles."
+    },
+    {
+      "source": "Academia Cæsareo-Leopoldina Naturæ Curiosorum",
+      "translation": "Imperial Leopoldine Academy of Investigators of Nature",
+      "notes": "The German Imperial Academy of Sciences (Leopoldina), of which Lucas Schröck was President and Ramazzini a Fellow ('Hippocrates III')."
+    },
+    {
+      "source": "Mutina / Bononia / Pisis / Sequana",
+      "translation": "Modena / Bologna / Pisa / the Seine",
+      "notes": "Established English geographic names used consistently across all sections."
+    },
+    {
+      "source": "D. Lucas Schrockius",
+      "translation": "Dr. Lucas Schröck",
+      "notes": "Lucas Schröck (1646–1730), President of the Leopoldina Academy, addressee of Ramazzini's dedication."
+    },
+    {
+      "source": "Jo: Baptista Boccabadatus",
+      "translation": "Giambattista Boccabadati",
+      "notes": "Doctor of Civil and Canon Law (J.U.D.) and Ducal Mathematician of Modena, author of the first appended letter."
+    },
+    {
+      "source": "Franciscus Tortus",
+      "translation": "Francesco Torti",
+      "notes": "Physician and Professor of Medicine at Modena, author of the second appended letter."
+    },
+    {
+      "source": "Athletica plenitudo",
+      "translation": "athletic fullness",
+      "notes": "Galenic medical term for peak vascular repletion just before crisis, applied by Torti to an atmosphere maximally charged with vapors before rainfall."
+    },
+    {
+      "source": "lima rigidiore",
+      "translation": "a stricter file",
+      "notes": "Classical Horatian literary trope for critical stylistic polishing of a manuscript prior to printing."
+    }
+  ]
+}
