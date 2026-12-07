@@ -1,0 +1,124 @@
+{
+  "entries": [
+    {
+      "source": "Kauppa-Lopo",
+      "translation": "Kauppa-Lopo",
+      "notes": "Epithet and book title ('Trade-Lopo' / 'Peddler-Lopo'), kept in Finnish to preserve character identity and Lopo's wordplay on kauppamies ('merchant')."
+    },
+    {
+      "source": "Riitta",
+      "translation": "Riitta",
+      "notes": "Lopo's fellow prisoner in the Jyväskylä lockup (distinct from Riikka, Mrs. Kortman's maid)."
+    },
+    {
+      "source": "Riikka",
+      "translation": "Riikka",
+      "notes": "Mrs. Kortman's housemaid in Jyväskylä (distinct from Riitta, the cellmate)."
+    },
+    {
+      "source": "Römperi / Strömberg",
+      "translation": "Römperi (Strömberg)",
+      "notes": "The turnkey's Swedish surname Strömberg as pronounced by Lopo and locals."
+    },
+    {
+      "source": "vankinihti",
+      "translation": "turnkey",
+      "notes": "Archaic Finnish office (from Swedish fångknekt) for a local jailer or prison guard."
+    },
+    {
+      "source": "löysä",
+      "translation": "vagrancy",
+      "notes": "19th-century legal offense of roaming without employment or parish registration."
+    },
+    {
+      "source": "komesrooti",
+      "translation": "Commercial Councillor",
+      "notes": "Grand Duchy of Finland honorary rank (kommerseråd) granted to prominent merchants, invoked jokingly by Lopo."
+    },
+    {
+      "source": "papinkirja",
+      "translation": "parish certificate",
+      "notes": "Lutheran church-register extract certifying identity, legal standing, and conduct; 'not a single blot' meant a spotless record."
+    },
+    {
+      "source": "nuuska",
+      "translation": "snuff",
+      "notes": "Tobacco snuff both inhaled from a birch-bark snuffbox and packed inside the lip."
+    },
+    {
+      "source": "mörkki",
+      "translation": "dark homespun",
+      "notes": "Eastern Finnish (Savo) term for a dark wool everyday dress or skirt."
+    },
+    {
+      "source": "vehnäskahvit",
+      "translation": "coffee and wheat buns",
+      "notes": "Traditional Finnish hospitality pairing roasted coffee with sweet white wheat bread."
+    },
+    {
+      "source": "maisteri Kortman",
+      "translation": "Magister Kortman",
+      "notes": "19th-century Finnish academic title for a Master of Arts degree holder, Augusta Malm's late husband."
+    },
+    {
+      "source": "säiläportti",
+      "translation": "paling gate",
+      "notes": "Slatted wooden yard gate set between fence posts."
+    },
+    {
+      "source": "vasta",
+      "translation": "birch whisk",
+      "notes": "Eastern Finnish term for the leafy birch bough used for bathing in a sauna."
+    },
+    {
+      "source": "löyly",
+      "translation": "steam",
+      "notes": "Sauna steam rising from water thrown on hot stove stones; also used punningly in street taunts."
+    },
+    {
+      "source": "tukkipatruuna",
+      "translation": "timber baron",
+      "notes": "Wealthy sawmill or forest proprietor, applied to Sarkanen from Viitasaari."
+    },
+    {
+      "source": "laukkuryssä",
+      "translation": "pack-peddler",
+      "notes": "Karelian or Russian itinerant peddler carrying dry goods in a backpack from village to village."
+    },
+    {
+      "source": "puntari / naula",
+      "translation": "steelyard / pound",
+      "notes": "Handheld counterweight balance beam calibrated with notch marks in Finnish pounds (naula, ~425 g)."
+    },
+    {
+      "source": "päre / pärevalkea",
+      "translation": "pine splint / splint-light",
+      "notes": "Thin strip of resinous pine burned in an iron clip for cottage lighting."
+    },
+    {
+      "source": "kalja",
+      "translation": "small beer",
+      "notes": "Mild home-brewed fermented rye malt drink served with rustic meals."
+    },
+    {
+      "source": "markka / penni",
+      "translation": "mark / penni",
+      "notes": "Grand Duchy of Finland currency (100 pennis to 1 mark)."
+    },
+    {
+      "source": "virsta",
+      "translation": "verst",
+      "notes": "Imperial Russian and Finnish distance unit (~1.07 km or two-thirds of a mile)."
+    },
+    {
+      "source": "harjukatu / kauppakatu",
+      "translation": "Ridge Street / Trade Street",
+      "notes": "Jyväskylä town thoroughfares (kept lowercase-generic or capitalized consistently as Ridge Street and Trade Street)."
+    },
+    {
+      "source": "konnesanssi",
+      "translation": "connaissance",
+      "notes": "Fennicized French salon loanword ('acquaintance') used by Augusta's bourgeois guest to mock Lopo."
+    }
+  ]
+}

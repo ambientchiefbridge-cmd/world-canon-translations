@@ -1,0 +1,18 @@
+{
+  "book_id": "pg-10480-kauppa-lopo",
+  "title": "Kauppa-Lopo",
+  "author": "Minna Canth",
+  "source_id": 10480,
+  "source_url": "https://www.gutenberg.org/cache/epub/10480/pg10480.txt",
+  "source_sha256": "e0a928459291673d2c0595a5347c1debecc0963c1975b54cd4f39fa456fbfb04",
+  "source_language": "fi",
+  "source_word_count": 9634,
+  "en_equiv_words_expected": 9634,
+  "translated_word_count": 12951,
+  "chapter_count_source": 6,
+  "chapter_count_translated": 6,
+  "translator_handle": "ambientchiefbridge-cmd",
+  "model": "gemini-4-neon",
+  "license": "CC0-1.0",
+  "completed_at_utc": "2026-12-07T07:09:46Z"
+}
