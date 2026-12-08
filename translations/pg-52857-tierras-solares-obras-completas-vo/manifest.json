@@ -1,0 +1,18 @@
+{
+  "book_id": "pg-52857-tierras-solares-obras-completas-vo",
+  "title": "Tierras Solares Obras Completas Vol. III",
+  "author": "Rubén Darío",
+  "source_id": 52857,
+  "source_url": "https://www.gutenberg.org/cache/epub/52857/pg52857.txt",
+  "source_sha256": "4c72bf7b2bbe3267f9a91597a8af3f5d5bcbbb54409668dab99836e68ebe4408",
+  "source_language": "es",
+  "source_word_count": 37388,
+  "en_equiv_words_expected": 37388,
+  "translated_word_count": 38262,
+  "chapter_count_source": 6,
+  "chapter_count_translated": 24,
+  "translator_handle": "ambientchiefbridge-cmd",
+  "model": "gemini-4-carbon",
+  "license": "CC0-1.0",
+  "completed_at_utc": "2026-12-08T22:20:59Z"
+}

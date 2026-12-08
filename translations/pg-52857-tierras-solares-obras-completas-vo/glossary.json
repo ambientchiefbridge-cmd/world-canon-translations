@@ -1,0 +1,144 @@
+{
+  "entries": [
+    {
+      "source": "Tierras Solares",
+      "translation": "Lands of the Sun",
+      "notes": "Book title and recurring thematic phrase (Chunk 001: \"las tierras solares\"), evoking the sun-drenched Mediterranean, Greece, and Andalusia in contrast to Parisian winter gloom and the northern European \"lands of mist\" (tierras de bruma)."
+    },
+    {
+      "source": "la guerra funesta",
+      "translation": "the disastrous war",
+      "notes": "Darío's elegiac reference to the Spanish-American War of 1898 (the \"Disaster of '98\"), the backdrop of his earlier España contemporánea chronicles; keep the grave historical resonance."
+    },
+    {
+      "source": "nosotros, los americanos",
+      "translation": "we Spanish Americans",
+      "notes": "Used by Nicaraguan-born Darío to mean Hispanic/Latin Americans (e.g., Chunk 006, linking himself to the Cuban poet Zenea); avoid bare \"Americans\" where English readers would assume U.S. citizens."
+    },
+    {
+      "source": "sacar el copo",
+      "translation": "hauling in the copo",
+      "notes": "Traditional Andalusian beach-seine fishing in Málaga, where crews haul a large net (el copo) ashore by hand; retain quotation marks on first appearance to mirror Darío's marking of local usage."
+    },
+    {
+      "source": "boquerones",
+      "translation": "fresh anchovies",
+      "notes": "Málaga's signature small anchovies; Darío likens them on the wet sand to \"living shavings of lead\" (vivas rebanaduras de plomo), so \"fresh anchovies\" preserves the silvery-grey visual simile."
+    },
+    {
+      "source": "paveros",
+      "translation": "turkey-drovers",
+      "notes": "Seasonal drovers who herded live flocks of turkeys through Spanish streets with long staffs before Christmas Eve (Nochebuena), quoted by Darío from Andalusian poet Salvador Rueda."
+    },
+    {
+      "source": "cosas miliunanochescas o monjiles",
+      "translation": "Arabian Nights or convent-made delicacies",
+      "notes": "Darío's playful coinage from Las mil y una noches paired with monjiles (confections made by cloistered Andalusian nuns). Match the whimsical compound rather than flattening it."
+    },
+    {
+      "source": "turrones y mazapanes",
+      "translation": "turrón and marzipan",
+      "notes": "Traditional Spanish Christmas sweets; keep turrón italicized (or gloss lightly as almond nougat only if needed) alongside pestiños (honey-glazed fritters), polvorones (crumbly almond shortbreads), and alfajores (spiced almond-and-honey pastries)."
+    },
+    {
+      "source": "butifarra catalana",
+      "translation": "Catalan butifarra",
+      "notes": "Classic spiced Catalan pork sausage, praised by Darío as egregia (\"illustrious\") alongside Vic salchichones, Rioja and Extremadura chorizos, and morcillas (blood sausages)."
+    },
+    {
+      "source": "criarde",
+      "translation": "*criarde*",
+      "notes": "French loanword (\"garish, loud\") italicized by Darío in Chunk 003 for Calle Larios shop-window displays; keep italicized in French to preserve his polyglot Modernista voice."
+    },
+    {
+      "source": "charcuterie",
+      "translation": "*charcuterie*",
+      "notes": "French term italicized by Darío (\"la charcuterie nacional\") with cosmopolitan irony when praising Spanish cured meats; retain in italics."
+    },
+    {
+      "source": "calle Larios",
+      "translation": "Calle Larios",
+      "notes": "Málaga's fashionable nineteenth-century main thoroughfare (Calle Marqués de Larios); retain the Spanish street name for local color."
+    },
+    {
+      "source": "Jean Moreas",
+      "translation": "Jean Moréas",
+      "notes": "Greek-born French Symbolist poet (1856–1910), cited in Chunk 001 for claiming to find the sky of Greece in Paris; restore the French acute accent in English."
+    },
+    {
+      "source": "el poeta Rueda",
+      "translation": "the poet Rueda",
+      "notes": "Andalusian poet and precursor of Modernismo (1857–1933), whose lively folkloric verse (\"de su banda de pavos en compañía\") Darío quotes in the Málaga Christmas chronicle."
+    },
+    {
+      "source": "Juan R. Jiménez",
+      "translation": "Juan R. Jiménez",
+      "notes": "Young Andalusian poet (1881–1958, future Nobel laureate) whose Arias tristes Darío reviews and quotes in Chunk 006; preserve the abbreviated middle initial when Darío uses it or expand consistently to Juan Ramón Jiménez."
+    },
+    {
+      "source": "Zenea",
+      "translation": "Zenea",
+      "notes": "Cuban Romantic poet Juan Clemente Zenea (1832–1871), hailed by Darío as \"an adorable Cuban Orpheus\" (un adorable orfeo cubano) and paired musically with Góngora and Jiménez."
+    },
+    {
+      "source": "el Peñón",
+      "translation": "the Rock",
+      "notes": "Standard Spanish designation for Gibraltar, viewed across the bay from Algeciras; use capitalized \"the Rock\" to match Darío's emphatic shorthand."
+    },
+    {
+      "source": "Paquito",
+      "translation": "Paquito",
+      "notes": "Diminutive of Francisco; the malagueño guitarist Darío meets aboard the British steamer to Gibraltar, whose colloquial usted speech and patriotic song express popular Spanish sentiment."
+    },
+    {
+      "source": "con ritmo de tango",
+      "translation": "to a tango rhythm",
+      "notes": "Andalusian/flamenco tango (tango de Málaga or de Cádiz) sung to guitar accompaniment, not the Argentine ballroom tango; render cleanly as \"to a tango rhythm\" without adding South American associations."
+    },
+    {
+      "source": "un dinerito",
+      "translation": "a bit of money",
+      "notes": "Colloquial Andalusian diminutive spoken by Paquito; keep the casual, modest spoken ring rather than stiff \"a small sum of money.\""
+    },
+    {
+      "source": "Snobópolis",
+      "translation": "Snobopolis",
+      "notes": "Darío's satirical coinage for tourist-overrun Venice (Chunk 012), fusing English \"snob\" with Greek -polis; preserve the sharp neologism in English."
+    },
+    {
+      "source": "turismo carneril",
+      "translation": "sheep-like tourism",
+      "notes": "Darío's scathing coinage (from carnero, \"sheep/mutton\") mocking mindless flocks of tourists crowding Venetian artistic sanctuaries."
+    },
+    {
+      "source": "aristocracia adventicia, falsa y pentapolitana",
+      "translation": "a parvenu, sham, Pentapolitan aristocracy",
+      "notes": "Biting jab at decadent poseurs at Venice's Hotel Danieli; pentapolitana alludes to the biblical Pentapolis (Sodom and Gomorrah), signaling fashionable vice—keep \"Pentapolitan\" intact."
+    },
+    {
+      "source": "literatura asfaltita",
+      "translation": "Asphaltite literature",
+      "notes": "Wicked double-entendre combining Parisian boulevardier \"asphalt\" fiction with Lacus Asphaltites (the Dead Sea / Sodom); keep the boulevardier sneer and biblical undertone."
+    },
+    {
+      "source": "ainda mais",
+      "translation": "*ainda mais*",
+      "notes": "Portuguese expression (\"even more / furthermore\") dropped in italics by Darío in Chunk 012; keep italicized to preserve his cosmopolitan ironic register."
+    },
+    {
+      "source": "Anadiómena",
+      "translation": "Anadyomene",
+      "notes": "Classical epithet of Aphrodite (\"Rising from the Sea\"), used by Darío to personify Venice in answer to Maurice Barrès's La Mort de Venise."
+    },
+    {
+      "source": "los Esclavones / la Piazzeta",
+      "translation": "the Riva degli Schiavoni / the Piazzetta",
+      "notes": "Venice's waterfront promenade and adjacent square beside St. Mark's Basilica; standardize Darío's Hispanicized/single-t forms to the established Italian-English names."
+    },
+    {
+      "source": "Hofburgtheater / Rathaus / Reichsrath / Schönbrunn",
+      "translation": "Hofburgtheater / Rathaus / Reichsrat / Schönbrunn",
+      "notes": "Imperial Viennese landmarks kept in German by Darío in Chunk 015; retain German proper names (updating archaic Reichsrath to Reichsrat and rendering Santa María Stiegen as Maria am Gestade or Maria Stiegen) alongside Stadtpark, Volksgarten, and the Prater."
+    }
+  ]
+}
