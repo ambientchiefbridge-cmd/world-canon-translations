@@ -1,0 +1,154 @@
+{
+  "entries": [
+    {
+      "source": "Eurico, o presbytero",
+      "translation": "Eurico, the Presbyter",
+      "notes": "Title and protagonist. 'Presbyter' preserves the eighth ministerial order of the Visigothic Church rather than flattening it to modern 'priest'."
+    },
+    {
+      "source": "o Cavalleiro Negro",
+      "translation": "the Black Knight",
+      "notes": "Eurico's anonymous warrior guise at the Battle of the Chryssus and in the rescue from Abdulaziz's camp."
+    },
+    {
+      "source": "Hermengarda",
+      "translation": "Hermengarda",
+      "notes": "Daughter of Duke Favila and sister of Pelagio; kept in Herculano's Latinized Visigothic spelling."
+    },
+    {
+      "source": "Pelagio",
+      "translation": "Pelagio",
+      "notes": "Duke of Cantabria and leader of the Asturian resistance at Covadonga; retains Herculano's Latinate form rather than modern Spanish 'Pelayo'."
+    },
+    {
+      "source": "Ruderico",
+      "translation": "Ruderico",
+      "notes": "Last Visigothic king of Hispania; retains Herculano's Latinate Gothic spelling rather than 'Roderick'."
+    },
+    {
+      "source": "Theodemiro",
+      "translation": "Theodemiro",
+      "notes": "Duke of Corduba (Baetica) and Eurico's close friend, who later strikes a tributary peace with Abdulaziz."
+    },
+    {
+      "source": "Witiza / Sisebuto / Ebbas",
+      "translation": "Witiza / Sisebuto / Ebbas",
+      "notes": "Predecessor Visigothic king and his two sons who betray Ruderico at the Chryssus."
+    },
+    {
+      "source": "Oppas / Juliano",
+      "translation": "Oppas / Juliano",
+      "notes": "Bishop of Hispalis (uncle to Witiza's sons) and Count of Septum (Wali of Sebta), architects of the Visigothic betrayal."
+    },
+    {
+      "source": "Tarik / Musa / Abdulaziz / Mugueiz",
+      "translation": "Tarik / Musa / Abdulaziz / Mugueiz",
+      "notes": "Arab and Maghrebi commanders of the 711 conquest; Mugueiz carries the surname Al-Rumi ('the Roman')."
+    },
+    {
+      "source": "Chrimhilde / Atanagildo / Suintila / Aldephonso / Hermentruda",
+      "translation": "Chrimhilde / Atanagildo / Suintila / Aldephonso / Hermentruda",
+      "notes": "Abbess of the Sorrowful Virgin, the monastery's defending quingentario, his renegade brother, Favila's loyal old buccellario, and the first nun disfigured in the crypt."
+    },
+    {
+      "source": "Gutislo / Sancion / Gudesteu / Astrimiro / Vellido / Bacchiario",
+      "translation": "Gutislo / Sancion / Gudesteu / Astrimiro / Vellido / Bacchiario",
+      "notes": "Pelagio's Lusitanian mountaineer, Gothic outlaw knights at Covadonga, the veteran esculca centenario, and the monk-physician attending Hermengarda."
+    },
+    {
+      "source": "Hespanha / as Hespanhas",
+      "translation": "Spain / the Spains",
+      "notes": "Singular 'Spain' and plural 'the Spains' match Herculano's historical usage across the Visigothic provinces of the Iberian Peninsula."
+    },
+    {
+      "source": "Toletum / Hispalis / Carteia / Corduba / Tárraco / Legio / Emerita / Segisamon",
+      "translation": "Toletum / Hispalis / Carteia / Corduba / Tarraco / Legio / Emerita / Segisamon",
+      "notes": "Ancient Roman-Visigothic city names explicitly preserved by Herculano (see Notes, p. 2) to prevent anachronism with modern Spanish names."
+    },
+    {
+      "source": "Calpe / Chryssus / Sallia / Vinnio / Auseba / Covadonga / Cangas de Onis",
+      "translation": "Calpe / Chryssus / Sallia / Vinnio / Auseba / Covadonga / Cangas de Onis",
+      "notes": "Key topographical landmarks across the southern landing and the Asturian resistance."
+    },
+    {
+      "source": "gardingo",
+      "translation": "gardingo",
+      "notes": "Visigothic court noble rank discussed by Herculano in Notes (p. 9); kept intact as an authentic institutional title."
+    },
+    {
+      "source": "tiuphado / tiuphadia",
+      "translation": "tiuphado / tiuphadia",
+      "notes": "Commander of a thousand-man Visigothic corps ('millenario') and the corps itself; matched directly to Notes (p. 9)."
+    },
+    {
+      "source": "quingentario / centenario / decano / decania",
+      "translation": "quingentario / centenario / decano / decania",
+      "notes": "Subordinate Visigothic officers and units of 500, 100, and 10 men, mirroring the Latinized hierarchy explained in Notes (p. 9)."
+    },
+    {
+      "source": "buccellario",
+      "translation": "buccellario",
+      "notes": "Free armed retainer or client bound to a noble Gothic house; kept in Herculano's form to match Notes (p. 157)."
+    },
+    {
+      "source": "stringe",
+      "translation": "stringe",
+      "notes": "Civil and clerical tunic worn by Visigoths; italicized on first appearance and matched to Notes (p. 13)."
+    },
+    {
+      "source": "ostiario",
+      "translation": "ostiary",
+      "notes": "Lowest of the eight clerical orders of the Visigothic Church, guarding church doors; matches the ministerial list in Notes (p. 16)."
+    },
+    {
+      "source": "amiculo / retíolo",
+      "translation": "amiculum / retiolum",
+      "notes": "Noble Gothic woman's snow-white outer cloak and hairnet; Latinate forms match Notes (p. 46)."
+    },
+    {
+      "source": "frankisk / cateia / borda",
+      "translation": "frankisk / cateia / borda",
+      "notes": "Gothic double-bladed battle-axe, Teutonic throwing-dart, and iron-spiked mace-club; 'frankisk' and 'cateia' align with Notes (p. 70)."
+    },
+    {
+      "source": "ephippia",
+      "translation": "ephippia",
+      "notes": "Woolen saddle-cloth or horse-trapping adopted from Roman cavalry; retained to match Notes (p. 109)."
+    },
+    {
+      "source": "mangoaes",
+      "translation": "mangoaes",
+      "notes": "Berber and African foot-soldiers' heavy jointed war-flails, explained inline by Herculano and documented in Notes (p. 117)."
+    },
+    {
+      "source": "esculcas",
+      "translation": "esculcas",
+      "notes": "Night scouts and outposts contrasted with daytime sentinels ('atalaias') in Notes (p. 90)."
+    },
+    {
+      "source": "cheik / walis / kaiyds / almocadens / almogaures / alfaqui",
+      "translation": "sheikh / walis / kaids / almocadens / almogavars / alfaqui",
+      "notes": "Arabic and Maghrebi titles, military ranks, raiders, and religious jurists used by Herculano and explained in Notes (pp. 67, 153, 197)."
+    },
+    {
+      "source": "almatrah / cendal",
+      "translation": "almatrah / cendal",
+      "notes": "Cushioned floor divan in Abdulaziz's pavilion and Hermengarda's sheer gauze veil; italicized on first appearance in Chapter XIV."
+    },
+    {
+      "source": "aripenne",
+      "translation": "aripenne",
+      "notes": "Ancient Roman-Iberian land measure equal to half a jugerum; kept verbatim to match Notes (p. 270)."
+    },
+    {
+      "source": "sicera",
+      "translation": "cider",
+      "notes": "Medieval Asturian fermented apple drink carried by Gudesteu in Chapter XVI."
+    },
+    {
+      "source": "saudade",
+      "translation": "longing / wistful grief",
+      "notes": "Rendered contextually by sense across prose and canticles so English idioms remain natural."
+    }
+  ]
+}

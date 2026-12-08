@@ -1,0 +1,19 @@
+# Translator Notes — *Eurico, the Presbyter* (Alexandre Herculano, 1844; 5th ed., 1864)
+
+## Voice Contract
+
+1. **Register and era.** Mid-19th-century Portuguese Romantic historical prose, pitched between high archival solemnity and prophetic elegy. Herculano calls the work a *chronica-poema* blending biblical lamentation with northern Eddic severity. The English edition preserves that elevated, sculptural cadence without sliding into fake Tudor costume diction ("prithee," "forsooth") or flat modern essay prose.
+
+2. **Syntax and pacing.** Herculano builds long, architectural periodic sentences packed with parallel clauses, antitheses, and suspended subjects, then breaks them with razor-short verdicts (*"Eurico was, at last, alone."*, *"The wretched woman had, indeed, lost her mind."*). Those contrasts remain intact, alongside the numbered versicles of Eurico's nocturnal meditations (Chapters IV–VII), which follow biblical parallelism line for line.
+
+3. **Social distance and T/V address.** Dialogue, epistles, and hymns use uncontracted *you* and *your* consistently, avoiding jarring switches into *thou/thee*. Formal *vós* distance appears in aristocratic titles ("Duke of Cantabria," "noble lady," "King of the Goths"), ceremonial imperatives, and measured clauses; intimate or impassioned *tu* register emerges through direct vocatives ("O Lord," "My brother," bare names) and abrupt, unadorned bursts of anger or grief.
+
+4. **Proper nouns, titles, and realia.** In his Notes (p. 2), Herculano explains his refusal to modernize ancient Iberian names into medieval or modern Spanish forms. Accordingly, *Toletum*, *Hispalis*, *Legio*, *Emerita*, *Tarraco*, *Chryssus*, *Ruderico*, *Pelagio*, *Hermengarda*, and *Theodemiro* stay in Herculano's Latinized Visigothic spellings rather than Toledo, Seville, León, Mérida, Tarragona, Guadalete, Roderick, or Pelayo. Institutional and military terms examined in his Notes—*gardingo*, *tiuphado*, *tiuphadia*, *quingentario*, *centenario*, *decano*, *buccellario*, *stringe*, *amiculum*, *retiolum*, *frankisk*, *cateia*, *ephippia*, *esculcas*, *mangoaes*, *alfaqui*, and *aripenne*—retain their historical forms, matched verbatim between the narrative text and the endnote lemmas. *Ostiario* becomes *ostiary* to align with the eight Visigothic clerical orders listed in Note p. 16.
+
+5. **Tone floor.** The translation renders Herculano's anti-celibacy polemic, anti-clerical satire, graphic carnage at the Chryssus and Covadonga, the nuns' self-disfigurement and slaughter in Chapter XII, and period Christian-Muslim invective without softening, euphemism, or editorial disclaimers.
+
+## Key Translation Choices
+
+- **Matching endnote lemmas.** Reading Herculano's `NOTAS` before translating Chapter I anchored every quoted phrase across the body text (*"Leuwighild had driven from Spain the last soldiers of the emperors... and breathed his last in Toletum,"* *"We shall round the Green Island,"* *"the entreaties of the old buccellario,"* *"First old Oppas, then Juliano fell"*), so each note points cleanly back to the exact English passage.
+- **Genre shifts across sections.** The 1843 Ajuda Preface sustains polemical philosophical prose; Chapters IV–VII shift into nocturnal psalmody dated by the Hispanic Era (Era 748–749, corresponding to AD 710–711); Chapter VIII shifts to epistolary rhetoric; Chapters IX–XIX drive historical battle narrative; and the final Notes adopt crisp 19th-century philological prose.
+- **Idioms and editorial apparatus.** Physical idioms (such as *suor frio* or *borda* and *mangoaes* combat imagery) retain their concrete sensory domain, while *saudade* is translated contextually (*longing*, *wistful remembrance*) rather than left as an opaque loanword. The 2014 Project Gutenberg editor's preface and final table of corrected typographical errors are preserved in full alongside Herculano's footnote.
