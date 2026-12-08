@@ -1,0 +1,18 @@
+{
+  "book_id": "pg-10492-agnes",
+  "title": "Agnes",
+  "author": "Minna Canth",
+  "source_id": 10492,
+  "source_url": "https://www.gutenberg.org/cache/epub/10492/pg10492.txt",
+  "source_sha256": "33f43607f30b6e06171c936ccb4bbce4c59c3ed0e3dc4f54ec11d01b1650dd70",
+  "source_language": "fi",
+  "source_word_count": 16635,
+  "en_equiv_words_expected": 16635,
+  "translated_word_count": 22105,
+  "chapter_count_source": 8,
+  "chapter_count_translated": 8,
+  "translator_handle": "ambientchiefbridge-cmd",
+  "model": "gemini-4-neon",
+  "license": "CC0-1.0",
+  "completed_at_utc": "2026-12-08T07:08:29Z"
+}
