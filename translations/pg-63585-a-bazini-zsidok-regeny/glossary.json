@@ -1,0 +1,154 @@
+{
+  "entries": [
+    {
+      "source": "Dávid",
+      "translation": "David",
+      "notes": "Elder of the two brothers who escape Suleiman's deportation from Buda and settle in Bazin; proud, passionate, and defiant. Use standard English biblical spelling."
+    },
+    {
+      "source": "József",
+      "translation": "Joseph",
+      "notes": "David's younger brother, a Padua-educated humanist and contemplative counterpart to David's fiery temper. Use standard English biblical spelling."
+    },
+    {
+      "source": "Szappanos Mihály",
+      "translation": "Michael the Soapmaker",
+      "notes": "Head (előljáró) of the Bazin Jewish community and father of Esther and Judith; the text explains his byname comes from his large soapmaking workshop. Render as \"Master Michael\" when called \"Mihály gazda.\""
+    },
+    {
+      "source": "Eszter és Judit",
+      "translation": "Esther and Judith",
+      "notes": "The two daughters of Michael the Soapmaker; seventeen-year-old Esther marries David and anchors him in Bazin. Use standard English biblical spellings."
+    },
+    {
+      "source": "Ferenc gróf / Tamás gróf",
+      "translation": "Count Ferenc / Count Tamás",
+      "notes": "The Hungarian magnate brothers (historical Counts of Szentgyörgy and Bazin) wielding feudal authority over Bazin; retain Hungarian given names to preserve local noble flavor."
+    },
+    {
+      "source": "Gregorovius mester",
+      "translation": "Master Gregorovius",
+      "notes": "The learned inquisitor directing the torture interrogations; render Jacob's desperate direct address \"magiszter úr\" as \"Magister\" to preserve its Latinate legal register."
+    },
+    {
+      "source": "Tóbiás és Gergely",
+      "translation": "Tobias and Gergely",
+      "notes": "Christian workshop hands who aid David; Tobias is a Lutheran journeyman (\"Ha pápista volnék...\"), while Gergely is David's loyal servant who addresses him as \"gazdám\" (\"my master\")."
+    },
+    {
+      "source": "Zakariás / Jakab / Ábrahám",
+      "translation": "Zacharias / Jacob / Abraham",
+      "notes": "Bazin Jewish community members imprisoned and tried in the town hall; standardize all biblical/Jewish given names in English (including Isaac, Simon, Daniel, and Benjamin)."
+    },
+    {
+      "source": "Vaszili",
+      "translation": "Vasily",
+      "notes": "The executioner and torturer obeying Master Gregorovius in the interrogation chamber; normalize Hungarian phonetic spelling to standard English \"Vasily.\""
+    },
+    {
+      "source": "Meylinger gyerek",
+      "translation": "the Meylinger boy",
+      "notes": "The murdered local Christian boy whose death sparks the blood libel charge; preserve the German-burgher family name \"Meylinger.\""
+    },
+    {
+      "source": "Bazin",
+      "translation": "Bazin",
+      "notes": "Historical Hungarian name for Pezinok (German: Bösing), northeast of Pozsony, site of the 1529 blood libel trial. Retain \"Bazin\" throughout to match the title and 16th-century Hungarian setting."
+    },
+    {
+      "source": "Pozsony",
+      "translation": "Pozsony",
+      "notes": "Major royal free city on the Danube (German: Pressburg; modern Bratislava) near Bazin; keep Hungarian toponyms consistent across Kingdom of Hungary towns."
+    },
+    {
+      "source": "Kassa",
+      "translation": "Kassa",
+      "notes": "Upper Hungarian city (modern Košice) where the brothers' kinsman Isaac manages the royal mint; retain Hungarian historical form alongside Bazin and Pozsony."
+    },
+    {
+      "source": "Győr",
+      "translation": "Győr",
+      "notes": "Western Hungarian episcopal seat of the Bishop of Győr, whom David approached for baptism before Ascension Day; retain Hungarian diacritics."
+    },
+    {
+      "source": "Sztambul",
+      "translation": "Stamboul",
+      "notes": "Ottoman capital to which Suleiman ships the Buda royal palace treasures; \"Stamboul\" fits the 1526 historical horizon better than modern \"Istanbul.\""
+    },
+    {
+      "source": "Trient",
+      "translation": "Trent",
+      "notes": "Northern Italian city cited by Gregorovius during torture, evoking the notorious 1475 Simon of Trent blood libel used as a legal and ideological precedent."
+    },
+    {
+      "source": "Szulejman császár",
+      "translation": "Emperor Suleiman",
+      "notes": "Render \"császár\" literally as \"Emperor\" to preserve authentic 16th-century Hungarian usage for the Ottoman ruler, alternating with \"the sultan\" where Biró writes \"a szultán.\""
+    },
+    {
+      "source": "várnagy",
+      "translation": "castellan",
+      "notes": "Commander of the royal castle/fortress of Buda who authorizes the town council (\"városi tanács\") to redistribute abandoned Jewish houses."
+    },
+    {
+      "source": "zsidó község előljárója",
+      "translation": "head of the Jewish community",
+      "notes": "Elected leader or elder representing a Jewish congregation, used for Michael in Bazin and the Jewish community head in Vienna (\"Bécs\")."
+    },
+    {
+      "source": "városbíró",
+      "translation": "Town Magistrate",
+      "notes": "Elected chief municipal judge presiding over the town council and tribunal; render the courtroom vocative \"Városbíró úr!\" as \"Town Magistrate!\" or \"Your Worship!\""
+    },
+    {
+      "source": "főtisztelendő úr / bazini plébános",
+      "translation": "Reverend Father / the parish priest of Bazin",
+      "notes": "Clerical honorific and office of the local Catholic priest sitting on the Bazin tribunal alongside the Town Magistrate."
+    },
+    {
+      "source": "győri püspök őkegyelmessége",
+      "translation": "His Grace the Bishop of Győr",
+      "notes": "Formal aristocratic-ecclesiastical honorific (\"őkegyelmessége\") used by David when demanding the bishop be summoned as a trial witness."
+    },
+    {
+      "source": "városi darabontok",
+      "translation": "town halberdiers",
+      "notes": "Armed municipal guards (from German Trabant) who escort prisoners between the cellar dungeon and the judgment table; distinguish from \"Tamás gróf huszárjai\" (\"Count Tamás's hussars\")."
+    },
+    {
+      "source": "gazda / legény",
+      "translation": "master / journeyman",
+      "notes": "Guild and workshop hierarchy terms: \"Mihály gazda\" (\"Master Michael\"), \"gazdám\" (\"my master\"), and \"legények\" (\"journeymen\" or \"hands\")."
+    },
+    {
+      "source": "magyar forint",
+      "translation": "Hungarian florin",
+      "notes": "The 16th-century Hungarian gold florin (e.g., \"ötven magyar forintot\" = \"fifty Hungarian florins\"), preserving historical weight rather than modernizing to bare \"forint.\""
+    },
+    {
+      "source": "áldozócsütörtök",
+      "translation": "Ascension Day",
+      "notes": "Liturgical feast falling forty days after Easter (May 1529), fixing the chronology of David's journey to Győr and the Bazin arrest."
+    },
+    {
+      "source": "pápista",
+      "translation": "papist",
+      "notes": "Blunt Reformation-era term spoken by the Lutheran journeyman Tobias (\"If I were a papist, I would answer that...\"); keep its sharp period edge rather than softening to \"Catholic.\""
+    },
+    {
+      "source": "Jó tettért jót várj",
+      "translation": "One good turn deserves another",
+      "notes": "Traditional Hungarian proverb spoken by David to Tobias to frame payment as fair reciprocity rather than a bribe."
+    },
+    {
+      "source": "Istennek ajánlom, gazdám",
+      "translation": "God be with you, my master",
+      "notes": "Deferential Hungarian farewell spoken by Gergely (literally \"I commend you to God, my master\"), paired with David's parting \"Isten áldjon meg\" (\"God bless you\")."
+    },
+    {
+      "source": "a sátán nyakán van a lábunk",
+      "translation": "we have our foot on Satan's neck",
+      "notes": "Gregorovius's chilling triumphal idiom after extracting a tortured confession from Jacob; render literally to preserve its sanctimonious cruelty."
+    }
+  ]
+}
