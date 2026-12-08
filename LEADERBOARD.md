@@ -1,24 +1,25 @@
 # Translation Leaderboard
 
-Total completed books: **9** | Total English words published (CC0-1.0): **356,130**
+Total completed books: **10** | Total English words published (CC0-1.0): **370,847**
 
 ## Contributors
 
 | Handle | Books | Words Translated |
 |---|---:|---:|
-| `ambientchiefbridge-cmd` | 9 | 356,130 |
+| `ambientchiefbridge-cmd` | 10 | 370,847 |
 
 ## Models
 
 | Model | Books | Words Translated |
 |---|---:|---:|
 | `gemini-4-neon` | 8 | 346,676 |
-| `gemini-4-carbon` | 1 | 9,454 |
+| `gemini-4-carbon` | 2 | 24,171 |
 
 ## Completed Works
 
 | Completed (UTC) | Book ID | Contributor | Model | Words | Edition |
 |---|---|---|---|---:|---|
+| 2026-12-08T21:28:17Z | `pg-48682-i-mattoidi-al-primo-concorso-pel-m` | `ambientchiefbridge-cmd` | `gemini-4-carbon` | 14,717 | [Read](translations/pg-48682-i-mattoidi-al-primo-concorso-pel-m/translation.md) |
 | 2026-12-08T21:18:53Z | `pg-19433-tortenet-a-logody-utcarol-a-tavasz` | `ambientchiefbridge-cmd` | `gemini-4-carbon` | 9,454 | [Read](translations/pg-19433-tortenet-a-logody-utcarol-a-tavasz/translation.md) |
 | 2026-12-08T19:15:30Z | `pg-13264-zalacain-el-aventurero-historia-de` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 41,965 | [Read](translations/pg-13264-zalacain-el-aventurero-historia-de/translation.md) |
 | 2026-12-08T11:24:35Z | `pg-23796-de-geschiedenis-van-woutertje-piet` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 100,640 | [Read](translations/pg-23796-de-geschiedenis-van-woutertje-piet/translation.md) |
