@@ -1,0 +1,149 @@
+{
+  "entries": [
+    {
+      "source": "Λογιώτατος",
+      "translation": "Pedant",
+      "notes": "Speaker label: PEDANT. Literally 'Most Learned One'; stock satirical figure of the Atticizing Greek scholar who speaks pompous, incomprehensible pseudo-Ancient Greek."
+    },
+    {
+      "source": "Ανατολίτης",
+      "translation": "Anatolian",
+      "notes": "Speaker label: ANATOLIAN. Karamanlid Greek merchant from Kayseri in Asia Minor speaking Turkish-inflected Greek; blunt, earthy, and bewildered by European tavern ways."
+    },
+    {
+      "source": "Πελοποννήσιος (Πούλος Πουλόπουλος)",
+      "translation": "Peloponnesian (Poulos Poulopoulos)",
+      "notes": "Speaker label: PELOPONNESIAN. Moreot produce and livestock trader who mixes rural idioms with pretentious bookish airs and malapropisms; called a 'Moreot' (Μουραΐτης) by the Police Chief."
+    },
+    {
+      "source": "Αστυνόμος Επτανήσιος",
+      "translation": "Ionian Police Chief",
+      "notes": "Speaker label: POLICE CHIEF. Heptanesian (Cephalonian) police magistrate in Nafplion whose speech and reports are packed with Venetian-Italian legalisms."
+    },
+    {
+      "source": "Αλβανός (Τζέλιο Γκέκα / Λιάπης)",
+      "translation": "Albanian (Tzelios Gekas / Liapis)",
+      "notes": "Speaker label: ALBANIAN. Hot-tempered Gheg/Arvanite warrior who shoots the Cretan in the arm over a dialect insult; called 'Liapis' by the Police Chief."
+    },
+    {
+      "source": "Κρης",
+      "translation": "Cretan",
+      "notes": "Speaker label: CRETAN. Proud, lyrical Cretan suitor of Kanella, wounded in the tavern brawl triggered by his regional word for flocks."
+    },
+    {
+      "source": "Χίος",
+      "translation": "Chiote",
+      "notes": "Speaker label: CHIOTE. Lively island merchant from Chios; banter-heavy insular speech with mild Levantine and Italianate expressions (e.g., 'evviva')."
+    },
+    {
+      "source": "Κύπριος",
+      "translation": "Cypriot",
+      "notes": "Speaker label: CYPRIOT. Greek guest from Cyprus whose distinct regional vocabulary and syntax add to the tavern misunderstandings."
+    },
+    {
+      "source": "Ξενοδόχος (Μισέ Μπαστιάς)",
+      "translation": "Innkeeper (Mise Bastias)",
+      "notes": "Speaker label: INNKEEPER. Proprietor of the Frankish-style locanda in Nafplion where the feast and brawl occur; 'Mise' is a Levantine honorific from French 'Monsieur'."
+    },
+    {
+      "source": "Κανέλλα",
+      "translation": "Kanella",
+      "notes": "Speaker label: KANELLA. Beloved of the Cretan; name literally means 'Cinnamon'. Keep transliterated as Kanella."
+    },
+    {
+      "source": "Γαρούφω",
+      "translation": "Garoufo",
+      "notes": "Speaker label: GAROUFO. Elderly nurse and duenna to Kanella; name derives from 'clove/carnation'. Keep transliterated as Garoufo."
+    },
+    {
+      "source": "Γραμματεύς της Αστυνομίας",
+      "translation": "Police Clerk",
+      "notes": "Speaker label: CLERK. Educated police secretary who speaks plain standard Greek and suppresses laughter while taking down the Police Chief's dictation."
+    },
+    {
+      "source": "Ιατρός αμαθής",
+      "translation": "Ignorant Doctor",
+      "notes": "Speaker label: DOCTOR. Pompous quack physician summoned to treat the wounded Cretan."
+    },
+    {
+      "source": "Ναύπλιον",
+      "translation": "Nafplion",
+      "notes": "Peloponnesian port city and provisional capital of revolutionary Greece; setting of the play in 1827."
+    },
+    {
+      "source": "Μουρέας / Πελοπόννησος",
+      "translation": "Morea / Peloponnese",
+      "notes": "Colloquial/Venetian vs. classical name for the Peloponnese. The Police Chief scolds the Peloponnesian for using the bookish 'Peloponnese' instead of 'Morea'."
+    },
+    {
+      "source": "λοκάντα / λοκαντατζής",
+      "translation": "locanda (tavern) / tavern-keeper",
+      "notes": "European-style eating-house/tavern and its keeper (Italian 'locanda' + Turkish agent suffix '-tzi'); unfamiliar to the Anatolian, who expects floor trays, pipes, and cushions."
+    },
+    {
+      "source": "αλά φράγκα",
+      "translation": "Frankish-style (European-style)",
+      "notes": "Western European fashion—tables, chairs, glassware—contrasted with Ottoman-era dining on low trays (sofras) and cushions."
+    },
+    {
+      "source": "τζικίνια",
+      "translation": "sequins",
+      "notes": "Venetian gold coins (zecchini), common currency in the Ionian Islands and Greek ports; the Police Chief promises his constables a hundred sequins for catching the Albanian."
+    },
+    {
+      "source": "Τρυγητής",
+      "translation": "Vintage-month (September)",
+      "notes": "Traditional Greek folk-calendar name for September, used in the Police Chief's 1827 report ('the sixteenth of Vintage-month, 1827')."
+    },
+    {
+      "source": "πήχες",
+      "translation": "ells",
+      "notes": "Traditional linear measure (roughly a cubit/two feet); the Anatolian mocks the Pedant's monstrous compound words as 'fifteen ells' and 'a hundred ells' long."
+    },
+    {
+      "source": "Γεράσιμέ μου!",
+      "translation": "By Saint Gerasimos!",
+      "notes": "Signature Cephalonian exclamation of the Ionian Police Chief, invoking the patron saint of Cephalonia."
+    },
+    {
+      "source": "κουράδια",
+      "translation": "kouradia (flocks / turds)",
+      "notes": "Central dialect collision driving the plot: in Cretan Greek, flocks of sheep; misheard by the Albanian as excrement/filth, sparking the pistol shot. Romanize briefly when needed so the misunderstanding works."
+    },
+    {
+      "source": "κάζο πενσάτο / κάζο ατζιντέντε",
+      "translation": "caso pensato (premeditated) / caso accidentale (accidental)",
+      "notes": "Venetian-Italian legal formulas obsessively repeated by the Police Chief to classify the shooting as premeditated or accidental. Keep mild Italianate flavor with clear English sense."
+    },
+    {
+      "source": "α ρέστο / εζάμηνες / ραπόρτο",
+      "translation": "under arrest (arresto) / examinations / report (rapporto)",
+      "notes": "Recurring Ionian police jargon from Venetian-Italian bureaucracy ('arresto', 'esami', 'rapporto'); render in pompous Italianate-English officialese."
+    },
+    {
+      "source": "κυρ αστρονόμο",
+      "translation": "Mr. Astronomer",
+      "notes": "The Peloponnesian's comic malapropism for 'αστυνόμο' (Police Chief), undercutting his boast that he speaks 'with learning'."
+    },
+    {
+      "source": "Ζευ μακάρων / μακαρόνια",
+      "translation": "O Zeus of the Blessed (Zeu makaron) / macaroni",
+      "notes": "Act II acoustic pun: the Pedant chants an ancient hymn to Zeus ('Zeu makaron'), which the Anatolian mishears as a craving for macaroni. Romanize 'Zeu makaron' alongside the English rendering so the gag lands."
+    },
+    {
+      "source": "εμαχεσάτην / αναστάς",
+      "translation": "fought (emachesatin) / rising up (anastas)",
+      "notes": "Act IV petition puns: the Anatolian mishears the Pedant's Attic dual 'emachesatin' (the two fought) as 'shat himself' and the participle 'anastas' (rising up) as the personal name Anastasis."
+    },
+    {
+      "source": "ελληνικούραις / ρωμαίικα",
+      "translation": "highfalutin Ancient Greek / plain Romaic",
+      "notes": "Central linguistic contrast of the comedy: artificial, overblown Ancient Greek mocked as 'highfalutin Greekery' vs. living everyday vernacular Greek ('Romaic')."
+    },
+    {
+      "source": "Χατζή Μουράτης, αραϊντζής, καϊσερλής",
+      "translation": "Hadji Mouratis, gold-sifter, of Kayseri",
+      "notes": "The Anatolian's late father in the epitaph scene: 'Hadji' denotes a pilgrim to Jerusalem, 'araintzis' an ash-sifter recovering gold dust, and 'Kayserli' a native of Kayseri."
+    }
+  ]
+}

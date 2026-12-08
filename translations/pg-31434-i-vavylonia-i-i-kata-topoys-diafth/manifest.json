@@ -1,0 +1,18 @@
+{
+  "book_id": "pg-31434-i-vavylonia-i-i-kata-topoys-diafth",
+  "title": "Η Βαβυλωνία ή η κατά τόπους διαφθορά της ελληνικής γλώσσης Κωμωδία εις πέντε πράξεις",
+  "author": "D. K. (Demetrios Konstantinou) Vyzantios",
+  "source_id": 31434,
+  "source_url": "https://www.gutenberg.org/cache/epub/31434/pg31434.txt",
+  "source_sha256": "3c9fd71e060e82acec6233750cb6fead47ff661256926bfa24ab4a090aad181e",
+  "source_language": "el",
+  "source_word_count": 16111,
+  "en_equiv_words_expected": 16111,
+  "translated_word_count": 20304,
+  "chapter_count_source": 1,
+  "chapter_count_translated": 64,
+  "translator_handle": "ambientchiefbridge-cmd",
+  "model": "gemini-4-carbon",
+  "license": "CC0-1.0",
+  "completed_at_utc": "2026-12-08T21:32:28Z"
+}
