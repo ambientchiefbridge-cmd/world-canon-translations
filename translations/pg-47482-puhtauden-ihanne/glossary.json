@@ -1,0 +1,144 @@
+{
+  "entries": [
+    {
+      "source": "Puhtauden ihanne",
+      "translation": "The Ideal of Purity",
+      "notes": "Book title (Otava, Helsinki, 1897). Puhtaus denotes moral and sexual purity/chastity; ihanne denotes a guiding ideal in Tolstoyan Christian ethics."
+    },
+    {
+      "source": "Heräämiseni",
+      "translation": "My Awakening",
+      "notes": "Järnefelt's 1894 autobiographical confession, whose opening pages on childhood vice prompted the reader inquiries this treatise answers."
+    },
+    {
+      "source": "Arvid Järnefelt",
+      "translation": "Arvid Järnefelt",
+      "notes": "Author (1861-1932), Finnish writer and leading Finnish exponent of Tolstoyan Christian ethics. Retain native spelling and diacritics."
+    },
+    {
+      "source": "Otava",
+      "translation": "Otava",
+      "notes": "Helsinki publishing house that issued the 1897 first edition. Keep untranslated."
+    },
+    {
+      "source": "Kuopion Uusi Kirjapaino",
+      "translation": "Kuopio New Printing House",
+      "notes": "Imprint on the title page (Kuopion Uudessa Kirjapainossa, 'Printed at Kuopio New Printing House')."
+    },
+    {
+      "source": "Luterus",
+      "translation": "Luther",
+      "notes": "Nineteenth-century Finnish spelling of Martin Luther, introduced as uskonpuhdistaja Luterus ('the Reformer Luther') and critiqued for treating marriage as a physiological necessity rather than a religious truth."
+    },
+    {
+      "source": "Paavali",
+      "translation": "Paul",
+      "notes": "The Apostle Paul, cited for 1 Corinthians 7:9 and grouped with Luther as offering a practical concession rather than a true religious standard."
+    },
+    {
+      "source": "Esipuhe / Liite / Eräs kirje",
+      "translation": "Preface / Appendix / A Letter",
+      "notes": "Structural headings from the table of contents (SISÄLLYS). Keep plain and unadorned to match the austere treatise format."
+    },
+    {
+      "source": "sukupuolinen vietti / sukuvietti",
+      "translation": "sexual impulse (or sexual instinct)",
+      "notes": "Central term across the treatise; bare vietti renders as 'impulse' or 'instinct.' Avoid anachronistic modern terms like 'libido' or 'sex drive.'"
+    },
+    {
+      "source": "pahe",
+      "translation": "vice",
+      "notes": "Järnefelt's blunt nineteenth-century moral term for the solitary sexual habit of childhood and youth referenced from Heräämiseni. Keep 'vice' rather than softening to 'bad habit' or 'addiction.'"
+    },
+    {
+      "source": "lankeemus",
+      "translation": "fall (or lapse)",
+      "notes": "Moral or spiritual relapse into vice, paired repeatedly with katumus ('remorse' or 'repentance')."
+    },
+    {
+      "source": "nuorukaisikä (nuorukaisijässä)",
+      "translation": "youth (or young manhood)",
+      "notes": "Heading of section two (Vietti nuorukaisijässä, archaic 1890s spelling for nuorukaisiässä), denoting adolescence and young manhood."
+    },
+    {
+      "source": "elämänymmärrys",
+      "translation": "understanding of life",
+      "notes": "Core Tolstoyan-Järnefelt concept denoting an inward, spiritual grasp of what life is. Keep distinct from elämänkäsitys throughout the book."
+    },
+    {
+      "source": "elämänkäsitys",
+      "translation": "view of life (or conception of life)",
+      "notes": "One's overarching outlook on existence (väärä elämänkäsitys, 'false view of life'; oikea elämänkäsitys, 'true view of life'), contrasted with worldly or purely hygienic outlooks."
+    },
+    {
+      "source": "elämänohje",
+      "translation": "rule of life",
+      "notes": "Governing principle for human conduct, central to section three (Elämänohjeen voi antaa ainoastaan uskonto, 'Only Religion Can Give a Rule of Life')."
+    },
+    {
+      "source": "elämäntehtävä",
+      "translation": "life's calling (or life's task)",
+      "notes": "The vocation received from God in eternity, set against taking marriage and household care as life's purpose."
+    },
+    {
+      "source": "siveellisyyslaki",
+      "translation": "moral law",
+      "notes": "Nineteenth-century Finnish term for the governing law of morality and sexual ethics, once derived by clergy from Scripture and now sought by scientists in external nature."
+    },
+    {
+      "source": "terveysoppi (terveysopillinen)",
+      "translation": "hygiene / health science (hygienic)",
+      "notes": "Nineteenth-century health science invoked by physicians, naturalists, and (in Järnefelt's critique) Luther and Paul to justify gratifying the sexual impulse."
+    },
+    {
+      "source": "vaikutin",
+      "translation": "motive (or driving motive)",
+      "notes": "Italicized by Järnefelt (_vaikutin_) for the inward spring of action, arguing that only a motive—never mechanical repetition of a name—can stay continually before the mind."
+    },
+    {
+      "source": "papisto / teoloogi",
+      "translation": "the clergy / theologian",
+      "notes": "Institutional church authorities (archaic plural teoloogeihin) contrasted with natural scientists (tiedemiehet) as rival interpreters of the moral law."
+    },
+    {
+      "source": "kirkollinen kanta",
+      "translation": "the ecclesiastical view (or the church's position)",
+      "notes": "Traditional church doctrine grounding sexual morality in God-instituted marriage, contrasted with the naturalist appeal to physical health."
+    },
+    {
+      "source": "luonnon ääni",
+      "translation": "the voice of nature",
+      "notes": "Phrase used by modern naturalists to treat the sexual impulse as a biological directive independent of marriage or ideal love."
+    },
+    {
+      "source": "aistillinen mielentila / henkinen mielentila",
+      "translation": "sensual state of mind / spiritual state of mind",
+      "notes": "Recurring contrast in Eräs kirje naming two mutually opaque states of consciousness between which the struggling individual shifts."
+    },
+    {
+      "source": "omat voimat / Jumalan voima",
+      "translation": "one's own strength / the power of God",
+      "notes": "Central paradox of Eräs kirje: unaided willpower cannot escape the sensual state once gripped by it, whereas living union with God's spirit makes base conduct virtually impossible."
+    },
+    {
+      "source": "oman nurkan rakentaminen (oman nurkan rakentamiset)",
+      "translation": "building one's own corner (or building a private corner for oneself)",
+      "notes": "Vivid Finnish idiom in section three criticizing insular domesticity (alongside yhdyselämä, 'married life,' and perhehuolet, 'family cares') as a retreat from universal love of all people."
+    },
+    {
+      "source": "päihdyttävät juomat",
+      "translation": "intoxicating drinks (or strong drink)",
+      "notes": "Temperance analogy in section three showing that religion rejects intoxicants because they cloud the earnestness of thought and feeling (ajatusten ja tunteitten totisuus), regardless of medical claims."
+    },
+    {
+      "source": "parempi on naida kuin palaa",
+      "translation": "\"it is better to marry than to burn\"",
+      "notes": "Quotation of 1 Corinthians 7:9 via the nineteenth-century Finnish Bible. Preserve recognizable English biblical phrasing."
+    },
+    {
+      "source": "hukuttaa elämänsä löytääksensä sen",
+      "translation": "\"lose his life in order to find it\"",
+      "notes": "Paraphrase of Matthew 10:39 / 16:25 in section three (ihmisen on \"hukuttaminen elämänsä löytääksensä sen\"). Render with crisp biblical English cadence."
+    }
+  ]
+}

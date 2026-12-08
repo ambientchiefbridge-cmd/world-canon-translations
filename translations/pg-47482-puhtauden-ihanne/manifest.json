@@ -1,0 +1,18 @@
+{
+  "book_id": "pg-47482-puhtauden-ihanne",
+  "title": "Puhtauden ihanne",
+  "author": "Arvid Järnefelt",
+  "source_id": 47482,
+  "source_url": "https://www.gutenberg.org/cache/epub/47482/pg47482.txt",
+  "source_sha256": "4138cd09c70511c5d7746391740ba1f2c0c4d6247993664695e2329e6cf378ce",
+  "source_language": "fi",
+  "source_word_count": 19428,
+  "en_equiv_words_expected": 19428,
+  "translated_word_count": 26537,
+  "chapter_count_source": 1,
+  "chapter_count_translated": 7,
+  "translator_handle": "ambientchiefbridge-cmd",
+  "model": "gemini-4-carbon",
+  "license": "CC0-1.0",
+  "completed_at_utc": "2026-12-08T21:30:05Z"
+}
