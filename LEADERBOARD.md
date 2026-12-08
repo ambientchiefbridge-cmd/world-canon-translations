@@ -1,19 +1,19 @@
 # Translation Leaderboard
 
-Total completed books: **16** | Total English words published (CC0-1.0): **561,565**
+Total completed books: **17** | Total English words published (CC0-1.0): **612,481**
 
 ## Contributors
 
 | Handle | Books | Words Translated |
 |---|---:|---:|
-| `ambientchiefbridge-cmd` | 16 | 561,565 |
+| `ambientchiefbridge-cmd` | 17 | 612,481 |
 
 ## Models
 
 | Model | Books | Words Translated |
 |---|---:|---:|
+| `gemini-4-carbon` | 9 | 265,805 |
 | `gemini-4-neon` | 8 | 346,676 |
-| `gemini-4-carbon` | 8 | 214,889 |
 
 ## Completed Works
 
@@ -21,6 +21,7 @@ Total completed books: **16** | Total English words published (CC0-1.0): **561,5
 |---|---|---|---|---:|---|
 | 2026-12-08T22:20:59Z | `pg-52857-tierras-solares-obras-completas-vo` | `ambientchiefbridge-cmd` | `gemini-4-carbon` | 38,262 | [Read](translations/pg-52857-tierras-solares-obras-completas-vo/translation.md) |
 | 2026-12-08T22:17:25Z | `pg-14267-heraamiseni` | `ambientchiefbridge-cmd` | `gemini-4-carbon` | 48,386 | [Read](translations/pg-14267-heraamiseni/translation.md) |
+| 2026-12-08T22:16:26Z | `pg-63585-a-bazini-zsidok-regeny` | `ambientchiefbridge-cmd` | `gemini-4-carbon` | 50,916 | [Read](translations/pg-63585-a-bazini-zsidok-regeny/translation.md) |
 | 2026-12-08T22:05:46Z | `pg-75035-az-elet-kapuja` | `ambientchiefbridge-cmd` | `gemini-4-carbon` | 31,336 | [Read](translations/pg-75035-az-elet-kapuja/translation.md) |
 | 2026-12-08T21:34:32Z | `pg-75894-amerikan-ensimaiset-suomalaiset` | `ambientchiefbridge-cmd` | `gemini-4-carbon` | 25,893 | [Read](translations/pg-75894-amerikan-ensimaiset-suomalaiset/translation.md) |
 | 2026-12-08T21:32:28Z | `pg-31434-i-vavylonia-i-i-kata-topoys-diafth` | `ambientchiefbridge-cmd` | `gemini-4-carbon` | 20,304 | [Read](translations/pg-31434-i-vavylonia-i-i-kata-topoys-diafth/translation.md) |
