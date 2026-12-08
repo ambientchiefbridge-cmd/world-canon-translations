@@ -1,0 +1,144 @@
+{
+  "entries": [
+    {
+      "source": "I mattoidi / mattòidi",
+      "translation": "The Mattoids / mattoids",
+      "notes": "Cesare Lombroso's psychiatric category for semi-sane cranks with grandiose, graphomaniacal obsessions who function normally in everyday life. Keep the established English Lombrosian term rather than softening to 'cranks' or collapsing Dossi's explicit distinction between 'mattoidi' and outright 'pazzi' (madmen)."
+    },
+    {
+      "source": "Vittorio Emanuele II",
+      "translation": "Victor Emmanuel II",
+      "notes": "First King of unified Italy (1820-1878), whose national monument in Rome (the Vittoriano) was the subject of the 1880-1882 first competition. Use the standard English royal name."
+    },
+    {
+      "source": "Re Galantuomo",
+      "translation": "the Honest King (Re Galantuomo)",
+      "notes": "Popular Italian royal sobriquet for Victor Emmanuel II ('King Honest-Man'). Render with the Italian epithet glossed on first occurrence, then use 'the Honest King' consistently."
+    },
+    {
+      "source": "amico LOMBROSO / insigne LOMBROSO",
+      "translation": "friend Lombroso / illustrious Lombroso",
+      "notes": "Renowned Italian psychiatrist and criminologist (1835-1909), author of 'Genio e follia' and theorist of the 'mattoide,' to whom Dossi addresses the italicized prefatory letter."
+    },
+    {
+      "source": "Casa Editrice A. Sommaruga e C.",
+      "translation": "A. Sommaruga & Co., Publishers",
+      "notes": "Leading 1880s Roman literary publisher run by Angelo Sommaruga; keep 'Via Umiltà — Palazzo Sciarra' (noting the 1884 title-page typo 'Palazzo Sciarro' only if needed in translator notes)."
+    },
+    {
+      "source": "bozzetti (sg. bozzetto)",
+      "translation": "sketch-models / models",
+      "notes": "Sculptural maquettes, architectural models, and design submissions at the Rome exhibition. Use 'models' or 'sketch-models' by context, preserving Dossi's ironic diminutives (e.g., 'pòveri bozzetti' -> 'poor little models')."
+    },
+    {
+      "source": "«il lùcido»",
+      "translation": "'tracing paper'",
+      "notes": "Drafting term for tracing paper; Dossi uses it in quotation marks to skewer derivative academic competitors whose daring never goes beyond tracing existing monuments."
+    },
+    {
+      "source": "la burocrazìa dell'arte",
+      "translation": "the bureaucracy of art",
+      "notes": "Signature Scapigliatura gibe at state academies, official juries, and derivative civic architecture that Dossi contrasts unfavorably with the wild ambition of the mattoids."
+    },
+    {
+      "source": "carta bancaria",
+      "translation": "banknotes / bank paper",
+      "notes": "Sardonic contrast with marble ('gli onori, se non del marmo, della carta bancaria'): refers to the cash prize paid to the winning first-competition entry (by Henri-Paul Nénot), which was never executed in stone."
+    },
+    {
+      "source": "aqua alle corde",
+      "translation": "'Acqua alle corde!' ('Water on the ropes!')",
+      "notes": "Famous Roman cry shouted by the sailor Bresca in 1586 to save the Vatican obelisk during Domenico Fontana's raising despite Pope Sixtus V's order of silence; Dossi uses it for an outsider's bold interjection when experts remain silent. Gloss briefly on first use or in a note."
+    },
+    {
+      "source": "orecchiante",
+      "translation": "dilettante playing by ear / amateur",
+      "notes": "Literally a musician who plays by ear without formal training; Dossi's self-deprecating pose as an amateur encroaching on Lombrosian psychiatry."
+    },
+    {
+      "source": "stillare lo spìrito",
+      "translation": "distill spirit / extract spirits",
+      "notes": "Double pun in the preface: 'spìrito' means both distilled alcohol (spirits from potatoes) and intellectual wit/essence. Pair with 'spirits' or 'spirit' so the distillery joke lands cleanly."
+    },
+    {
+      "source": "ingegno grigio di fòsforo",
+      "translation": "mind richer in gray phosphorus / brains with more gray phosphorus",
+      "notes": "Period physiological metaphor equating cerebral phosphorus with gray matter and intellect ('un ingegno molto più grigio di fòsforo'). Keep the concrete scientific imagery rather than smoothing it into 'smarter.'"
+    },
+    {
+      "source": "baràttoli del mio spìrito",
+      "translation": "specimen jars of my mind",
+      "notes": "Mock-medical image of preserving absurd entries like anatomical specimens in Dossi's 'pathological museum of my writings' ('musèo patològico de' scritti mièi')."
+    },
+    {
+      "source": "saltare una staggionata",
+      "translation": "clearing a fence / vaulting a wooden rail",
+      "notes": "Regional/Tuscan variant of 'staccionata' (wooden fence/paddock rail). Preserves Dossi's comic deflation contrasting mattoid ambition ('volare alle stelle') with timid academic mediocrity."
+    },
+    {
+      "source": "seste",
+      "translation": "compasses / dividers",
+      "notes": "Traditional Italian drafting/architectural term for compasses or calipers, paired with chisel and pencil ('nè scalpello nè matita nè seste')."
+    },
+    {
+      "source": "Conconi, Otto, Amèndola, Ximènes",
+      "translation": "Conconi, Otto, Amendola, Ximenes",
+      "notes": "Four artists and sculptors praised by Dossi as benchmarks of artistic sanity in the competition (Luigi Conconi, Martin Paul Otto, Giovanni Battista Amendola, Ettore Ximenes). Retain surnames without Dossi's Italian pronunciation accents."
+    },
+    {
+      "source": "sig. Luigi Gatteschi",
+      "translation": "Signor Luigi Gatteschi",
+      "notes": "Competitor No. 142, creator of a huge papier-mâché triumphal arch crowned by opaque crystal clouds and a bronze equestrian king. Keep Italian honorific 'Signor' for Italian entrants."
+    },
+    {
+      "source": "Per aspera ad astra",
+      "translation": "Per aspera ad astra",
+      "notes": "Latin competition motto ('Through hardships to the stars') of German entrant No. 162, who proposed a black-marble triad of Victor Emmanuel II, Umberto I, and the Prince of Naples. Keep Latin mottoes italicized in the original."
+    },
+    {
+      "source": "Umberto I",
+      "translation": "Umberto I",
+      "notes": "King of Italy (r. 1878-1900), son and successor of Victor Emmanuel II; keep standard Italian regnal form used in English."
+    },
+    {
+      "source": "il principino di Napoli",
+      "translation": "the young Prince of Naples",
+      "notes": "Young Victor Emmanuel of Savoy (future King Victor Emmanuel III), depicted by German entrant No. 162 in tailcoat and white tie holding the tablets of the law."
+    },
+    {
+      "source": "ara / guglia ottagonale",
+      "translation": "altar-base / octagonal spire",
+      "notes": "Classical architectural term for the monumental square altar-plinth supporting the octagonal spire ('guglia ottagonale') in English entrant No. 296 ('U.S.A.')."
+    },
+    {
+      "source": "putto (pl. putti)",
+      "translation": "putto (pl. putti)",
+      "notes": "Standard art-historical borrowing for the allegorical winged/cherubic child figures populating competitor allegory keys (e.g., 'Putto con face — Lucìfero, il Progresso')."
+    },
+    {
+      "source": "Mole Adriana",
+      "translation": "Hadrian's Mausoleum",
+      "notes": "Classical name of Castel Sant'Angelo in Rome, mocked in Postilla [1] alongside the Tomb of Caecilia Metella ('sepolcro di Cecilia Metella') as reduced by plagiarizing entrants to a parlor stove ('ridotti a stufa')."
+    },
+    {
+      "source": "il Pàntheon schiacciato a panettone",
+      "translation": "the Pantheon squashed into a panettone",
+      "notes": "Classic Milanese domed Christmas bread; quintessential Milanese Scapigliatura joke when Dossi ridicules the Pantheon 'squashed into a panettone.' Leave untranslated so the comic shape and Milanese bite stay intact."
+    },
+    {
+      "source": "tempio tiburtino della Sibilla / calotta cattòlica",
+      "translation": "Temple of the Sibyl at Tivoli / Catholic dome",
+      "notes": "Ancient circular Roman temple at Tivoli, lampooned in Postilla [1] for having a 'calotta cattòlica' (a Catholic dome/skullcap cupola) clapped onto it. Preserve the ecclesiastical architectural pun."
+    },
+    {
+      "source": "colonna Trajana / arco di Settimio Severo",
+      "translation": "Trajan's Column / Arch of Septimius Severus",
+      "notes": "Roman landmarks stacked atop one another in plagiarized designs so the column's solid mass rests directly over the empty void of the central arch ('col pieno della sua mole a poggiare sul vuoto della porta di mezzo'). Keep exact classical architectural names and structural contrast."
+    },
+    {
+      "source": "POSTILLE",
+      "translation": "NOTES",
+      "notes": "Dossi's numbered endnotes appended after Section IV (e.g., [1], [2]); preserve every note, cross-referenced entry number, and competition motto verbatim in placement and numbering."
+    }
+  ]
+}

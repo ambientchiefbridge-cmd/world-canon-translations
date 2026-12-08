@@ -1,0 +1,18 @@
+{
+  "book_id": "pg-48682-i-mattoidi-al-primo-concorso-pel-m",
+  "title": "I mattoidi al primo concorso pel monumento in Roma a Vittorio Emanuele",
+  "author": "Carlo Dossi",
+  "source_id": 48682,
+  "source_url": "https://www.gutenberg.org/cache/epub/48682/pg48682.txt",
+  "source_sha256": "cc5d30b3fda9a33e3728d4f630c0327b9610fa83ce572d5e17255ca748f1fce4",
+  "source_language": "it",
+  "source_word_count": 13343,
+  "en_equiv_words_expected": 13343,
+  "translated_word_count": 14717,
+  "chapter_count_source": 7,
+  "chapter_count_translated": 13,
+  "translator_handle": "ambientchiefbridge-cmd",
+  "model": "gemini-4-carbon",
+  "license": "CC0-1.0",
+  "completed_at_utc": "2026-12-08T21:28:17Z"
+}
