@@ -1,0 +1,154 @@
+{
+  "entries": [
+    {
+      "source": "koltta (pl. koltat, gen. kolttain)",
+      "translation": "Skolt (pl. Skolts; Skolt Sámi)",
+      "notes": "Eastern Sámi people of the Kola Peninsula, Petsamo, Patsjoki, and Suonikylä. Render as 'Skolt' (pl. 'Skolts') in running text to match Paulaharju's concise 1921 usage, introducing 'Skolt Sámi' in front matter and notes."
+    },
+    {
+      "source": "Venäjän lappalainen / lappalainen",
+      "translation": "Russian Lapp / Lapp",
+      "notes": "Period 1921 Finnish ethnonym for Sámi people broadly. Retain 'Lapp' / 'Russian Lapp' where Paulaharju uses the period term so his contrast with the Skolt speaker's own endonym 'saamekiil' ('the Sámi tongue') remains audible; explain historical usage in translator notes."
+    },
+    {
+      "source": "siida",
+      "translation": "siida",
+      "notes": "Traditional Sámi socio-territorial community and shared herding/fishing domain. Keep 'siida' untranslated in roman type whenever referring to the community unit, distinguishing it from physical seasonal settlements."
+    },
+    {
+      "source": "talvikylä / kevätpaikka / kesäpaikka",
+      "translation": "winter village / spring camp / summer camp",
+      "notes": "Seasonal settlement sites of the Skolt annual migration cycle (Ch. 5). Translate Paulaharju's Finnish compounds literally and consistently rather than collapsing them into generic 'villages' or 'camps'."
+    },
+    {
+      "source": "kota (turvekota, syyskota, kotamaa)",
+      "translation": "kota (turf kota, autumn kota, kota floor)",
+      "notes": "Traditional conical or turf-covered Sámi dwelling (distinct from the Russian-style timber cabin). Retain 'kota' in roman type after first gloss, with literal modifiers such as 'turf kota', 'autumn kota', and 'kota floor' (kotamaa)."
+    },
+    {
+      "source": "pirtti (pirtinröttelö)",
+      "translation": "log cabin (tumbledown cabin)",
+      "notes": "Small squared-log winter dwelling built in Skolt winter villages (Ch. 6). Render as 'cabin' or 'log cabin' (and 'tumbledown little black cabin' for 'pieni musta pirtinröttelö') to preserve the architectural contrast with the conical or turf kota."
+    },
+    {
+      "source": "ahkio",
+      "translation": "ahkio",
+      "notes": "Traditional boat-shaped, keelless Sámi sled drawn by a single reindeer for hauling provisions, gear, children, and sheep during seasonal migrations. Retain 'ahkio' in roman type throughout."
+    },
+    {
+      "source": "raito",
+      "translation": "raito (reindeer train)",
+      "notes": "Single-file caravan of harnessed draft reindeer drawing loaded ahkios across the snow. Keep 'raito' in roman type after first contextual gloss ('reindeer train, or raito')."
+    },
+    {
+      "source": "saani",
+      "translation": "saani (reindeer sleigh)",
+      "notes": "Light runner-sleigh (from Russian 'sani') pulled by a reindeer team for fast travel and courtship rides across winter woods, distinct from the boat-shaped ahkio. Keep italicized or glossed on first use."
+    },
+    {
+      "source": "härkä / vaadin",
+      "translation": "bull reindeer / doe reindeer",
+      "notes": "Standard Finnish reindeer-herding terms for male (bull/draft ox) and adult female (doe) reindeer, used across herding and hide-trade passages (e.g., pair of hides priced at 5 rubles in Kola). Keep consistent across all chapters."
+    },
+    {
+      "source": "jonn-nejpi (suuri puukko)",
+      "translation": "*jonn-nejpi* (large puukko)",
+      "notes": "Paulaharju's Skolt Sámi term for the heavy, bright-bladed knife driven behind the foreleg into the heart at the autumn slaughter tree ('surmapetäjä'). Keep the Skolt term italicized with gloss and retain 'puukko' in roman type."
+    },
+    {
+      "source": "vörr-tshovje (verimaha)",
+      "translation": "*vörr-tshovje* (blood-paunch)",
+      "notes": "Reindeer rumen turned inside out, cleaned, filled with ladled thoracic blood, tied shut, and frozen or dried for winter food. Preserve Paulaharju's italicized Skolt term alongside 'blood-paunch'."
+    },
+    {
+      "source": "kruppi (kruppeina)",
+      "translation": "*kruppi* (whole dressed carcass)",
+      "notes": "Unbutchered reindeer carcass purchased whole by Norwegian buyers to prevent sellers from skimming off the thick back fat before weighing. Keep italicized with English gloss."
+    },
+    {
+      "source": "suonirihma",
+      "translation": "sinew thread",
+      "notes": "Tough sewing thread stripped from reindeer leg tendons (severed high at the knee joint rather than the hock for extra length), used on birchbark vessels, boots, and garments. Translate consistently as 'sinew thread'."
+    },
+    {
+      "source": "rove (tuohiseppä, ueirr)",
+      "translation": "birchbark vessel (birchbark-maker, *ueirr* bone awl)",
+      "notes": "Sewn birchbark containers (poartti, kueshshi, loastu, keyliki, tshuatti) crafted with a puukko and a small bone awl ('ueirr') and marked on the base with knife-scored protective crosses ('crossing', ristiä). Keep Skolt vessel names italicized and render 'tuohiseppä' as 'birchbark-maker' or 'birchbark-smith'."
+    },
+    {
+      "source": "tiella",
+      "translation": "*tiella* (birchbark dining mat)",
+      "notes": "Broad birchbark sheet formerly spread on the earthen kota floor as a dining mat at mealtimes (Ch. 13). Retain Paulaharju's italicized Skolt term with gloss."
+    },
+    {
+      "source": "vuaddi-letti (juuriastia)",
+      "translation": "*vuaddi-letti* (woven root vessel)",
+      "notes": "Household vessels (flour caskets, lidded boxes, bowls, sugar boxes) woven by skilled Skolt women from boiled, split pine-root strands, alongside root nets and seine ropes spun with a 'kielli' reel and 'vadzatem-naldi' root spindle. Keep Skolt terms italicized with glosses."
+    },
+    {
+      "source": "kämmu-suein (kenkäheinä)",
+      "translation": "*kämmu-suein* (shoe-hay)",
+      "notes": "Sedge grass gathered by Skolt women from shady willow-lined coves and worked into soft insulating lining for reindeer-skin boots. Keep Paulaharju's italicized Skolt term with 'shoe-hay'."
+    },
+    {
+      "source": "noita",
+      "translation": "noita (shaman)",
+      "notes": "Traditional Sámi spirit-specialist and sorcerer, as in the lethal contest of power ('voimainkoetus') between the noita of Kildin and old man Korneli (Ch. 17). Render as 'noita' (or 'shaman' where generic) without modern fantasy or New Age overtones."
+    },
+    {
+      "source": "oikeauskoinen",
+      "translation": "Orthodox (Russian Orthodox)",
+      "notes": "Standard 1921 Finnish term for Russian/Eastern Orthodoxy (Ch. 16, 'Oikeauskoinen koltta'), marking the confessional identity of the Kola Skolts in contrast to Lutheran western Sámi. Render as 'Orthodox' (or 'Russian Orthodox' on first contextual mention)."
+    },
+    {
+      "source": "paarne / niejta (pl. paarnet, niejtat)",
+      "translation": "*paarne* (lad) / *niejta* (maiden)",
+      "notes": "Paulaharju's Skolt Sámi terms for unmarried young men and young women during winter-village dances, sleigh rides, and courtship rivalries (such as Suonikylä lads courting the youngest daughter of Glusih of Nuortijärvi in Ch. 18). Keep italicized with English gloss."
+    },
+    {
+      "source": "Monn tiervan! (\"Mene terveenä!\")",
+      "translation": "*\"Monn tiervan!\"* (\"Go in health!\")",
+      "notes": "Traditional Skolt Sámi parting blessing shouted by villagers seeing families off from the winter village to spring camps (Ch. 4). Keep the Skolt farewell italicized followed by Paulaharju's parenthetical gloss translated into English."
+    },
+    {
+      "source": "Suonikylän seitsemän sukua (Moshnikov, Fofonov, Gaurilov, Feodorov, Semenov, Sverlov, Kiprianov)",
+      "translation": "the seven clans of Suonikylä (Moshnikov, Fofonov, Gaurilov, Feodorov, Semenov, Sverlov, Kiprianov)",
+      "notes": "The seven hereditary Skolt families dividing Suonikylä's hunting and fishing territories (including Ontrei Fofonov, whom Paulaharju visited in 1910). Preserve Paulaharju's exact Latinized Russian-Orthodox surname spellings throughout."
+    },
+    {
+      "source": "Kuollan-Lappi / Kuolla",
+      "translation": "Kola Lapland / Kola",
+      "notes": "The Sámi-inhabited interior and coastal lands of the Kola Peninsula and the historic town of Kola. Use 'Kola Lapland' consistently for 'Kuollan-Lappi', reserving 'the peninsula' for Paulaharju's 'niemimaa'."
+    },
+    {
+      "source": "Suonikylä / Nuortijärvi / Patsjoki / Petsamo",
+      "translation": "Suonikylä / Nuortijärvi / Patsjoki / Petsamo",
+      "notes": "Core Skolt districts, winter villages, and borderland rivers of western Kola Lapland (alongside Kildin, Ponoi, Akkala, Ristikenttä, and Luttojoki -> Lutto River, Inarinjärvi -> Lake Inari). Retain Finnish/Skolt settlement names unchanged and translate Finnish river/lake generics only in compound names like Luttojoki and Inarinjärvi."
+    },
+    {
+      "source": "-jaur (Madzas-jaur, Puoldzik-jaur, Tshuörve-jaur)",
+      "translation": "-jaur (Madzas-jaur, Puoldzik-jaur, Tshuörve-jaur)",
+      "notes": "Skolt Sámi generic suffix for 'lake' used across Paulaharju's wilderness itineraries and clan territory lists. Retain '-jaur' intact; note minor source spelling variants (e.g., 'Puoldzig-jaur' in Ch. 1 vs. 'Puoldzik-jaur' in Ch. 4) and standardize to one form per lake in the translation while documenting the variant in the glossary."
+    },
+    {
+      "source": "syrjäänit / samojeedit",
+      "translation": "Zyryans / Samoyeds",
+      "notes": "Historical 1921 Finnish ethnonyms (Ch. 3) for the Komi (Zyryan) and Nenets (Samoyed) herding peoples who settled in Kola Lapland. Retain 'Zyryans' and 'Samoyeds' to match the 1921 text, identifying their modern names (Komi, Nenets) in translator notes."
+    },
+    {
+      "source": "äyri / rupla",
+      "translation": "øre / ruble",
+      "notes": "Pre-First World War Norwegian and Russian currencies cited in Paulaharju's trade footnotes (e.g., 40–50 øre per kg of reindeer meat in Norway; 5 rubles per pair of hides in Kola). Render 'äyri' as Norwegian 'øre' in Norwegian trade contexts and 'rupla' as 'ruble'."
+    },
+    {
+      "source": "tunturi / jänkä / korpi / salo / kiveliö",
+      "translation": "fell / open bog / spruce-wilds / deep woods / stony wilds",
+      "notes": "Paulaharju's concrete Finnish terrain vocabulary for subarctic habitats. Differentiate each term consistently by landform rather than collapsing all five into 'wilderness' (reserving 'wilderness' for 'erämaa' and 'backcountry' for 'sydänmaa')."
+    },
+    {
+      "source": "insinööri J. H. Luoma",
+      "translation": "Engineer J. H. Luoma",
+      "notes": "Finnish surveyor who led the 1910 Finnish-Russian border-clearing expedition from Kuhmoniemi past Patsjoki to the Norwegian frontier, during which Paulaharju first encountered Skolt Sámi families and took his earliest notes and photographs."
+    }
+  ]
+}
