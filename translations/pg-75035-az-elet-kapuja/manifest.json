@@ -1,0 +1,18 @@
+{
+  "book_id": "pg-75035-az-elet-kapuja",
+  "title": "Az élet kapuja",
+  "author": "Ferenc Herczeg",
+  "source_id": 75035,
+  "source_url": "https://www.gutenberg.org/cache/epub/75035/pg75035.txt",
+  "source_sha256": "0e114192a07baaa263599347e4bcacfd9937d1d6709d69db4837d4f253b940ca",
+  "source_language": "hu",
+  "source_word_count": 24648,
+  "en_equiv_words_expected": 24648,
+  "translated_word_count": 31336,
+  "chapter_count_source": 1,
+  "chapter_count_translated": 22,
+  "translator_handle": "ambientchiefbridge-cmd",
+  "model": "gemini-4-carbon",
+  "license": "CC0-1.0",
+  "completed_at_utc": "2026-12-08T22:05:46Z"
+}

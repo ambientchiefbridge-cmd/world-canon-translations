@@ -1,0 +1,149 @@
+{
+  "entries": [
+    {
+      "source": "Az Élet Kapuja",
+      "translation": "the Gate of Life",
+      "notes": "Book title and central recurring metaphor (Chunk 002; echoed by 'nagykapu', 'the great gate', in Chunk 007): the threshold into Western civilization, sunlight, and historical survival that the papacy represents for Hungary. Capitalize in titles and when echoing Cardulo's phrase."
+    },
+    {
+      "source": "Bakócz Tamás",
+      "translation": "Tamás Bakócz",
+      "notes": "Cardinal, Archbishop of Esztergom, and titular Latin Patriarch of Constantinople (1442–1521), Hungary's candidate in the 1513 papal conclave. Convert Hungarian surname-first order to English given-first while retaining Hungarian diacritics."
+    },
+    {
+      "source": "a patriárka",
+      "translation": "the Patriarch",
+      "notes": "Standard title used throughout the novel for Cardinal Bakócz; capitalize when referring specifically to him."
+    },
+    {
+      "source": "Tamás",
+      "translation": "Tamás",
+      "notes": "The young Hungarian protagonist in Cardinal Bakócz's Roman retinue. Retain the Hungarian spelling 'Tamás' (never 'Thomas') to preserve his cultural separateness in Rome."
+    },
+    {
+      "source": "Fiametta",
+      "translation": "Fiametta",
+      "notes": "Celebrated Roman courtesan drawn into the conclave intrigue. Retain Herczeg's single-m spelling 'Fiametta' consistently across all chapters."
+    },
+    {
+      "source": "Chigi Agostino (Agostino úr)",
+      "translation": "Agostino Chigi (Messer Agostino)",
+      "notes": "Wealthy Sienese banker in Rome and patron of the arts. Use 'Messer Agostino' for 'Agostino úr' to capture 1513 Roman patrician address rather than modern 'Mr. Agostino'."
+    },
+    {
+      "source": "a Szentlélek bankárja",
+      "translation": "the banker of the Holy Spirit",
+      "notes": "Ironic Roman epithet for Agostino Chigi (Chunk 002), financier to the papal court. Keep literal and dry."
+    },
+    {
+      "source": "Cardulo prelátus",
+      "translation": "Prelate Cardulo",
+      "notes": "Polished papal diplomat and former envoy to Hungary whose cynical realpolitik frames Hungary's doom (Chunks 002, 009). Use 'Prelate Cardulo' for 'Cardulo prelátus'."
+    },
+    {
+      "source": "Medici Giovanni (főtisztelendő Giovanni úr)",
+      "translation": "Giovanni de' Medici (His Eminence Giovanni)",
+      "notes": "Bakócz's rival candidate who wins the 1513 conclave as Pope Leo X. Render 'főtisztelendőséged' in direct address as 'Your Eminence' (Chunk 005) and 'a kardinális úr' as 'the Cardinal' or 'His Eminence'."
+    },
+    {
+      "source": "Lionardo mester",
+      "translation": "Master Leonardo",
+      "notes": "Leonardo da Vinci, shown as an aging, soft-spoken guest at the banquet (Chunk 005). Render 'Lionardo mester' as 'Master Leonardo' and bare 'Vinci' as 'da Vinci' or 'Leonardo' as cadence dictates."
+    },
+    {
+      "source": "Bembo",
+      "translation": "Bembo",
+      "notes": "Pietro Bembo, Venetian humanist and papal secretary ('a szép Bembo', 'handsome Bembo', Chunks 007, 009), known for his Ciceronian elegance and stoic pose."
+    },
+    {
+      "source": "urbinoi Rafael",
+      "translation": "Raphael of Urbino",
+      "notes": "The Renaissance painter leading a cheering phalanx of artists through Rome on election night (Chunk 007)."
+    },
+    {
+      "source": "Medici Lorenzo / Medici Julian",
+      "translation": "Lorenzo de' Medici / Giuliano de' Medici",
+      "notes": "Medici relatives appearing in Chunks 007 and 009. Keep Herczeg's attribution in each passage intact ('Lorenzo de' Medici' in Chunk 007, 'Giuliano de' Medici' in Chunk 009) using standard Italian-English forms."
+    },
+    {
+      "source": "Grimani kardinális",
+      "translation": "Cardinal Grimani",
+      "notes": "Domenico Grimani, Venetian cardinal and leading rival papabile in the 1513 conclave (Chunk 007)."
+    },
+    {
+      "source": "Kapisztrán János",
+      "translation": "John of Capistrano",
+      "notes": "St. John of Capistrano (1386–1456), crusading preacher of the 1456 defense of Belgrade. Herczeg calls him a 'kapucinus' (Chunk 004); preserve 'Capuchin' faithfully rather than correcting the author's minor historical slip."
+    },
+    {
+      "source": "a fekete barát",
+      "translation": "the black friar",
+      "notes": "Mysterious hooded monk tied to the magic mirror ('varázstükör') and Fiametta's dream (Chunk 004). Keep 'the black friar' consistent across all mentions."
+    },
+    {
+      "source": "Strigonio",
+      "translation": "*Strigonio*",
+      "notes": "Italian name for Esztergom (Bakócz's archiepiscopal see), used by Cardulo (Chunk 009) as a clipped, faintly contemptuous nickname for Bakócz. Retain in italics to preserve the Roman disdain."
+    },
+    {
+      "source": "Palle, palle!",
+      "translation": "*Palle, palle!*",
+      "notes": "Medici rallying cry ('Balls!', referring to the spheres on the Medici arms, Chunk 007). Keep in Italian italics; Agostino explains its meaning to Tamás in the immediately following line."
+    },
+    {
+      "source": "Szent László-aranyak",
+      "translation": "St. Ladislaus gold florins",
+      "notes": "Hungarian gold coins stamped with King St. Ladislaus I (Chunk 002). Avoid flattening to generic 'gold pieces'."
+    },
+    {
+      "source": "Angyalvár",
+      "translation": "Castel Sant'Angelo",
+      "notes": "Papal fortress on the Tiber whose cannons roar on election night (Chunk 007). Use the established English/Italian landmark name rather than literal 'Angel Castle'."
+    },
+    {
+      "source": "Tiberis",
+      "translation": "the Tiber",
+      "notes": "Standard English name for the Roman river (Chunk 007)."
+    },
+    {
+      "source": "San Pietro",
+      "translation": "St. Peter's",
+      "notes": "St. Peter's Basilica under reconstruction (Chunk 009). Pair with 'the keys of St. Peter' for 'Szent Péter kulcsai' (Chunk 002) and 'St. Peter's successor' for 'Szent Péter utóda' (Chunk 007)."
+    },
+    {
+      "source": "kardinális-kollégium",
+      "translation": "College of Cardinals",
+      "notes": "Ecclesiastical body electing the pope (Chunk 002). Pair with exact papal terms across the book: 'consistory' ('konzisztorium') and 'legation' ('legatio', Chunk 009)."
+    },
+    {
+      "source": "bátya",
+      "translation": "uncle / elder kinsman",
+      "notes": "In early-twentieth-century Hungarian, 'bátya' often denotes an uncle or senior male kinsman rather than an elder brother ('az ön bátyjának címerét', Chunk 004, referring to Cardinal Bakócz's arms). Match the exact kinship established in opening chunks."
+    },
+    {
+      "source": "rőf",
+      "translation": "ell",
+      "notes": "Historical cloth and length measure (~62–78 cm; Chunk 001: 'alig egy rőfnyi sáv', 'scarcely an ell's breadth'). Prefer 'ell' over modern 'yard' or 'meter'."
+    },
+    {
+      "source": "a pogány",
+      "translation": "the infidel",
+      "notes": "Collective singular for the Ottoman Turks in crusading and diplomatic speech (Chunks 004, 009). Use 'the infidel' rather than 'the pagan' in Christian-Ottoman political contexts."
+    },
+    {
+      "source": "szőröstül-bőröstül",
+      "translation": "hide and hair",
+      "notes": "Vivid Hungarian idiom (literally 'with hair and hide', Chunk 009). Render with matching physical bite ('hide and hair' or 'whole, hide and hair') when Cardulo warns Bakócz would throw Rome's future down the infidel's throat."
+    },
+    {
+      "source": "fűhöz-fához kap",
+      "translation": "grasps at straws",
+      "notes": "Hungarian idiom (literally 'clutches at grass and tree', Chunk 009) describing Hungary's desperate diplomatic scrambling as Ottoman forces cross the border. Render idiomatically ('grasps at straws' or 'clutches at every straw')."
+    },
+    {
+      "source": "Morituri te salutant!",
+      "translation": "*Morituri te salutant!*",
+      "notes": "Latin gladiatorial salute ('Those who are about to die salute you!'), spoken by Giuliano de' Medici of the departing Hungarians (Chunk 009). Retain in italicized Latin without an inline gloss."
+    }
+  ]
+}
