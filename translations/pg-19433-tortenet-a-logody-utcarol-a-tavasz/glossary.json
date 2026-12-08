@@ -1,0 +1,154 @@
+{
+  "entries": [
+    {
+      "source": "Történet / mese",
+      "translation": "story / tale",
+      "notes": "Maintain this lexical split across the novella: 'történet' is the plain, matter-of-fact framing narrative (and the title), whereas 'mese' names the lyrical, Symbolist parables the lady invents at Kálmán's bedside."
+    },
+    {
+      "source": "a messzeség",
+      "translation": "distance",
+      "notes": "Title keyword and central motif of longing for far-off places. Render as bare 'Distance' in the title and 'distance' or 'the faraway' in prose depending on rhythm."
+    },
+    {
+      "source": "Lógody-utca",
+      "translation": "Lógody Street",
+      "notes": "Real street in Buda's Krisztinaváros (District I) running below the western slope of Castle Hill; retain Hungarian spelling and diacritic."
+    },
+    {
+      "source": "Lovas-ut",
+      "translation": "Lovas Road",
+      "notes": "Upper road (modern Lovas út) beneath the Buda Castle ramparts, marking the upper boundary of old Novoszád's steep lot."
+    },
+    {
+      "source": "Buda / a vár",
+      "translation": "Buda / the Castle",
+      "notes": "Historic Buda on the hilly west bank of the Danube, crowned by Buda Castle ('a vár', where János Jung works as a clerk and whose old cellars supposedly underlie the lot)."
+    },
+    {
+      "source": "Pest / az alagút",
+      "translation": "Pest / the Tunnel",
+      "notes": "Pest on the flat east bank, hub of modern urban and bohemian life; 'az alagút' is the Buda Castle Tunnel linking the Chain Bridge to Krisztinaváros, through which Géza's noisy friends arrive."
+    },
+    {
+      "source": "idősebb Novoszád Ferenc / az öreg Novoszád",
+      "translation": "Ferenc Novoszád Sr. / old Novoszád",
+      "notes": "Patriarch who owns the steep lot and runs the hilltop tavern. Invert Hungarian name order to Given + Family while keeping Hungarian spelling."
+    },
+    {
+      "source": "ifjabb Novoszád Ferenc / Novoszád bácsi",
+      "translation": "Ferenc Novoszád Jr. / Uncle Novoszád",
+      "notes": "Simple-minded cobbler living in one of the lower courtyard houses. 'Bácsi' is an affectionate/respectful kinship title for an older man, used here by the wealthy lady with playful condescension."
+    },
+    {
+      "source": "Jung János",
+      "translation": "János Jung",
+      "notes": "Old Novoszád's son-in-law, a clerk ('irnok') working up in the Castle. Invert to Western name order and retain diacritic."
+    },
+    {
+      "source": "Jung Kálmán",
+      "translation": "Kálmán Jung",
+      "notes": "The Jungs' bedridden son, dying of consumption in the lower courtyard. Invert to Western name order and retain diacritic."
+    },
+    {
+      "source": "Róza",
+      "translation": "Róza",
+      "notes": "Thin, tall young woman who tends Kálmán and comes out to the courtyard to hear the tales and see the lodger before he leaves. Retain diacritic."
+    },
+    {
+      "source": "Zelma néni",
+      "translation": "Aunt Zelma",
+      "notes": "Older woman of the courtyard addressed respectfully by Géza. 'Néni' pairs with 'bácsi' as an everyday neighborhood kinship honorific."
+    },
+    {
+      "source": "szobaúr / Géza úr",
+      "translation": "the lodger / Mr. Géza",
+      "notes": "Turn-of-the-century Budapest term literally meaning 'room-gentleman', naming a bourgeois single subtenant in a working-class household; 'Géza úr' reflects working-class deference. Use 'the lodger' consistently to avoid clunky repetition, letting context and 'Mr. Géza' carry the class distance."
+    },
+    {
+      "source": "a hölgy",
+      "translation": "the lady",
+      "notes": "Unnamed wealthy woman who arrives by motorcar to paint beside Géza and later tells Kálmán fairy tales. Keep unnamed and lowercase outside sentence openings."
+    },
+    {
+      "source": "Rosenzweig orvos",
+      "translation": "Dr. Rosenzweig",
+      "notes": "Neighborhood physician who declares Kálmán will never rise again; contrasts with the prestigious specialist summoned later."
+    },
+    {
+      "source": "orvostanár",
+      "translation": "professor of medicine",
+      "notes": "Senior university medical professor who arrives by two-horse fiacre to examine Kálmán, signaling higher status and expense than a local doctor."
+    },
+    {
+      "source": "Lenke",
+      "translation": "Lenke",
+      "notes": "The courtyard's goose, fed corn by the lady and later sold for twenty forints. Keep the Hungarian feminine name untranslated."
+    },
+    {
+      "source": "korcsma / kocsma",
+      "translation": "tavern",
+      "notes": "Small neighborhood wine shop and taproom run by old Novoszád for three tables of locals; prefer 'tavern' over anachronistic 'pub' or 'bar'. Both period spellings appear in the source."
+    },
+    {
+      "source": "uj móri bor",
+      "translation": "new Mór wine",
+      "notes": "Young white wine from Mór, a wine-producing town northwest of Budapest, standard fare in Buda taverns. Retain Hungarian diacritic."
+    },
+    {
+      "source": "forint",
+      "translation": "forint",
+      "notes": "Austro-Hungarian florin/gulden, still used in everyday Budapest speech in 1913 despite the 1892 krone reform (18 forints monthly rent, 20 forints for a goose, 500 forints injury payout). Keep untranslated and lowercase."
+    },
+    {
+      "source": "foltozó varga",
+      "translation": "cobbler",
+      "notes": "Shoe mender rather than a bespoke shoemaker, marking the humbler end of the trade suited to Ferenc Jr.'s limited ability."
+    },
+    {
+      "source": "félkegyelmű",
+      "translation": "simple-minded",
+      "notes": "Period term for mild intellectual disability. Keep plain and unclinical, avoiding both modern medical jargon and harsh slurs."
+    },
+    {
+      "source": "száraz betegség",
+      "translation": "consumption",
+      "notes": "Archaic vernacular Hungarian for pulmonary tuberculosis (literally 'dry sickness'); 'consumption' matches the 1913 household register far better than clinical 'tuberculosis'."
+    },
+    {
+      "source": "sváb napszámos",
+      "translation": "Swabian day laborer",
+      "notes": "Danube Swabian (ethnic German) working-class neighbor, typical of Buda's outer lanes. Retain 'Swabian' as the historical ethnonym."
+    },
+    {
+      "source": "kétlovas fiakker / automobil",
+      "translation": "two-horse fiacre / motorcar",
+      "notes": "Paired class-marked period vehicles: the hired four-wheeled carriage bringing the medical professor and the rare motorcar carrying the lady and her painting gear. Keep period diction rather than 'cab'/'car'."
+    },
+    {
+      "source": "Teschen",
+      "translation": "Teschen",
+      "notes": "Industrial border town in Austrian Silesia (modern Cieszyn/Těšín). Retain the Austro-Hungarian German name used in the 1913 Hungarian text; it functions both as a real factory town and as Géza's ironic name for mundane fate."
+    },
+    {
+      "source": "faszögek",
+      "translation": "wooden shoe pegs",
+      "notes": "Small white wooden pegs hammered in two rows around a shoe sole; recurring tactile emblem of Ferenc Jr.'s workbench. Use 'wooden shoe pegs' on first mention, then 'wooden pegs'."
+    },
+    {
+      "source": "tetszik (tetszik menni)",
+      "translation": "Might Mr. Géza be going...",
+      "notes": "Deferential Hungarian third-person auxiliary used by working-class speakers toward a gentleman ('Talán Géza urnak is ... tetszik menni?'). Never render literally as 'do you like to go'; convey deference through courteous, modest English syntax."
+    },
+    {
+      "source": "Hát van mindenféle.",
+      "translation": "Well, there are all sorts of things.",
+      "notes": "Zelma's recurring, stoic working-class refrain accepting life's oddities and hardships without drama. Keep dry, terse, and colloquial."
+    },
+    {
+      "source": "Most hánykódik a tavasz.",
+      "translation": "Spring is pitching about now.",
+      "notes": "Géza's nautical metaphor for the restless spring wind, directly linked to the next line comparing the night to a ship's cabin ('hajókabin'). Preserve the maritime verb ('pitching' or 'tossing')."
+    }
+  ]
+}

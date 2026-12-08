@@ -1,0 +1,18 @@
+{
+  "book_id": "pg-19433-tortenet-a-logody-utcarol-a-tavasz",
+  "title": "Történet A Lógody-utcáról, a tavaszról, a halálról és a messzeségről",
+  "author": "Béla Balázs",
+  "source_id": 19433,
+  "source_url": "https://www.gutenberg.org/cache/epub/19433/pg19433.txt",
+  "source_sha256": "83e693555fb485b7eb5bb520a4fd6c8110c6762e3012b544f7dfbb4503d2b1d9",
+  "source_language": "hu",
+  "source_word_count": 7024,
+  "en_equiv_words_expected": 7024,
+  "translated_word_count": 9454,
+  "chapter_count_source": 1,
+  "chapter_count_translated": 1,
+  "translator_handle": "ambientchiefbridge-cmd",
+  "model": "gemini-4-carbon",
+  "license": "CC0-1.0",
+  "completed_at_utc": "2026-12-08T21:18:53Z"
+}
