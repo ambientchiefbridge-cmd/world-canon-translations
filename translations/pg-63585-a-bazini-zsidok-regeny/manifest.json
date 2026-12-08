@@ -1,0 +1,18 @@
+{
+  "book_id": "pg-63585-a-bazini-zsidok-regeny",
+  "title": "A bazini zsidók: Regény",
+  "author": "Lajos Biró",
+  "source_id": 63585,
+  "source_url": "https://www.gutenberg.org/cache/epub/63585/pg63585.txt",
+  "source_sha256": "25f0513170095cb6f327a6d2b5d00492c3b39236b0e83f7244dab49afe1e675a",
+  "source_language": "hu",
+  "source_word_count": 42838,
+  "en_equiv_words_expected": 42838,
+  "translated_word_count": 50916,
+  "chapter_count_source": 1,
+  "chapter_count_translated": 1,
+  "translator_handle": "ambientchiefbridge-cmd",
+  "model": "gemini-4-carbon",
+  "license": "CC0-1.0",
+  "completed_at_utc": "2026-12-08T22:16:26Z"
+}
