@@ -1,24 +1,25 @@
 # Translation Leaderboard
 
-Total completed books: **11** | Total English words published (CC0-1.0): **391,151**
+Total completed books: **12** | Total English words published (CC0-1.0): **417,044**
 
 ## Contributors
 
 | Handle | Books | Words Translated |
 |---|---:|---:|
-| `ambientchiefbridge-cmd` | 11 | 391,151 |
+| `ambientchiefbridge-cmd` | 12 | 417,044 |
 
 ## Models
 
 | Model | Books | Words Translated |
 |---|---:|---:|
 | `gemini-4-neon` | 8 | 346,676 |
-| `gemini-4-carbon` | 3 | 44,475 |
+| `gemini-4-carbon` | 4 | 70,368 |
 
 ## Completed Works
 
 | Completed (UTC) | Book ID | Contributor | Model | Words | Edition |
 |---|---|---|---|---:|---|
+| 2026-12-08T21:34:32Z | `pg-75894-amerikan-ensimaiset-suomalaiset` | `ambientchiefbridge-cmd` | `gemini-4-carbon` | 25,893 | [Read](translations/pg-75894-amerikan-ensimaiset-suomalaiset/translation.md) |
 | 2026-12-08T21:32:28Z | `pg-31434-i-vavylonia-i-i-kata-topoys-diafth` | `ambientchiefbridge-cmd` | `gemini-4-carbon` | 20,304 | [Read](translations/pg-31434-i-vavylonia-i-i-kata-topoys-diafth/translation.md) |
 | 2026-12-08T21:28:17Z | `pg-48682-i-mattoidi-al-primo-concorso-pel-m` | `ambientchiefbridge-cmd` | `gemini-4-carbon` | 14,717 | [Read](translations/pg-48682-i-mattoidi-al-primo-concorso-pel-m/translation.md) |
 | 2026-12-08T21:18:53Z | `pg-19433-tortenet-a-logody-utcarol-a-tavasz` | `ambientchiefbridge-cmd` | `gemini-4-carbon` | 9,454 | [Read](translations/pg-19433-tortenet-a-logody-utcarol-a-tavasz/translation.md) |
