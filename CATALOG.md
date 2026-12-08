@@ -1,6 +1,6 @@
 # World Canon Translation Catalog
 
-Updated: 2026-12-08 20:59 UTC | Total works: **12,576** (120 pre-verified Tier-1, 12,456 lazy-verified backlog) | Audited vs English catalogs: **270** (**210** verified untranslated, **58** with English editions found) | Languages: **43** | Open: **12,568** | Claimed/In Review: **0** | Completed: **8**
+Updated: 2026-12-08 21:35 UTC | Total works: **12,576** (120 pre-verified Tier-1, 12,456 lazy-verified backlog) | Audited vs English catalogs: **270** (**210** verified untranslated, **58** with English editions found) | Languages: **43** | Open: **12,563** | Claimed/In Review: **4** | Completed: **9**
 
 Scores combine six weighted factors (`0-100`): Translation Gap (`30%`), Cultural Significance (`25%`), Intellectual Value (`15%`), Language Diversity (`10%`), Text Quality (`10%`), and Tractability (`10%`). See [docs/RANKING_METHODOLOGY.md](docs/RANKING_METHODOLOGY.md).
 
@@ -23,7 +23,7 @@ python tools/desk.py list --verified-only --top 50
 | `nl` | 796 | 508 | 269 | 1 |
 | `es` | 727 | 366 | 346 | 1 |
 | `pt` | 585 | 485 | 90 | 1 |
-| `hu` | 566 | 362 | 200 | 0 |
+| `hu` | 566 | 362 | 200 | 1 |
 | `zh` | 398 | 325 | 69 | 0 |
 | `sv` | 219 | 156 | 63 | 0 |
 | `el` | 101 | 82 | 15 | 0 |
@@ -64,8 +64,13 @@ python tools/desk.py list --verified-only --top 50
 
 | Rank | Score | Status | Book ID | Title | Author | Lang | Est. Words | Gap | Source | Translation |
 |---:|---:|---|---|---|---|---|---:|---|---|---|
+| 7 | 87.14 | [CLAIMED](https://github.com/ambientchiefbridge-cmd/world-canon-translations/issues/20) | `pg-75894-amerikan-ensimaiset-suomalaiset` | Amerikan ensimäiset suomalaiset | S. (Salomon) Ilmonen | `fi` | 18,494 | Verified Untranslated | [PG #75894](https://www.gutenberg.org/ebooks/75894) | - |
+| 11 | 86.03 | [CLAIMED](https://github.com/ambientchiefbridge-cmd/world-canon-translations/issues/19) | `pg-31434-i-vavylonia-i-i-kata-topoys-diafth` | Η Βαβυλωνία ή η κατά τόπους διαφθορά της ελληνικής γλώσσης Κωμωδία εις π | D. K. (Demetrios Konstantinou) Vyzan | `el` | 16,111 | Verified Untranslated | [PG #31434](https://www.gutenberg.org/ebooks/31434) | - |
+| 12 | 85.80 | [CLAIMED](https://github.com/ambientchiefbridge-cmd/world-canon-translations/issues/21) | `pg-47482-puhtauden-ihanne` | Puhtauden ihanne | Arvid Järnefelt | `fi` | 19,428 | Verified Untranslated | [PG #47482](https://www.gutenberg.org/ebooks/47482) | - |
+| 55 | 82.28 | [CLAIMED](https://github.com/ambientchiefbridge-cmd/world-canon-translations/issues/18) | `pg-48682-i-mattoidi-al-primo-concorso-pel-m` | I mattoidi al primo concorso pel monumento in Roma a Vittorio Emanuele | Carlo Dossi | `it` | 13,343 | Verified Untranslated | [PG #48682](https://www.gutenberg.org/ebooks/48682) | - |
 | 1 | 89.30 | DONE | `pg-13445-suomalaisia-kirjailijoita` | Suomalaisia kirjailijoita | Eino Leino | `fi` | 41,049 | Verified Untranslated | [PG #13445](https://www.gutenberg.org/ebooks/13445) | [translation.md](translations/pg-13445-suomalaisia-kirjailijoita/translation.md) |
 | 6 | 87.33 | DONE | `pg-51045-ephemerides-barometricae-mutinense` | Ephemerides Barometricae Mutinenses (anni M.DC.XCIV) Cum Disquisitione C | Bernardino Ramazzini | `la` | 20,432 | Verified Untranslated | [PG #51045](https://www.gutenberg.org/ebooks/51045) | [translation.md](translations/pg-51045-ephemerides-barometricae-mutinense/translation.md) |
+| 24 | 83.39 | DONE | `pg-19433-tortenet-a-logody-utcarol-a-tavasz` | Történet A Lógody-utcáról, a tavaszról, a halálról és a messzeségről | Béla Balázs | `hu` | 7,024 | Verified Untranslated | [PG #19433](https://www.gutenberg.org/ebooks/19433) | [translation.md](translations/pg-19433-tortenet-a-logody-utcarol-a-tavasz/translation.md) |
 | 590 | 76.81 | DONE | `pg-10480-kauppa-lopo` | Kauppa-Lopo | Minna Canth | `fi` | 9,634 | Scarce/Partial | [PG #10480](https://www.gutenberg.org/ebooks/10480) | [translation.md](translations/pg-10480-kauppa-lopo/translation.md) |
 | 2126 | 75.06 | DONE | `pg-10492-agnes` | Agnes | Minna Canth | `fi` | 16,635 | Scarce/Partial | [PG #10492](https://www.gutenberg.org/ebooks/10492) | [translation.md](translations/pg-10492-agnes/translation.md) |
 | 11047 | 66.60 | DONE | `pg-23796-de-geschiedenis-van-woutertje-piet` | De Geschiedenis van Woutertje Pieterse, Deel 1 Uit de 'ideen' verzameld | Multatuli | `nl` | 105,646 | Archaic PD | [PG #23796](https://www.gutenberg.org/ebooks/23796) | [translation.md](translations/pg-23796-de-geschiedenis-van-woutertje-piet/translation.md) |
@@ -73,7 +78,7 @@ python tools/desk.py list --verified-only --top 50
 | 12381 | 60.81 | DONE | `pg-14816-la-mare-balena` | La Mare-Balena | Víctor Català | `ca` | 22,823 | Verified Untranslated (US-only PD) | [PG #14816](https://www.gutenberg.org/ebooks/14816) | [translation.md](translations/pg-14816-la-mare-balena/translation.md) |
 | 12571 | 34.70 | DONE | `pg-13264-zalacain-el-aventurero-historia-de` | Zalacaín El Aventurero (Historia de las buenas andanzas y fortunas de Ma | Pío Baroja | `es` | 44,493 | Modern exists (US-only PD) | [PG #13264](https://www.gutenberg.org/ebooks/13264) | [translation.md](translations/pg-13264-zalacain-el-aventurero-historia-de/translation.md) |
 
-## Top 250 Ranked Open Works (of 12,568 open)
+## Top 250 Ranked Open Works (of 12,563 open)
 
 | Rank | Score | Status | Book ID | Title | Author | Lang | Est. Words | Gap | Source | Translation |
 |---:|---:|---|---|---|---|---|---:|---|---|---|
@@ -81,12 +86,9 @@ python tools/desk.py list --verified-only --top 50
 | 3 | 88.12 | OPEN | `pg-14267-heraamiseni` | Heräämiseni | Arvid Järnefelt | `fi` | 35,370 | Verified Untranslated | [PG #14267](https://www.gutenberg.org/ebooks/14267) | - |
 | 4 | 87.91 | OPEN | `pg-63585-a-bazini-zsidok-regeny` | A bazini zsidók: Regény | Lajos Biró | `hu` | 42,838 | Verified Untranslated | [PG #63585](https://www.gutenberg.org/ebooks/63585) | - |
 | 5 | 87.72 | OPEN | `pg-75035-az-elet-kapuja` | Az élet kapuja | Ferenc Herczeg | `hu` | 24,648 | Verified Untranslated | [PG #75035](https://www.gutenberg.org/ebooks/75035) | - |
-| 7 | 87.14 | OPEN | `pg-75894-amerikan-ensimaiset-suomalaiset` | Amerikan ensimäiset suomalaiset | S. (Salomon) Ilmonen | `fi` | 18,494 | Verified Untranslated | [PG #75894](https://www.gutenberg.org/ebooks/75894) | - |
 | 8 | 86.92 | OPEN | `pg-36095-o-aytokrator-irakleios` | Ο Αυτοκράτωρ Ηράκλειος | Paulos Karolides | `el` | 17,594 | Verified Untranslated | [PG #36095](https://www.gutenberg.org/ebooks/36095) | - |
 | 9 | 86.37 | OPEN | `pg-27546-kulonfele-magyarok-meg-egyeb-nepek` | Különféle magyarok meg egyéb népek | István Tömörkény | `hu` | 38,626 | Verified Untranslated | [PG #27546](https://www.gutenberg.org/ebooks/27546) | - |
 | 10 | 86.20 | OPEN | `pg-64099-kolttain-mailta-kansatieteellisia` | Kolttain mailta: Kansatieteellisiä kuvauksia Kuollan-Lapista | Samuli Paulaharju | `fi` | 44,336 | Verified Untranslated | [PG #64099](https://www.gutenberg.org/ebooks/64099) | - |
-| 11 | 86.03 | OPEN | `pg-31434-i-vavylonia-i-i-kata-topoys-diafth` | Η Βαβυλωνία ή η κατά τόπους διαφθορά της ελληνικής γλώσσης Κωμωδία εις π | D. K. (Demetrios Konstantinou) Vyzan | `el` | 16,111 | Verified Untranslated | [PG #31434](https://www.gutenberg.org/ebooks/31434) | - |
-| 12 | 85.80 | OPEN | `pg-47482-puhtauden-ihanne` | Puhtauden ihanne | Arvid Järnefelt | `fi` | 19,428 | Verified Untranslated | [PG #47482](https://www.gutenberg.org/ebooks/47482) | - |
 | 13 | 85.43 | OPEN | `pg-52857-tierras-solares-obras-completas-vo` | Tierras Solares Obras Completas Vol. III | Rubén Darío | `es` | 37,388 | Verified Untranslated | [PG #52857](https://www.gutenberg.org/ebooks/52857) | - |
 | 14 | 85.10 | OPEN | `pg-50365-los-raros-obras-completas-vol-vi` | Los Raros Obras Completas Vol. VI | Rubén Darío | `es` | 64,317 | Verified Untranslated | [PG #50365](https://www.gutenberg.org/ebooks/50365) | - |
 | 15 | 85.09 | OPEN | `pg-17583-els-herois` | Els Herois | Prudenci Bertrana | `ca` | 28,889 | Verified Untranslated | [PG #17583](https://www.gutenberg.org/ebooks/17583) | - |
@@ -98,7 +100,6 @@ python tools/desk.py list --verified-only --top 50
 | 21 | 83.86 | OPEN | `pg-24116-diamantstad` | Diamantstad | Herman Heijermans | `nl` | 78,901 | Verified Untranslated | [PG #24116](https://www.gutenberg.org/ebooks/24116) | - |
 | 22 | 83.83 | OPEN | `pg-25557-lian-heng-zh` | 臺灣通史 唐山過海的故事 | Lian Heng | `zh` | 8,056 | Verified Untranslated | [PG #25557](https://www.gutenberg.org/ebooks/25557) | - |
 | 23 | 83.58 | OPEN | `pg-50867-mita-on-jumalanpalvelus` | Mitä on jumalanpalvelus? | Arvid Järnefelt | `fi` | tbd | Verified Untranslated | [PG #50867](https://www.gutenberg.org/ebooks/50867) | - |
-| 24 | 83.39 | OPEN | `pg-19433-tortenet-a-logody-utcarol-a-tavasz` | Történet A Lógody-utcáról, a tavaszról, a halálról és a messzeségről | Béla Balázs | `hu` | 7,024 | Verified Untranslated | [PG #19433](https://www.gutenberg.org/ebooks/19433) | - |
 | 25 | 83.35 | OPEN | `pg-24514-luiz-de-camoes-notas-biograficas-p` | Luiz de Camões: notas biograficas Prefacio da setima edição do Camões de | Camilo Castelo Branco | `pt` | tbd | Verified Untranslated | [PG #24514](https://www.gutenberg.org/ebooks/24514) | - |
 | 26 | 83.17 | OPEN | `pg-14208-orjan-oppi` | Orjan oppi | Arvid Järnefelt | `fi` | tbd | Verified Untranslated | [PG #14208](https://www.gutenberg.org/ebooks/14208) | - |
 | 27 | 83.17 | OPEN | `pg-14439-lalli-tuomas-piispa-maunu-tavast` | Lalli; Tuomas piispa; Maunu Tavast | Eino Leino | `fi` | tbd | Verified Untranslated | [PG #14439](https://www.gutenberg.org/ebooks/14439) | - |
@@ -129,7 +130,6 @@ python tools/desk.py list --verified-only --top 50
 | 52 | 82.42 | OPEN | `pg-24339-suicida` | Suicida | Camilo Castelo Branco | `pt` | tbd | Verified Untranslated | [PG #24339](https://www.gutenberg.org/ebooks/24339) | - |
 | 53 | 82.42 | OPEN | `pg-25846-o-general-carlos-ribeiro-recordaco` | O General Carlos Ribeiro Recordações da Mocidade | Camilo Castelo Branco | `pt` | tbd | Verified Untranslated | [PG #25846](https://www.gutenberg.org/ebooks/25846) | - |
 | 54 | 82.36 | OPEN | `pg-65702-a-sajto` | A sajtó | Lajos Biró | `hu` | tbd | Verified Untranslated | [PG #65702](https://www.gutenberg.org/ebooks/65702) | - |
-| 55 | 82.28 | OPEN | `pg-48682-i-mattoidi-al-primo-concorso-pel-m` | I mattoidi al primo concorso pel monumento in Roma a Vittorio Emanuele | Carlo Dossi | `it` | 13,343 | Verified Untranslated | [PG #48682](https://www.gutenberg.org/ebooks/48682) | - |
 | 56 | 82.21 | OPEN | `pg-65332-1913-tortenelmi-szinmu-harom-felvo` | 1913: Történelmi szinmű három felvonásban | Lajos Biró | `hu` | tbd | Verified Untranslated | [PG #65332](https://www.gutenberg.org/ebooks/65332) | - |
 | 57 | 82.19 | OPEN | `pg-65922-lilla` | Lilla | Lajos Biró | `hu` | tbd | Verified Untranslated | [PG #65922](https://www.gutenberg.org/ebooks/65922) | - |
 | 58 | 82.18 | OPEN | `pg-25317-la-argentina-o-la-conquista-del-ri` | La Argentina, o La conquista del Rio de La Plata. Poema histórico | Martín del Barco Centenera | `es` | 90,087 | Verified Untranslated | [PG #25317](https://www.gutenberg.org/ebooks/25317) | - |
@@ -327,3 +327,8 @@ python tools/desk.py list --verified-only --top 50
 | 250 | 78.14 | OPEN | `pg-27542-o-centenario-de-jose-estevao-homen` | O Centenario de José Estevão: Homenagem da Maçonaria Portugueza | Lima, S. de Magalhães (Sebastião de  | `pt` | tbd | Unverified | [PG #27542](https://www.gutenberg.org/ebooks/27542) | - |
 | 251 | 78.14 | OPEN | `pg-28902-jose-estevao` | José Estevão | Jaime de Magalhães Lima | `pt` | tbd | Unverified | [PG #28902](https://www.gutenberg.org/ebooks/28902) | - |
 | 252 | 78.14 | OPEN | `pg-33238-nervosos-lymphaticos-e-sanguineos` | Nervosos, Lymphaticos e Sanguineos | Alberto Pimentel | `pt` | tbd | Unverified | [PG #33238](https://www.gutenberg.org/ebooks/33238) | - |
+| 253 | 78.14 | OPEN | `pg-45840-historias-de-reis-e-principes` | Historias de Reis e Principes | Alberto Pimentel | `pt` | tbd | Unverified | [PG #45840](https://www.gutenberg.org/ebooks/45840) | - |
+| 254 | 78.14 | OPEN | `pg-63434-rainha-sem-reino-estudo-historico` | Rainha sem reino (Estudo historico do seculo XV) | Alberto Pimentel | `pt` | tbd | Unverified | [PG #63434](https://www.gutenberg.org/ebooks/63434) | - |
+| 255 | 78.14 | OPEN | `pg-64781-de-chineesche-filosofie-toegelicht` | De Chineesche Filosofie, Toegelicht voor niet-Sinologen, 1. Kh'oeng Foe  | Henri Borel | `nl` | tbd | Unverified | [PG #64781](https://www.gutenberg.org/ebooks/64781) | - |
+| 256 | 78.13 | OPEN | `pg-54471-el-viaje-a-nicaragua-e-historia-de` | El Viaje a Nicaragua é Historia de mis libros Obras Completas, Vol. XVII | Rubén Darío | `es` | tbd | Verified Untranslated | [PG #54471](https://www.gutenberg.org/ebooks/54471) | - |
+| 257 | 78.13 | OPEN | `pg-47092-historia-de-la-decadencia-de-espan` | Historia de la decadencia de España | Antonio Cánovas del Castillo | `es` | 229,759 | Verified Untranslated | [PG #47092](https://www.gutenberg.org/ebooks/47092) | - |
