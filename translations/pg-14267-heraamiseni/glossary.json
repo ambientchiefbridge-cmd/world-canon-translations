@@ -1,0 +1,149 @@
+{
+  "entries": [
+    {
+      "source": "Heräämiseni",
+      "translation": "My Awakening",
+      "notes": "Book title and governing spiritual metaphor introduced in the opening chapter (\"heräämisekseni\"). Keep consistent across title and text."
+    },
+    {
+      "source": "heräämys",
+      "translation": "awakening",
+      "notes": "Elevated 19th-century variant of \"herääminen\" used in Chunks 001 and 008 for the narrator's spiritual illumination. Translate consistently as \"awakening\" rather than shifting to \"conversion\" or \"enlightenment.\""
+    },
+    {
+      "source": "Kustannusosakeyhtiö Kirja",
+      "translation": "Kustannusosakeyhtiö Kirja",
+      "notes": "Finnish publishing house in Tampere that issued the 1917 source edition (first edition published 1894). Retain the Finnish corporate name on the title page."
+    },
+    {
+      "source": "Tampere",
+      "translation": "Tampere",
+      "notes": "Finnish city of publication in the 1917 imprint. Retain the native Finnish name rather than Swedish \"Tammerfors.\""
+    },
+    {
+      "source": "ylioppilastutkinto",
+      "translation": "matriculation examination",
+      "notes": "Secondary-school leaving exam qualifying students for university admission in late-19th-century Finland (\"ylioppilas-, kandidaatti- ja lainopillinen tutkinto\"). Avoid modern American \"high school diploma.\""
+    },
+    {
+      "source": "kandidaattitutkinto",
+      "translation": "candidate's degree",
+      "notes": "First university degree (\"filosofian kandidaatti\") at the Imperial Alexander University of Finland in Helsinki, roughly equivalent to a master's or honours degree in 19th-century Nordic academia. Keep \"candidate's degree\" to preserve period register."
+    },
+    {
+      "source": "lainopillinen tutkinto",
+      "translation": "law degree",
+      "notes": "Juridical degree qualifying the narrator for the civil service and bench; central to his later renunciation in \"Why I Did Not Become a Judge.\""
+    },
+    {
+      "source": "kansa",
+      "translation": "the people",
+      "notes": "In 1890s Finnish Fennoman and Tolstoyan usage (\"Rakkaus kansaan\"), denotes the Finnish-speaking rural peasantry and working class as distinct from the educated gentry. Use \"the people\" or \"the common people,\" not \"the masses.\""
+    },
+    {
+      "source": "sivistys",
+      "translation": "cultivation",
+      "notes": "Late-19th-century Finnish equivalent of German \"Bildung\" (Chunk 010), combining formal schooling, moral refinement, and cultural upbringing. Render as \"cultivation\" or \"education,\" distinct from \"kasvatus\" (\"upbringing\") and \"opetus\" (\"instruction\")."
+    },
+    {
+      "source": "yhdenvertaisuus",
+      "translation": "equality",
+      "notes": "Social-ethical term in Chunk 003 (\"yhdenvertaisuuden puute\", \"yhdenvertaisuuden aate\") denoting equal human worth and standing across classes."
+    },
+    {
+      "source": "tasa-arvoisuus",
+      "translation": "equality",
+      "notes": "Title of Chapter 16, framed around Gospel passages overturning mastery and rank. Render as \"Equality,\" letting the surrounding Scripture carry the shift from political egalitarianism (\"yhdenvertaisuus\") to Christian non-dominance."
+    },
+    {
+      "source": "ajanhenki",
+      "translation": "spirit of the age",
+      "notes": "19th-century intellectual term (Chunk 003, calqued from German \"Zeitgeist\") for the revolutionary temper demanding total social renewal. \"Spirit of the age\" fits 1890s English prose better than untranslated \"Zeitgeist.\""
+    },
+    {
+      "source": "pakkomahti",
+      "translation": "coercive power",
+      "notes": "Recurring Tolstoyan-anarchist term in Chunk 003 (paired with \"pakkovalta\") denoting state force and institutional compulsion. Keep \"coercive power\" or \"coercive authority\" rather than softening to \"governance\" or inflating to \"tyranny.\""
+    },
+    {
+      "source": "viranomaiset",
+      "translation": "officials",
+      "notes": "State functionaries and bureaucratic hierarchy of the Grand Duchy of Finland (Chunk 003; abstract form \"viranomaisuus\" -> \"officialdom\" or \"official authority\")."
+    },
+    {
+      "source": "töyhtöpäinä kenraaleina",
+      "translation": "plumed generals",
+      "notes": "Satirical phrase in Chunk 003 mocking Imperial military brass decked in stars, gold buttons, red ribbons, and rosettes—a pointed autobiographical glance at the author's own father, General Alexander Järnefelt."
+    },
+    {
+      "source": "kaksinaisuus",
+      "translation": "duplicity",
+      "notes": "Chapter title (\"Kaksinaisuuden huipulla\" -> \"At the Height of Duplicity\" or \"At the Height of My Double Life\") naming the moral split between inward ideals and outward bourgeois ambition."
+    },
+    {
+      "source": "venevalkama",
+      "translation": "boat landing",
+      "notes": "Finnish lakeside realia (Chunk 005): a cleared shore spot or small cove where rowboats are drawn up and moored at a summer estate."
+    },
+    {
+      "source": "kokonaismatto",
+      "translation": "wall-to-wall carpet",
+      "notes": "Luxury bourgeois interior detail in Chunk 005 (\"kokonaismatto yli permannon\"), part of the narrator's ironic inventory of status symbols alongside plaster busts (\"kipsikuvat\") and a heavy green-baize writing desk."
+    },
+    {
+      "source": "luinen paperiveitsi",
+      "translation": "bone paper knife",
+      "notes": "19th-century gentleman's desk implement (Chunk 005) used to slit uncut book pages. Keep \"bone paper knife\" rather than modernizing to \"letter opener.\""
+    },
+    {
+      "source": "kaupanpäällisiksi",
+      "translation": "into the bargain",
+      "notes": "Colloquial Finnish idiom used with dry irony in Chunk 005 (\"ihan kuin kaupanpäällisiksi\") as patriotic ideals tag conveniently onto fantasies of wealth and high office."
+    },
+    {
+      "source": "»Kristuksen opin henki»",
+      "translation": "\"The Spirit of Christ's Teaching\"",
+      "notes": "Chapter title in guillemets (Chunk 001), referring to Leo Tolstoy's Gospel exposition \"The Spirit of Christ's Teaching,\" which triggered Järnefelt's spiritual crisis. Use the established English title in quotation marks."
+    },
+    {
+      "source": "tuomari",
+      "translation": "judge",
+      "notes": "Central biographical and ethical motif (\"Mistä syystä en ruvennut tuomariksi\" -> \"Why I Did Not Become a Judge\"; Chunk 010), representing institutional judgment renounced on Gospel grounds."
+    },
+    {
+      "source": "edesvastaus",
+      "translation": "accountability",
+      "notes": "Older Finnish legal-moral noun (Chunk 010, modern \"edesvastuu\") denoting strict answerability before God for social privilege. \"Accountability\" retains its forensic weight."
+    },
+    {
+      "source": "Isän tahto",
+      "translation": "the Father's will",
+      "notes": "Core theological phrase in the book's second half (Chunks 008, 013). Capitalize \"Father\" (\"Isä\") when referring to God; preserve its stark contrast with \"oma tahto\" (\"one's own will\")."
+    },
+    {
+      "source": "ijankaikkinen elämä",
+      "translation": "everlasting life",
+      "notes": "Archaic 1776 Finnish Biblia phrasing (Chunk 008, modern \"iankaikkinen elämä\"). Render as \"everlasting life\" to match traditional King James Bible cadence (John 3:16)."
+    },
+    {
+      "source": "kalkki",
+      "translation": "cup",
+      "notes": "Archaic Finnish biblical word (literally \"chalice\") in the Gethsemane prayer (Chunk 013). Translate as \"cup\" to match English Gospel diction (Matt. 26:39, 42) while keeping the solemn cadence."
+    },
+    {
+      "source": "ristinpuu",
+      "translation": "the cross",
+      "notes": "Compound biblical term in Chunk 013 (\"naulitsivat hänet ristinpuuhun\", literally \"nailed him to the cross-tree\"). Translate as \"the cross\" or \"the wooden cross\" to preserve the stark physical harshness after \"rääkättyänsä häntä\" (\"having tortured him\")."
+    },
+    {
+      "source": "armolliset herrat",
+      "translation": "gracious lords",
+      "notes": "1776 Finnish Biblia rendering of Luke 22:25 in Chunk 010 (paralleling Swedish \"nådiga herrar\", where KJV has \"benefactors\"). Render as \"gracious lords\" to keep the aristocratic bite central to Chapter 16's critique of rank."
+    },
+    {
+      "source": "Getsemane",
+      "translation": "Gethsemane",
+      "notes": "Biblical place name in Chunk 013. Use standard English biblical forms for all Gospel names: \"Jeesus\" -> Jesus, \"Pietari\" -> Peter, \"Johannes\" -> John, \"Jaakoppi\" -> James (not Jacob), \"Mark.\" -> Mark, \"Luk.\" -> Luke."
+    }
+  ]
+}
