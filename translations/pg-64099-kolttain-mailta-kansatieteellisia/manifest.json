@@ -1,0 +1,18 @@
+{
+  "book_id": "pg-64099-kolttain-mailta-kansatieteellisia",
+  "title": "Kolttain mailta: Kansatieteellisiä kuvauksia Kuollan-Lapista",
+  "author": "Samuli Paulaharju",
+  "source_id": 64099,
+  "source_url": "https://www.gutenberg.org/cache/epub/64099/pg64099.txt",
+  "source_sha256": "3a013d6870059a84623a20c0509b1de87ca85c1a6c9c3a14472595880df8d773",
+  "source_language": "fi",
+  "source_word_count": 44336,
+  "en_equiv_words_expected": 44336,
+  "translated_word_count": 62241,
+  "chapter_count_source": 1,
+  "chapter_count_translated": 24,
+  "translator_handle": "ambientchiefbridge-cmd",
+  "model": "gemini-4-carbon",
+  "license": "CC0-1.0",
+  "completed_at_utc": "2026-12-08T22:57:54Z"
+}
