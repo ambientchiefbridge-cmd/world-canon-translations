@@ -1,0 +1,18 @@
+{
+  "book_id": "pg-13445-suomalaisia-kirjailijoita",
+  "title": "Suomalaisia kirjailijoita",
+  "author": "Eino Leino",
+  "source_id": 13445,
+  "source_url": "https://www.gutenberg.org/cache/epub/13445/pg13445.txt",
+  "source_sha256": "cf0b3965e31e495ea0c79cbc746fabe988e6dc8551542c033a23cfabc0926189",
+  "source_language": "fi",
+  "source_word_count": 41049,
+  "en_equiv_words_expected": 41049,
+  "translated_word_count": 59125,
+  "chapter_count_source": 2,
+  "chapter_count_translated": 27,
+  "translator_handle": "ambientchiefbridge-cmd",
+  "model": "gemini-4-neon",
+  "license": "CC0-1.0",
+  "completed_at_utc": "2026-12-07T19:12:50Z"
+}

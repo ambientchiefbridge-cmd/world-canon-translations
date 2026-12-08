@@ -1,0 +1,234 @@
+{
+  "entries": [
+    {
+      "source": "pikakuvia",
+      "translation": "rapid sketches",
+      "notes": "Subtitle of Leino's book ('quick portraits' / 'rapid sketches'), reflecting concise impressionistic literary portraits rather than exhaustive biographies."
+    },
+    {
+      "source": "ajanhenki",
+      "translation": "spirit of the age",
+      "notes": "First of Leino's three fundamental literary forces (alongside folk spirit and individual temperament); echoes Romantic and Hegelian Zeitgeist."
+    },
+    {
+      "source": "kansanhenki / kansallishenki",
+      "translation": "folk spirit / national spirit",
+      "notes": "Second fundamental force in Leino's critical framework (Volksgeist), distinguishing unselfconscious 'folk spirit' from awakened 'national spirit'."
+    },
+    {
+      "source": "kirjailija-personallisuus",
+      "translation": "literary personality",
+      "notes": "Leino's third decisive element: the irreducible individual stamp of an author."
+    },
+    {
+      "source": "kansallinen romantiikka",
+      "translation": "National Romanticism",
+      "notes": "Capitalized movement name in Finnish literary history covering Lönnrot, Runeberg, Topelius, and the early Finnish awakening."
+    },
+    {
+      "source": "kansallinen realismi",
+      "translation": "National Realism",
+      "notes": "The 1880s Finnish prose movement uniting ethnographic observation of rural and small-town life with modern European technique."
+    },
+    {
+      "source": "uusromantiikka / uusromantinen",
+      "translation": "Neo-Romanticism / Neo-Romantic",
+      "notes": "Turn-of-the-century Finnish literary movement (ca. 1895-1909) championed by Eino Leino himself."
+    },
+    {
+      "source": "kansallis-klassillinen",
+      "translation": "national-classical",
+      "notes": "Leino's term for the synthesis of folk poetry and classical proportion forged by Lönnrot and Runeberg."
+    },
+    {
+      "source": "keskeistyminen / keskihakuinen",
+      "translation": "centering / centripetal",
+      "notes": "Leino's third overarching trait of Finnish literature in the Appendix: returning from aesthetic extremes toward a balanced classical center."
+    },
+    {
+      "source": "runolaulaja / runoniekka",
+      "translation": "rune-singer / folk bard",
+      "notes": "Traditional oral singers of Kalevala-meter trochaic tetrameter poetry in Karelia and Ostrobothnia."
+    },
+    {
+      "source": "kansankirjailija",
+      "translation": "folk writer",
+      "notes": "Self-taught peasant prose writers of the 1880s-90s (Päivärinta, Kauppis-Heikki, Santeri Alkio, Heikki Meriläinen), distinct from earlier 'folk poets'."
+    },
+    {
+      "source": "korpi",
+      "translation": "deep backwoods",
+      "notes": "Dense old-growth Finnish spruce wilderness; also rendered 'backwoods' or 'wilds' to keep its rugged cultural resonance."
+    },
+    {
+      "source": "suomalaisuus-harrastus / suomalaisuuden herätys",
+      "translation": "Finnish national awakening",
+      "notes": "The 19th-century Fennoman linguistic and cultural movement elevating Finnish alongside Swedish."
+    },
+    {
+      "source": "ohjelma-suomalaisuus",
+      "translation": "programmatic Finnishness",
+      "notes": "Leino's pointed critique of dogmatic ideological nationalism as opposed to Kivi's organic Finnishness."
+    },
+    {
+      "source": "nuorsuomalainen / nuorsuomalaisuus",
+      "translation": "Young Finn / Young Finnishness",
+      "notes": "The liberal, European-oriented wing of Finnish nationalism gathered around Päivälehti in opposition to Old Fennoman conservatism."
+    },
+    {
+      "source": "Päivälehden piiri",
+      "translation": "the Päivälehti circle",
+      "notes": "Key Helsinki literary and journalistic circle founded around the newspaper Päivälehti (Minna Canth, Juhani Aho, Arvid Järnefelt, Santeri Ivalo, Kasimir Leino)."
+    },
+    {
+      "source": "vallas-sääty",
+      "translation": "ruling estate",
+      "notes": "Finland's educated, largely Swedish-speaking upper classes (nobility, clergy, burghers, and officials) prior to Finnish democratization."
+    },
+    {
+      "source": "Kirjallinen Kuukauslehti",
+      "translation": "Kirjallinen Kuukauslehti [The Literary Monthly]",
+      "notes": "Influential Finnish-language cultural journal (1866-1880) led by Yrjö Koskinen, Kaarlo Bergbom, Suonio, and A. Meurman."
+    },
+    {
+      "source": "Kieletär",
+      "translation": "Kieletär",
+      "notes": "Muse of the Finnish language and title of August Ahlqvist's (A. Oksanen's) critical linguistic journal."
+    },
+    {
+      "source": "Kalevala / Kanteletar",
+      "translation": "Kalevala / Kanteletar",
+      "notes": "Elias Lönnrot's national epic (1835, 1849) and lyric folk-ballad collection (1840), retained in standard Finnish titles."
+    },
+    {
+      "source": "Maamme",
+      "translation": "Our Land",
+      "notes": "J. L. Runeberg's national anthem (1848), rendered by its standard English title."
+    },
+    {
+      "source": "Vänrikki Stoolin tarinat",
+      "translation": "The Tales of Ensign Stål",
+      "notes": "J. L. Runeberg's classic patriotic verse cycle (1848, 1860), rendered by its established English title."
+    },
+    {
+      "source": "Hirvenhiihtäjät",
+      "translation": "The Elk Hunters",
+      "notes": "J. L. Runeberg's hexameter idyll (1832), rendered by its established English title."
+    },
+    {
+      "source": "Välskärin kertomukset",
+      "translation": "Tales of a Barber-Surgeon",
+      "notes": "Zachris Topelius's famous historical cycle (Fältskärns berättelser), rendered by its established English title."
+    },
+    {
+      "source": "Seitsemän veljestä / Nummisuutarit",
+      "translation": "Seven Brothers / The Cobblers on the Heath",
+      "notes": "Aleksis Kivi's landmark novel (1870) and comedy (1864), rendered by their established English titles."
+    },
+    {
+      "source": "Lastuja",
+      "translation": "Wood-Shavings [Lastuja]",
+      "notes": "Juhani Aho's signature short lyrical prose sketches ('shavings' from the carpenter's plane), glossed consistently."
+    },
+    {
+      "source": "Nuijasota",
+      "translation": "the Cudgel War",
+      "notes": "The 1596-97 Finnish peasant uprising led by Jaakko Ilkka, chronicled by Yrjö Koskinen and immortalized by Kaarlo Kramsu."
+    },
+    {
+      "source": "sortovuodet / routavuodet / Suurlakko",
+      "translation": "Years of Oppression / Years of Frost / Great Strike",
+      "notes": "Tsarist Russification periods (1899-1905, 1908-1917) and the culminating 1905 General Strike."
+    },
+    {
+      "source": "Perman valta / Perma",
+      "translation": "Permia / the Permians",
+      "notes": "Semi-legendary ancient Finnic realm of Bjarmaland around the White Sea and Lake Onega invoked by Lönnrot."
+    },
+    {
+      "source": "Viena / Vienan Karjala",
+      "translation": "Viena Karelia",
+      "notes": "White Sea Karelia across the Russian border where Lönnrot collected core Kalevala songs."
+    },
+    {
+      "source": "Äänisjärvi",
+      "translation": "Lake Onega",
+      "notes": "Established English geographical name for the great Karelian lake."
+    },
+    {
+      "source": "suursuomalaisuus / Suomen silta",
+      "translation": "Greater Finnishness / Finland's Bridge",
+      "notes": "Pan-Finnic cultural kinship ideal uniting Finns, Karelians, Estonians, and kindred Finnic peoples across the Gulf of Finland."
+    },
+    {
+      "source": "saarijärven Paavo",
+      "translation": "Paavo of Saarijärvi",
+      "notes": "Runeberg's archetypal steadfast Finnish peasant farmer from 'Högt bland Saarijärvis moar'."
+    },
+    {
+      "source": "körttiläiset",
+      "translation": "körttiläiset",
+      "notes": "The Finnish Pietist 'Awakened' movement (Herännäisyys), named for their distinctive split-tailed traditional coat (körttipuku)."
+    },
+    {
+      "source": "pieksut",
+      "translation": "hide boots",
+      "notes": "Traditional Finnish upturned-toe leather peasant boots worn in backwoods travel."
+    },
+    {
+      "source": "kontti-ukko",
+      "translation": "birch-pack peddler",
+      "notes": "Old Karelian itinerant carrying a woven birch-bark backpack (kontti)."
+    },
+    {
+      "source": "umpilampi",
+      "translation": "landlocked pond",
+      "notes": "Leino's recurring image for a poet or cultural phase lacking an outflow stream toward future development."
+    },
+    {
+      "source": "vanhat valkamat / rykirannat",
+      "translation": "old boat-landings / rush-and-scramble shores",
+      "notes": "Juhani Aho's contrast between quiet sheltered rural coves and bustling modern commercial landings."
+    },
+    {
+      "source": "kansakoulu / kansanopisto",
+      "translation": "elementary school / folk high school",
+      "notes": "19th-century Finnish popular education institutions: rural primary school and Nordic residential adult academy."
+    },
+    {
+      "source": "lukukinkerit",
+      "translation": "parish reading-examinations",
+      "notes": "Annual Lutheran parish literacy and catechism inspections held in rural farmhouses."
+    },
+    {
+      "source": "kirkon kuudennusmies",
+      "translation": "parish churchwarden",
+      "notes": "Traditional Lutheran parish lay elder (literally 'six-man') overseeing morality and parish order."
+    },
+    {
+      "source": "rovasti / ruustinna",
+      "translation": "rural dean / dean's wife",
+      "notes": "Senior Lutheran parish clergyman (prost) and his spouse in Finnish parsonage life."
+    },
+    {
+      "source": "maisteri",
+      "translation": "Magister",
+      "notes": "19th-century Finnish academic rank for a Master of Arts degree holder."
+    },
+    {
+      "source": "kruununvouti / viskaali / maistraatti",
+      "translation": "Crown bailiff / town fiscal / town magistracy",
+      "notes": "Provincial and municipal offices in Grand Duchy-era Finnish towns, kept distinct in Kiljander's civic hierarchy."
+    },
+    {
+      "source": "seurakomedia / seuranäytelmä",
+      "translation": "comedy of manners / society play",
+      "notes": "Middle-class drawing-room and small-town stage comedy pioneered in Finnish by Robert Kiljander."
+    },
+    {
+      "source": "elämänkoreus",
+      "translation": "splendor of life",
+      "notes": "Worldly pageantry and sensual luxuriance embraced by 1890s Finnish Neo-Romantics against Pietist asceticism."
+    }
+  ]
+}
