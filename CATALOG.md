@@ -1,6 +1,6 @@
 # World Canon Translation Catalog
 
-Updated: 2026-12-08 07:09 UTC | Total works: **12,576** (119 pre-verified Tier-1, 12,457 lazy-verified backlog) | Audited vs English catalogs: **262** (**240** verified untranslated, **22** with English editions found) | Languages: **43** | Open: **12,570** | Claimed/In Review: **1** | Completed: **5**
+Updated: 2026-12-08 11:25 UTC | Total works: **12,576** (119 pre-verified Tier-1, 12,457 lazy-verified backlog) | Audited vs English catalogs: **262** (**240** verified untranslated, **22** with English editions found) | Languages: **43** | Open: **12,569** | Claimed/In Review: **1** | Completed: **6**
 
 Scores combine six weighted factors (`0-100`): Translation Gap (`30%`), Cultural Significance (`25%`), Intellectual Value (`15%`), Language Diversity (`10%`), Text Quality (`10%`), and Tractability (`10%`). See [docs/RANKING_METHODOLOGY.md](docs/RANKING_METHODOLOGY.md).
 
@@ -20,7 +20,7 @@ python tools/desk.py list --verified-only --top 50
 | `fi` | 2,134 | 1,691 | 429 | 2 |
 | `de` | 2,099 | 1,051 | 1,019 | 0 |
 | `it` | 996 | 698 | 281 | 0 |
-| `nl` | 796 | 509 | 270 | 0 |
+| `nl` | 796 | 509 | 270 | 1 |
 | `es` | 727 | 368 | 346 | 0 |
 | `pt` | 585 | 490 | 91 | 1 |
 | `hu` | 566 | 366 | 199 | 0 |
@@ -70,12 +70,12 @@ python tools/desk.py list --verified-only --top 50
 | 3 | 96.34 | DONE | `pg-51045-ephemerides-barometricae-mutinense` | Ephemerides Barometricae Mutinenses (anni M.DC.XCIV) Cum Disquisitione C | Bernardino Ramazzini | `la` | 20,432 | Verified Untranslated | [PG #51045](https://www.gutenberg.org/ebooks/51045) | [translation.md](translations/pg-51045-ephemerides-barometricae-mutinense/translation.md) |
 | 5 | 95.50 | DONE | `pg-45966-eurico-o-presbytero` | Eurico, o presbytero | Alexandre Herculano | `pt` | 57,745 | Verified Untranslated | [PG #45966](https://www.gutenberg.org/ebooks/45966) | [translation.md](translations/pg-45966-eurico-o-presbytero/translation.md) |
 | 6 | 94.91 | DONE | `pg-10492-agnes` | Agnes | Minna Canth | `fi` | 16,635 | Verified Untranslated | [PG #10492](https://www.gutenberg.org/ebooks/10492) | [translation.md](translations/pg-10492-agnes/translation.md) |
+| 7 | 94.48 | DONE | `pg-23796-de-geschiedenis-van-woutertje-piet` | De Geschiedenis van Woutertje Pieterse, Deel 1 Uit de 'ideen' verzameld | Multatuli | `nl` | 105,646 | Verified Untranslated | [PG #23796](https://www.gutenberg.org/ebooks/23796) | [translation.md](translations/pg-23796-de-geschiedenis-van-woutertje-piet/translation.md) |
 
-## Top 250 Ranked Open Works (of 12,570 open)
+## Top 250 Ranked Open Works (of 12,569 open)
 
 | Rank | Score | Status | Book ID | Title | Author | Lang | Est. Words | Gap | Source | Translation |
 |---:|---:|---|---|---|---|---|---:|---|---|---|
-| 7 | 94.48 | OPEN | `pg-23796-de-geschiedenis-van-woutertje-piet` | De Geschiedenis van Woutertje Pieterse, Deel 1 Uit de 'ideen' verzameld | Multatuli | `nl` | 105,646 | Verified Untranslated | [PG #23796](https://www.gutenberg.org/ebooks/23796) | - |
 | 8 | 94.15 | OPEN | `pg-13264-zalacain-el-aventurero-historia-de` | Zalacaín El Aventurero (Historia de las buenas andanzas y fortunas de Ma | Pío Baroja | `es` | 44,493 | Verified Untranslated | [PG #13264](https://www.gutenberg.org/ebooks/13264) | - |
 | 9 | 93.66 | OPEN | `pg-63585-a-bazini-zsidok-regeny` | A bazini zsidók: Regény | Lajos Biró | `hu` | 42,838 | Verified Untranslated | [PG #63585](https://www.gutenberg.org/ebooks/63585) | - |
 | 10 | 93.10 | OPEN | `pg-50365-los-raros-obras-completas-vol-vi` | Los Raros Obras Completas Vol. VI | Rubén Darío | `es` | 64,317 | Verified Untranslated | [PG #50365](https://www.gutenberg.org/ebooks/50365) | - |
@@ -325,3 +325,4 @@ python tools/desk.py list --verified-only --top 50
 | 254 | 80.53 | OPEN | `pg-13682-isanmaa` | Isänmaa | Arvid Järnefelt | `fi` | tbd | Unverified | [PG #13682](https://www.gutenberg.org/ebooks/13682) | - |
 | 255 | 80.53 | OPEN | `pg-47481-ateisti-kokoelma-pienempia-kirjoit` | Ateisti: Kokoelma pienempiä kirjoituksia | Arvid Järnefelt | `fi` | tbd | Unverified | [PG #47481](https://www.gutenberg.org/ebooks/47481) | - |
 | 256 | 80.52 | OPEN | `pg-56225-hajamietteita-kapinaviikoilta-1-3` | Hajamietteitä kapinaviikoilta 1/3 Ensimmäinen ja toinen viikko | Juhani Aho | `fi` | tbd | Scarce/Partial | [PG #56225](https://www.gutenberg.org/ebooks/56225) | - |
+| 257 | 80.51 | OPEN | `pg-65102-kainuun-mailta-kansantietoutta-kaj` | Kainuun mailta: Kansantietoutta Kajaanin kulmilta | Samuli Paulaharju | `fi` | tbd | Unverified | [PG #65102](https://www.gutenberg.org/ebooks/65102) | - |
