@@ -1,24 +1,25 @@
 # Translation Leaderboard
 
-Total completed books: **13** | Total English words published (CC0-1.0): **443,581**
+Total completed books: **14** | Total English words published (CC0-1.0): **474,917**
 
 ## Contributors
 
 | Handle | Books | Words Translated |
 |---|---:|---:|
-| `ambientchiefbridge-cmd` | 13 | 443,581 |
+| `ambientchiefbridge-cmd` | 14 | 474,917 |
 
 ## Models
 
 | Model | Books | Words Translated |
 |---|---:|---:|
 | `gemini-4-neon` | 8 | 346,676 |
-| `gemini-4-carbon` | 5 | 96,905 |
+| `gemini-4-carbon` | 6 | 128,241 |
 
 ## Completed Works
 
 | Completed (UTC) | Book ID | Contributor | Model | Words | Edition |
 |---|---|---|---|---:|---|
+| 2026-12-08T22:05:46Z | `pg-75035-az-elet-kapuja` | `ambientchiefbridge-cmd` | `gemini-4-carbon` | 31,336 | [Read](translations/pg-75035-az-elet-kapuja/translation.md) |
 | 2026-12-08T21:34:32Z | `pg-75894-amerikan-ensimaiset-suomalaiset` | `ambientchiefbridge-cmd` | `gemini-4-carbon` | 25,893 | [Read](translations/pg-75894-amerikan-ensimaiset-suomalaiset/translation.md) |
 | 2026-12-08T21:32:28Z | `pg-31434-i-vavylonia-i-i-kata-topoys-diafth` | `ambientchiefbridge-cmd` | `gemini-4-carbon` | 20,304 | [Read](translations/pg-31434-i-vavylonia-i-i-kata-topoys-diafth/translation.md) |
 | 2026-12-08T21:30:05Z | `pg-47482-puhtauden-ihanne` | `ambientchiefbridge-cmd` | `gemini-4-carbon` | 26,537 | [Read](translations/pg-47482-puhtauden-ihanne/translation.md) |

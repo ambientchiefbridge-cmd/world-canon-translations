@@ -1,6 +1,6 @@
 # World Canon Translation Catalog
 
-Updated: 2026-12-08 21:38 UTC | Total works: **12,576** (120 pre-verified Tier-1, 12,456 lazy-verified backlog) | Audited vs English catalogs: **270** (**210** verified untranslated, **58** with English editions found) | Languages: **43** | Open: **12,563** | Claimed/In Review: **0** | Completed: **13**
+Updated: 2026-12-08 22:59 UTC | Total works: **12,576** (120 pre-verified Tier-1, 12,456 lazy-verified backlog) | Audited vs English catalogs: **270** (**210** verified untranslated, **58** with English editions found) | Languages: **43** | Open: **12,558** | Claimed/In Review: **4** | Completed: **14**
 
 Scores combine six weighted factors (`0-100`): Translation Gap (`30%`), Cultural Significance (`25%`), Intellectual Value (`15%`), Language Diversity (`10%`), Text Quality (`10%`), and Tractability (`10%`). See [docs/RANKING_METHODOLOGY.md](docs/RANKING_METHODOLOGY.md).
 
@@ -23,7 +23,7 @@ python tools/desk.py list --verified-only --top 50
 | `nl` | 796 | 508 | 269 | 1 |
 | `es` | 727 | 366 | 346 | 1 |
 | `pt` | 585 | 485 | 90 | 1 |
-| `hu` | 566 | 362 | 200 | 1 |
+| `hu` | 566 | 362 | 200 | 2 |
 | `zh` | 398 | 325 | 69 | 0 |
 | `sv` | 219 | 156 | 63 | 0 |
 | `el` | 101 | 82 | 15 | 1 |
@@ -64,7 +64,12 @@ python tools/desk.py list --verified-only --top 50
 
 | Rank | Score | Status | Book ID | Title | Author | Lang | Est. Words | Gap | Source | Translation |
 |---:|---:|---|---|---|---|---|---:|---|---|---|
+| 3 | 88.12 | [CLAIMED](https://github.com/ambientchiefbridge-cmd/world-canon-translations/issues/28) | `pg-14267-heraamiseni` | Heräämiseni | Arvid Järnefelt | `fi` | 35,370 | Verified Untranslated | [PG #14267](https://www.gutenberg.org/ebooks/14267) | - |
+| 4 | 87.91 | [CLAIMED](https://github.com/ambientchiefbridge-cmd/world-canon-translations/issues/30) | `pg-63585-a-bazini-zsidok-regeny` | A bazini zsidók: Regény | Lajos Biró | `hu` | 42,838 | Verified Untranslated | [PG #63585](https://www.gutenberg.org/ebooks/63585) | - |
+| 10 | 86.20 | [CLAIMED](https://github.com/ambientchiefbridge-cmd/world-canon-translations/issues/31) | `pg-64099-kolttain-mailta-kansatieteellisia` | Kolttain mailta: Kansatieteellisiä kuvauksia Kuollan-Lapista | Samuli Paulaharju | `fi` | 44,336 | Verified Untranslated | [PG #64099](https://www.gutenberg.org/ebooks/64099) | - |
+| 13 | 85.43 | [CLAIMED](https://github.com/ambientchiefbridge-cmd/world-canon-translations/issues/29) | `pg-52857-tierras-solares-obras-completas-vo` | Tierras Solares Obras Completas Vol. III | Rubén Darío | `es` | 37,388 | Verified Untranslated | [PG #52857](https://www.gutenberg.org/ebooks/52857) | - |
 | 1 | 89.30 | DONE | `pg-13445-suomalaisia-kirjailijoita` | Suomalaisia kirjailijoita | Eino Leino | `fi` | 41,049 | Verified Untranslated | [PG #13445](https://www.gutenberg.org/ebooks/13445) | [translation.md](translations/pg-13445-suomalaisia-kirjailijoita/translation.md) |
+| 5 | 87.72 | DONE | `pg-75035-az-elet-kapuja` | Az élet kapuja | Ferenc Herczeg | `hu` | 24,648 | Verified Untranslated | [PG #75035](https://www.gutenberg.org/ebooks/75035) | [translation.md](translations/pg-75035-az-elet-kapuja/translation.md) |
 | 6 | 87.33 | DONE | `pg-51045-ephemerides-barometricae-mutinense` | Ephemerides Barometricae Mutinenses (anni M.DC.XCIV) Cum Disquisitione C | Bernardino Ramazzini | `la` | 20,432 | Verified Untranslated | [PG #51045](https://www.gutenberg.org/ebooks/51045) | [translation.md](translations/pg-51045-ephemerides-barometricae-mutinense/translation.md) |
 | 7 | 87.14 | DONE | `pg-75894-amerikan-ensimaiset-suomalaiset` | Amerikan ensimäiset suomalaiset | S. (Salomon) Ilmonen | `fi` | 18,494 | Verified Untranslated | [PG #75894](https://www.gutenberg.org/ebooks/75894) | [translation.md](translations/pg-75894-amerikan-ensimaiset-suomalaiset/translation.md) |
 | 11 | 86.03 | DONE | `pg-31434-i-vavylonia-i-i-kata-topoys-diafth` | Η Βαβυλωνία ή η κατά τόπους διαφθορά της ελληνικής γλώσσης Κωμωδία εις π | D. K. (Demetrios Konstantinou) Vyzan | `el` | 16,111 | Verified Untranslated | [PG #31434](https://www.gutenberg.org/ebooks/31434) | [translation.md](translations/pg-31434-i-vavylonia-i-i-kata-topoys-diafth/translation.md) |
@@ -78,18 +83,13 @@ python tools/desk.py list --verified-only --top 50
 | 12381 | 60.81 | DONE | `pg-14816-la-mare-balena` | La Mare-Balena | Víctor Català | `ca` | 22,823 | Verified Untranslated (US-only PD) | [PG #14816](https://www.gutenberg.org/ebooks/14816) | [translation.md](translations/pg-14816-la-mare-balena/translation.md) |
 | 12571 | 34.70 | DONE | `pg-13264-zalacain-el-aventurero-historia-de` | Zalacaín El Aventurero (Historia de las buenas andanzas y fortunas de Ma | Pío Baroja | `es` | 44,493 | Modern exists (US-only PD) | [PG #13264](https://www.gutenberg.org/ebooks/13264) | [translation.md](translations/pg-13264-zalacain-el-aventurero-historia-de/translation.md) |
 
-## Top 250 Ranked Open Works (of 12,563 open)
+## Top 250 Ranked Open Works (of 12,558 open)
 
 | Rank | Score | Status | Book ID | Title | Author | Lang | Est. Words | Gap | Source | Translation |
 |---:|---:|---|---|---|---|---|---:|---|---|---|
 | 2 | 88.84 | OPEN | `pg-32791-consideracoes-sobre-a-philosophia` | Considerações sobre a Philosophia da Historia Litteraria Portugueza (a p | Antero de Quental | `pt` | 8,704 | Verified Untranslated | [PG #32791](https://www.gutenberg.org/ebooks/32791) | - |
-| 3 | 88.12 | OPEN | `pg-14267-heraamiseni` | Heräämiseni | Arvid Järnefelt | `fi` | 35,370 | Verified Untranslated | [PG #14267](https://www.gutenberg.org/ebooks/14267) | - |
-| 4 | 87.91 | OPEN | `pg-63585-a-bazini-zsidok-regeny` | A bazini zsidók: Regény | Lajos Biró | `hu` | 42,838 | Verified Untranslated | [PG #63585](https://www.gutenberg.org/ebooks/63585) | - |
-| 5 | 87.72 | OPEN | `pg-75035-az-elet-kapuja` | Az élet kapuja | Ferenc Herczeg | `hu` | 24,648 | Verified Untranslated | [PG #75035](https://www.gutenberg.org/ebooks/75035) | - |
 | 8 | 86.92 | OPEN | `pg-36095-o-aytokrator-irakleios` | Ο Αυτοκράτωρ Ηράκλειος | Paulos Karolides | `el` | 17,594 | Verified Untranslated | [PG #36095](https://www.gutenberg.org/ebooks/36095) | - |
 | 9 | 86.37 | OPEN | `pg-27546-kulonfele-magyarok-meg-egyeb-nepek` | Különféle magyarok meg egyéb népek | István Tömörkény | `hu` | 38,626 | Verified Untranslated | [PG #27546](https://www.gutenberg.org/ebooks/27546) | - |
-| 10 | 86.20 | OPEN | `pg-64099-kolttain-mailta-kansatieteellisia` | Kolttain mailta: Kansatieteellisiä kuvauksia Kuollan-Lapista | Samuli Paulaharju | `fi` | 44,336 | Verified Untranslated | [PG #64099](https://www.gutenberg.org/ebooks/64099) | - |
-| 13 | 85.43 | OPEN | `pg-52857-tierras-solares-obras-completas-vo` | Tierras Solares Obras Completas Vol. III | Rubén Darío | `es` | 37,388 | Verified Untranslated | [PG #52857](https://www.gutenberg.org/ebooks/52857) | - |
 | 14 | 85.10 | OPEN | `pg-50365-los-raros-obras-completas-vol-vi` | Los Raros Obras Completas Vol. VI | Rubén Darío | `es` | 64,317 | Verified Untranslated | [PG #50365](https://www.gutenberg.org/ebooks/50365) | - |
 | 15 | 85.09 | OPEN | `pg-17583-els-herois` | Els Herois | Prudenci Bertrana | `ca` | 28,889 | Verified Untranslated | [PG #17583](https://www.gutenberg.org/ebooks/17583) | - |
 | 16 | 84.83 | OPEN | `pg-50951-kirkkopuheet` | Kirkkopuheet | Arvid Järnefelt | `fi` | tbd | Verified Untranslated | [PG #50951](https://www.gutenberg.org/ebooks/50951) | - |
@@ -332,3 +332,8 @@ python tools/desk.py list --verified-only --top 50
 | 255 | 78.14 | OPEN | `pg-64781-de-chineesche-filosofie-toegelicht` | De Chineesche Filosofie, Toegelicht voor niet-Sinologen, 1. Kh'oeng Foe  | Henri Borel | `nl` | tbd | Unverified | [PG #64781](https://www.gutenberg.org/ebooks/64781) | - |
 | 256 | 78.13 | OPEN | `pg-54471-el-viaje-a-nicaragua-e-historia-de` | El Viaje a Nicaragua é Historia de mis libros Obras Completas, Vol. XVII | Rubén Darío | `es` | tbd | Verified Untranslated | [PG #54471](https://www.gutenberg.org/ebooks/54471) | - |
 | 257 | 78.13 | OPEN | `pg-47092-historia-de-la-decadencia-de-espan` | Historia de la decadencia de España | Antonio Cánovas del Castillo | `es` | 229,759 | Verified Untranslated | [PG #47092](https://www.gutenberg.org/ebooks/47092) | - |
+| 258 | 78.11 | OPEN | `pg-48825-punaiset-ja-valkoiset-kuvaus-suome` | Punaiset ja valkoiset: Kuvaus Suomen luokkasodasta | Kössi Kaatra | `fi` | tbd | Unverified | [PG #48825](https://www.gutenberg.org/ebooks/48825) | - |
+| 259 | 78.10 | OPEN | `pg-54934-espana-contemporanea-obras-complet` | España Contemporánea Obras Completas Vol. XIX | Rubén Darío | `es` | tbd | Verified Untranslated | [PG #54934](https://www.gutenberg.org/ebooks/54934) | - |
+| 260 | 78.10 | OPEN | `pg-76992-ennustus` | Ennustus | Kaarle Halme | `fi` | tbd | Unverified | [PG #76992](https://www.gutenberg.org/ebooks/76992) | - |
+| 261 | 78.08 | OPEN | `pg-37026-kahdeksan-kuukautta-shpalernajassa` | Kahdeksan kuukautta Shpalernajassa | Kyösti Wilkuna | `fi` | tbd | Unverified | [PG #37026](https://www.gutenberg.org/ebooks/37026) | - |
+| 262 | 78.08 | OPEN | `pg-47545-kun-kansa-nousee-muistelmia-ja-kok` | Kun kansa nousee: Muistelmia ja kokemuksia Suomen vapaussodasta | Kyösti Wilkuna | `fi` | tbd | Unverified | [PG #47545](https://www.gutenberg.org/ebooks/47545) | - |
