@@ -1,0 +1,18 @@
+{
+  "book_id": "pg-23796-de-geschiedenis-van-woutertje-piet",
+  "title": "De Geschiedenis van Woutertje Pieterse, Deel 1 Uit de 'ideen' verzameld",
+  "author": "Multatuli",
+  "source_id": 23796,
+  "source_url": "https://www.gutenberg.org/cache/epub/23796/pg23796.txt",
+  "source_sha256": "904c02eb610deff21070f5e9aad16a04a60e9efba5f78a3dc74b2e7d4313702e",
+  "source_language": "nl",
+  "source_word_count": 105646,
+  "en_equiv_words_expected": 105646,
+  "translated_word_count": 100640,
+  "chapter_count_source": 1,
+  "chapter_count_translated": 4,
+  "translator_handle": "ambientchiefbridge-cmd",
+  "model": "gemini-4-neon",
+  "license": "CC0-1.0",
+  "completed_at_utc": "2026-12-08T11:24:35Z"
+}
