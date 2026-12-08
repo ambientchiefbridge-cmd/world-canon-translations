@@ -1,6 +1,6 @@
 # World Canon Translation Catalog
 
-Updated: 2026-12-08 21:38 UTC | Total works: **12,576** (120 pre-verified Tier-1, 12,456 lazy-verified backlog) | Audited vs English catalogs: **270** (**210** verified untranslated, **58** with English editions found) | Languages: **43** | Open: **12,563** | Claimed/In Review: **1** | Completed: **12**
+Updated: 2026-12-08 21:38 UTC | Total works: **12,576** (120 pre-verified Tier-1, 12,456 lazy-verified backlog) | Audited vs English catalogs: **270** (**210** verified untranslated, **58** with English editions found) | Languages: **43** | Open: **12,563** | Claimed/In Review: **0** | Completed: **13**
 
 Scores combine six weighted factors (`0-100`): Translation Gap (`30%`), Cultural Significance (`25%`), Intellectual Value (`15%`), Language Diversity (`10%`), Text Quality (`10%`), and Tractability (`10%`). See [docs/RANKING_METHODOLOGY.md](docs/RANKING_METHODOLOGY.md).
 
@@ -17,7 +17,7 @@ python tools/desk.py list --verified-only --top 50
 | Language | Total Works | Open Untranslated / Unverified | Scarce/Partial | Completed |
 |---|---:|---:|---:|---:|
 | `fr` | 3,486 | 1,675 | 1,651 | 0 |
-| `fi` | 2,134 | 1,683 | 433 | 4 |
+| `fi` | 2,134 | 1,683 | 433 | 5 |
 | `de` | 2,099 | 1,048 | 1,018 | 0 |
 | `it` | 996 | 697 | 281 | 1 |
 | `nl` | 796 | 508 | 269 | 1 |
@@ -64,11 +64,11 @@ python tools/desk.py list --verified-only --top 50
 
 | Rank | Score | Status | Book ID | Title | Author | Lang | Est. Words | Gap | Source | Translation |
 |---:|---:|---|---|---|---|---|---:|---|---|---|
-| 12 | 85.80 | [CLAIMED](https://github.com/ambientchiefbridge-cmd/world-canon-translations/issues/21) | `pg-47482-puhtauden-ihanne` | Puhtauden ihanne | Arvid Järnefelt | `fi` | 19,428 | Verified Untranslated | [PG #47482](https://www.gutenberg.org/ebooks/47482) | - |
 | 1 | 89.30 | DONE | `pg-13445-suomalaisia-kirjailijoita` | Suomalaisia kirjailijoita | Eino Leino | `fi` | 41,049 | Verified Untranslated | [PG #13445](https://www.gutenberg.org/ebooks/13445) | [translation.md](translations/pg-13445-suomalaisia-kirjailijoita/translation.md) |
 | 6 | 87.33 | DONE | `pg-51045-ephemerides-barometricae-mutinense` | Ephemerides Barometricae Mutinenses (anni M.DC.XCIV) Cum Disquisitione C | Bernardino Ramazzini | `la` | 20,432 | Verified Untranslated | [PG #51045](https://www.gutenberg.org/ebooks/51045) | [translation.md](translations/pg-51045-ephemerides-barometricae-mutinense/translation.md) |
 | 7 | 87.14 | DONE | `pg-75894-amerikan-ensimaiset-suomalaiset` | Amerikan ensimäiset suomalaiset | S. (Salomon) Ilmonen | `fi` | 18,494 | Verified Untranslated | [PG #75894](https://www.gutenberg.org/ebooks/75894) | [translation.md](translations/pg-75894-amerikan-ensimaiset-suomalaiset/translation.md) |
 | 11 | 86.03 | DONE | `pg-31434-i-vavylonia-i-i-kata-topoys-diafth` | Η Βαβυλωνία ή η κατά τόπους διαφθορά της ελληνικής γλώσσης Κωμωδία εις π | D. K. (Demetrios Konstantinou) Vyzan | `el` | 16,111 | Verified Untranslated | [PG #31434](https://www.gutenberg.org/ebooks/31434) | [translation.md](translations/pg-31434-i-vavylonia-i-i-kata-topoys-diafth/translation.md) |
+| 12 | 85.80 | DONE | `pg-47482-puhtauden-ihanne` | Puhtauden ihanne | Arvid Järnefelt | `fi` | 19,428 | Verified Untranslated | [PG #47482](https://www.gutenberg.org/ebooks/47482) | [translation.md](translations/pg-47482-puhtauden-ihanne/translation.md) |
 | 24 | 83.39 | DONE | `pg-19433-tortenet-a-logody-utcarol-a-tavasz` | Történet A Lógody-utcáról, a tavaszról, a halálról és a messzeségről | Béla Balázs | `hu` | 7,024 | Verified Untranslated | [PG #19433](https://www.gutenberg.org/ebooks/19433) | [translation.md](translations/pg-19433-tortenet-a-logody-utcarol-a-tavasz/translation.md) |
 | 55 | 82.28 | DONE | `pg-48682-i-mattoidi-al-primo-concorso-pel-m` | I mattoidi al primo concorso pel monumento in Roma a Vittorio Emanuele | Carlo Dossi | `it` | 13,343 | Verified Untranslated | [PG #48682](https://www.gutenberg.org/ebooks/48682) | [translation.md](translations/pg-48682-i-mattoidi-al-primo-concorso-pel-m/translation.md) |
 | 590 | 76.81 | DONE | `pg-10480-kauppa-lopo` | Kauppa-Lopo | Minna Canth | `fi` | 9,634 | Scarce/Partial | [PG #10480](https://www.gutenberg.org/ebooks/10480) | [translation.md](translations/pg-10480-kauppa-lopo/translation.md) |
