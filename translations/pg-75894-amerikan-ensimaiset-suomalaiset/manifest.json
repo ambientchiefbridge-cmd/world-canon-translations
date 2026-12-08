@@ -1,0 +1,18 @@
+{
+  "book_id": "pg-75894-amerikan-ensimaiset-suomalaiset",
+  "title": "Amerikan ensimäiset suomalaiset",
+  "author": "S. (Salomon) Ilmonen",
+  "source_id": 75894,
+  "source_url": "https://www.gutenberg.org/cache/epub/75894/pg75894.txt",
+  "source_sha256": "76b52626b94aada48b54e9b53b3d59318202c16a1831d4c78655f4a89a2e760a",
+  "source_language": "fi",
+  "source_word_count": 18494,
+  "en_equiv_words_expected": 18494,
+  "translated_word_count": 25893,
+  "chapter_count_source": 5,
+  "chapter_count_translated": 46,
+  "translator_handle": "ambientchiefbridge-cmd",
+  "model": "gemini-4-carbon",
+  "license": "CC0-1.0",
+  "completed_at_utc": "2026-12-08T21:34:32Z"
+}
