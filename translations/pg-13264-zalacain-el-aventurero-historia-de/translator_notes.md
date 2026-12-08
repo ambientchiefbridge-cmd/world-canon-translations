@@ -11,3 +11,8 @@
 - **Chronicle and Pedantry:** Martín López de Zalacaín's 1412 murder chronicle (Book I, Chapter V) adopts mildly formal Tudor chronicle diction to separate Señor Soraberri's antiquarian reading from Tellagorri's earthy tavern commentary. Dantchari *the Student*'s semi-clerical Latinisms in Book II, Chapter IV keep their bombastic tags (*urbi et orbe*, *nemine discrepante*, *in sacris*) intact.
 - **Toponymy and Consistency:** Followed Baroja's exact Spanish/Basque forms throughout (`San Juan de Luz`, `Bayona`, `Zaro`, `Añoa`, `Venaspre`, `Igusquiza`, `Peñaplata` / `Arrizuri`, `Estella`, `Logroño`, `Laguardia`, `Urbia`), harmonizing the back-matter Contents (`#`, `##`, `###`) directly against every chapter heading except Book II Chapter VI, where the source table of contents uniquely switches `Señorita` to `Señora de Briones`.
 - **Hygiene & Fidelity:** Translated 100% of all 34 source chunks sequentially in pure UTF-8 LF format with zero abridgments, zero editorial footnotes, and clean visual distinction for gravestone inscriptions, Latin lintel mottoes, and closing epitaphs.
+
+## Copyright & Territorial Notice
+
+- **U.S. public domain only:** *Zalacaín el Aventurero* (1909) is in the public domain in the United States. However, Pío Baroja died in 1956, so the underlying Spanish text remains under copyright in the European Union (life + 70 years, through 2026) and in Spain (80-year transitional rule under Disposición Transitoria Cuarta of Spain's TRLPI, through 2036).
+- **License scope:** The contributor's `CC0-1.0` dedication covers only rights in this English translation, glossary, and notes. Users outside the United States must verify local copyright law before downloading, copying, or redistributing this edition.

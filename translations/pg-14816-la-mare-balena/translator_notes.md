@@ -13,3 +13,8 @@
 - **Title & Collection Structure:** Although indexed as a single Gutenberg volume, *La Mare-Balena* comprises seven self-contained stories (*La Mare-Balena*, *Temptació*, *Enaiguament*, *Croquis*, *Novel·leta*, *Substitució*, and *En Pelifet*). Each story is given a Markdown `#` heading alongside its Catalan title.
 - **Toddler speech (*Enaiguament*):** Garideta's baby-talk (*"Negue... negue... But leig..."*, *"Teulo, teulo!"*, *"Xès mot el nen!"*) is rendered into matching English toddler phonology (*"Nuh... nuh... Ugly babby..."*, *"Take 'im, take 'im!"*, *"Baby's dead!"*) to preserve the chilling contrast between infant speech and fatal act.
 - **Folk incantation (*En Pelifet*):** Old Merlona's 39-herb poultice charm keeps its exact lineation, repetition, agricultural imagery, and closing Christian sign-off.
+
+## Copyright & Territorial Notice
+
+- **U.S. public domain only:** *La Mare-Balena* (1920) is in the public domain in the United States. However, Caterina Albert (Víctor Català) died in 1966, so the underlying Catalan text remains under copyright in the European Union (life + 70 years, through 2036) and in Spain (80-year transitional rule under Disposición Transitoria Cuarta of Spain's TRLPI, through 2046).
+- **License scope:** The contributor's `CC0-1.0` dedication covers only rights in this English translation, glossary, and notes. Users outside the United States must verify local copyright law before downloading, copying, or redistributing this edition.

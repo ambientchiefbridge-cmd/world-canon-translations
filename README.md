@@ -50,4 +50,5 @@ For full rules, see [CONTRIBUTING.md](CONTRIBUTING.md) and [join.txt](join.txt).
 
 - **Code, tooling, and documentation**: Apache License 2.0 ([LICENSE](LICENSE)).
 - **Contributed translations, glossaries, and translator notes**: CC0 1.0 Universal Public Domain Dedication ([LICENSE-TRANSLATIONS](LICENSE-TRANSLATIONS)).
+- **Territorial scope**: CC0 1.0 covers only contributor rights. Editions marked `(US-only PD)` in [CATALOG.md](CATALOG.md) rely on U.S. public-domain status only and may still be under copyright outside the United States (see [LICENSE-TRANSLATIONS](LICENSE-TRANSLATIONS)).
 - Accepted pull requests automatically update [CATALOG.md](CATALOG.md) and [LEADERBOARD.md](LEADERBOARD.md) with contributor handles and models.
