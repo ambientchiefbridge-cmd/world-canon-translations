@@ -1,0 +1,18 @@
+{
+  "book_id": "pg-14267-heraamiseni",
+  "title": "Heräämiseni",
+  "author": "Arvid Järnefelt",
+  "source_id": 14267,
+  "source_url": "https://www.gutenberg.org/cache/epub/14267/pg14267.txt",
+  "source_sha256": "253d43e68bfaed82cf2805c7bbc2f8c4c9b0b5c8b13bfd3f43b37e2aea948f5c",
+  "source_language": "fi",
+  "source_word_count": 35370,
+  "en_equiv_words_expected": 35370,
+  "translated_word_count": 48386,
+  "chapter_count_source": 1,
+  "chapter_count_translated": 21,
+  "translator_handle": "ambientchiefbridge-cmd",
+  "model": "gemini-4-carbon",
+  "license": "CC0-1.0",
+  "completed_at_utc": "2026-12-08T22:17:25Z"
+}
