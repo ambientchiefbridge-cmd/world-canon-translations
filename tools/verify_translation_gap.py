@@ -71,7 +71,8 @@ _STOP = {
 
 _WP_POS_RE = re.compile(
     r"(?:translated into english|english translation(?:\s+by|\s+was published|\s+appeared|\s+in\s+\d{4})?|"
-    r"published in english(?:\s+as)?|rendered into english|english edition(?:\s+in|\s+appeared)?)",
+    r"published in english(?:\s+as)?|rendered into english|english edition(?:\s+in|\s+appeared)?|"
+    r"in english as\b|\btrans\.\s+[A-Z]|\btranslated by\b)",
     re.IGNORECASE,
 )
 _WP_NEG_RE = re.compile(
@@ -80,9 +81,63 @@ _WP_NEG_RE = re.compile(
     re.IGNORECASE,
 )
 
+KNOWN_AUTHOR_ALIASES: dict[str, tuple[str, ...]] = {
+    "victor catala": ("Caterina Albert", "Víctor Català"),
+    "caterina albert": ("Víctor Català", "Caterina Albert"),
+    "multatuli": ("Eduard Douwes Dekker", "Multatuli"),
+    "eduard douwes dekker": ("Multatuli", "Eduard Douwes Dekker"),
+    "alexandros papadiamantes": ("Alexandros Papadiamantis", "Alexandros Papadiamantes"),
+    "alexandros papadiamantis": ("Alexandros Papadiamantes", "Alexandros Papadiamantis"),
+    "emmanouel d. rhoides": ("Emmanuel Rhoides", "Emmanouil Roidis"),
+    "emmanouel rhoides": ("Emmanuel Rhoides", "Emmanouil Roidis"),
+    "d. k. vyzantios": ("Dimitrios Vyzantios", "Byzantios"),
+    "dimitrios vyzantios": ("D. K. Vyzantios", "Byzantios"),
+    "lodovico antonio muratori": ("Ludovico Antonio Muratori",),
+    "ludovico antonio muratori": ("Lodovico Antonio Muratori",),
+    "camilo castelo branco": ("Camillo Castello Branco",),
+    "camillo castello branco": ("Camilo Castelo Branco",),
+    "roustam": ("Roustam Raza",),
+    "roustam raza": ("Roustam",),
+    "jose martiniano de alencar": ("José de Alencar",),
+    "jose de alencar": ("José Martiniano de Alencar",),
+    "alcide dessalines d' orbigny": ("Alcide d'Orbigny",),
+    "alcide d'orbigny": ("Alcide Dessalines d' Orbigny",),
+    "emilia, condesa de pardo bazan": ("Emilia Pardo Bazán",),
+    "emilia pardo bazan": ("Emilia, condesa de Pardo Bazán",),
+}
+
 
 def _strip_accents(s: str) -> str:
     return "".join(c for c in unicodedata.normalize("NFKD", s) if not unicodedata.combining(c))
+
+
+def _norm_author_key(author: str) -> str:
+    cleaned = re.sub(r"\([^)]*\)", " ", author)
+    cleaned = re.sub(r",\s*(?:condesa|conde|marqu[eé]s|bar[oó]n|sir|lord)\s+de\b", " ", cleaned, flags=re.IGNORECASE)
+    cleaned = re.sub(r"\s+", " ", _strip_accents(cleaned)).strip().lower()
+    return cleaned
+
+
+def _author_aliases(author: str) -> list[str]:
+    out: list[str] = []
+    seen: set[str] = set()
+
+    def _add(name: str) -> None:
+        s = re.sub(r"\s+", " ", name).strip()
+        k = _strip_accents(s).lower()
+        if s and k not in seen:
+            seen.add(k)
+            out.append(s)
+
+    _add(author)
+    no_parens = re.sub(r"\s*\([^)]*\)", "", author).strip()
+    _add(no_parens)
+    no_title = re.sub(r",\s*(?:condesa|conde|marqu[eé]s|bar[oó]n)\s+de\s+", " ", no_parens, flags=re.IGNORECASE).strip()
+    _add(no_title)
+    for key in (_strip_accents(author).lower(), _norm_author_key(author)):
+        for alias in KNOWN_AUTHOR_ALIASES.get(key, ()):
+            _add(alias)
+    return out
 
 
 def _norm_tokens(s: str) -> set[str]:
@@ -99,7 +154,8 @@ def _clean_search_title(title: str) -> str:
 
 
 def _author_surname(author: str) -> str:
-    parts = [p for p in re.split(r"\s+", _strip_accents(author).strip()) if p]
+    cleaned = re.sub(r"\s*\([^)]*\)", "", author).strip()
+    parts = [p for p in re.split(r"\s+", _strip_accents(cleaned).strip()) if p]
     if not parts:
         return ""
     # For East Asian names written family-first in catalog (e.g., Wu Jing), use first token; else last token
@@ -107,22 +163,26 @@ def _author_surname(author: str) -> str:
 
 
 def _author_matches(expected_author: str, candidate_authors: list[str] | str) -> bool:
-    exp_norm = _strip_accents(expected_author).lower()
-    exp_tokens = {t for t in re.findall(r"[a-z]{3,}", exp_norm)}
-    if not exp_tokens:
-        return True
     if isinstance(candidate_authors, str):
         cand_str = _strip_accents(candidate_authors).lower()
     else:
         cand_str = " ".join(_strip_accents(c).lower() for c in candidate_authors)
     cand_tokens = set(re.findall(r"[a-z]{3,}", cand_str))
-    surname = _strip_accents(_author_surname(expected_author)).lower()
-    if surname and len(surname) >= 3 and surname in cand_tokens:
-        return True
-    first_tok = next(iter(re.findall(r"[a-z]{3,}", exp_norm)), "")
-    if first_tok and first_tok in cand_tokens:
-        return True
-    return len(exp_tokens & cand_tokens) >= 2
+
+    for alias in _author_aliases(expected_author):
+        exp_norm = _strip_accents(alias).lower()
+        exp_tokens = {t for t in re.findall(r"[a-z]{3,}", exp_norm)}
+        if not exp_tokens:
+            return True
+        surname = _strip_accents(_author_surname(alias)).lower()
+        if surname and len(surname) >= 3 and surname in cand_tokens:
+            return True
+        first_tok = next(iter(re.findall(r"[a-z]{3,}", exp_norm)), "")
+        if first_tok and first_tok in cand_tokens and len(exp_tokens) == 1:
+            return True
+        if len(exp_tokens & cand_tokens) >= 2:
+            return True
+    return False
 
 
 def _extract_year(date_str: Any) -> int | None:
@@ -200,33 +260,44 @@ def is_genuine_openlibrary_english_edition(
     return True
 
 
-def check_openlibrary(
-    title: str,
-    author: str,
-    fetch_json: Callable[[str], Any] = _fetch_json,
-) -> tuple[list[dict[str, Any]], set[str], bool]:
-    """Return (english_editions, discovered_aliases, ok)."""
-    clean_t = _clean_search_title(title)
-    q = urllib.parse.urlencode({"title": clean_t, "author": author, "limit": 8})
-    try:
-        data = fetch_json(f"https://openlibrary.org/search.json?{q}")
-    except Exception:
-        return [], set(), False
+def _matches_openlibrary_doc(
+    doc: dict[str, Any],
+    clean_t: str,
+    orig_toks: set[str],
+    extra_aliases: set[str],
+) -> bool:
+    doc_title = str(doc.get("title") or "")
+    doc_toks = _norm_tokens(doc_title)
+    doc_norm = _strip_accents(doc_title).lower()
+    if doc_norm == _strip_accents(clean_t).lower():
+        return True
+    if orig_toks and doc_toks and (orig_toks & doc_toks):
+        return True
+    for alias in extra_aliases:
+        al_norm = _strip_accents(_clean_search_title(alias)).lower()
+        al_toks = _norm_tokens(alias)
+        if al_norm and (doc_norm == al_norm or (al_toks and doc_toks and len(al_toks & doc_toks) >= max(1, min(2, len(al_toks))))):
+            return True
+    return not orig_toks
 
-    orig_toks = _norm_tokens(clean_t)
+
+def _collect_ol_editions_from_docs(
+    docs: list[dict[str, Any]],
+    author: str,
+    clean_t: str,
+    orig_toks: set[str],
+    extra_aliases: set[str],
+    fetch_json: Callable[[str], Any],
+    seen_ed_keys: set[str],
+) -> tuple[list[dict[str, Any]], set[str]]:
     matches: list[dict[str, Any]] = []
     aliases: set[str] = set()
-    docs = data.get("docs") or []
-
     for doc in docs:
         if not _author_matches(author, doc.get("author_name") or []):
             continue
         doc_title = str(doc.get("title") or "")
-        doc_toks = _norm_tokens(doc_title)
-        if orig_toks and doc_toks:
-            shared = len(orig_toks & doc_toks)
-            if shared == 0 and _strip_accents(doc_title).lower() != _strip_accents(clean_t).lower():
-                continue
+        if not _matches_openlibrary_doc(doc, clean_t, orig_toks, extra_aliases):
+            continue
         if "eng" not in (doc.get("language") or []):
             continue
         work_key = doc.get("key")
@@ -237,11 +308,16 @@ def check_openlibrary(
         except Exception:
             continue
         for ed in eds.get("entries") or []:
+            ed_key = str(ed.get("key") or "")
+            if ed_key and ed_key in seen_ed_keys:
+                continue
             langs = [str(l.get("key", "")) for l in (ed.get("languages") or [])]
             if "/languages/eng" not in langs:
                 continue
             if not is_genuine_openlibrary_english_edition(ed, clean_t):
                 continue
+            if ed_key:
+                seen_ed_keys.add(ed_key)
             ed_title = str(ed.get("title") or doc_title).strip()
             yr = _extract_year(ed.get("publish_date"))
             pubs = ed.get("publishers") or []
@@ -252,12 +328,161 @@ def check_openlibrary(
                     "year": yr,
                     "publisher": pubs[0] if pubs else None,
                     "work_key": work_key,
-                    "edition_key": ed.get("key"),
+                    "edition_key": ed_key or None,
                 }
             )
             if _strip_accents(ed_title).lower() != _strip_accents(clean_t).lower():
                 aliases.add(ed_title)
-    return matches, aliases, True
+    return matches, aliases
+
+
+def check_openlibrary(
+    title: str,
+    author: str,
+    fetch_json: Callable[[str], Any] = _fetch_json,
+    extra_aliases: set[str] | None = None,
+) -> tuple[list[dict[str, Any]], set[str], bool]:
+    """Return (english_editions, discovered_aliases, ok)."""
+    clean_t = _clean_search_title(title)
+    orig_toks = _norm_tokens(clean_t)
+    alias_set = set(extra_aliases or set())
+    seen_ed_keys: set[str] = set()
+    matches: list[dict[str, Any]] = []
+    discovered_aliases: set[str] = set()
+    ok = False
+
+    author_queries = _author_aliases(author)[:2]
+    for auth_q in author_queries:
+        q = urllib.parse.urlencode({"title": clean_t, "author": auth_q, "limit": 8})
+        try:
+            data = fetch_json(f"https://openlibrary.org/search.json?{q}")
+            ok = True
+        except Exception:
+            continue
+        m, al = _collect_ol_editions_from_docs(
+            data.get("docs") or [],
+            author,
+            clean_t,
+            orig_toks,
+            alias_set,
+            fetch_json,
+            seen_ed_keys,
+        )
+        matches.extend(m)
+        discovered_aliases.update(al)
+        if matches:
+            break
+
+    # Author-level English query when English title aliases are known or title search found nothing
+    if alias_set or not matches:
+        for auth_q in author_queries[:1]:
+            q = urllib.parse.urlencode({"author": auth_q, "language": "eng", "limit": 40})
+            try:
+                data = fetch_json(f"https://openlibrary.org/search.json?{q}")
+                ok = True
+            except Exception:
+                continue
+            m, al = _collect_ol_editions_from_docs(
+                data.get("docs") or [],
+                author,
+                clean_t,
+                orig_toks,
+                alias_set,
+                fetch_json,
+                seen_ed_keys,
+            )
+            matches.extend(m)
+            discovered_aliases.update(al)
+
+    if not ok:
+        return [], set(), False
+    return matches, discovered_aliases, True
+
+
+def lookup_author_death_year(
+    author: str,
+    fetch_json: Callable[[str], Any] = _fetch_json,
+) -> int | None:
+    """Best-effort Wikidata P570 (date of death) lookup for author copyright checks."""
+    for qname in _author_aliases(author)[:2]:
+        try:
+            wd_q = urllib.parse.urlencode(
+                {"action": "wbsearchentities", "search": qname, "language": "en", "format": "json", "limit": 2}
+            )
+            wd = fetch_json(f"https://www.wikidata.org/w/api.php?{wd_q}")
+            for item in wd.get("search") or []:
+                qid = item.get("id")
+                if not qid:
+                    continue
+                ent = fetch_json(
+                    f"https://www.wikidata.org/w/api.php?action=wbgetentities&ids={qid}&props=claims&format=json"
+                )
+                claims = ent.get("entities", {}).get(qid, {}).get("claims", {})
+                p31 = [c.get("mainsnak", {}).get("datavalue", {}).get("value", {}).get("id") for c in claims.get("P31", [])]
+                if "Q5" in p31 or not p31:
+                    p570 = claims.get("P570", [])
+                    if p570:
+                        t = str(p570[0].get("mainsnak", {}).get("datavalue", {}).get("value", {}).get("time", ""))
+                        m = re.search(r"(\d{4})", t)
+                        if m:
+                            return int(m.group(1))
+        except Exception:
+            continue
+    return None
+
+
+def is_territorial_copyright_risk(
+    death_year: int | None,
+    language: str = "",
+    current_year: int | None = None,
+) -> bool:
+    """Return True if author death year indicates ongoing EU/source-country copyright (life+70, or Spain 80y pre-1988)."""
+    if death_year is None:
+        return False
+    yr_now = current_year if current_year is not None else time.gmtime().tm_year
+    lang_code = (language or "").split(";")[0].strip().lower()
+    if lang_code in ("es", "ca", "gl", "eu") and death_year <= 1987:
+        return (yr_now - death_year) <= 80
+    return (yr_now - death_year) <= 70
+
+
+def _scan_wikipedia_extract(
+    extract: str,
+    page_title: str,
+    orig_toks: set[str],
+    page_toks: set[str],
+    is_author_page: bool = False,
+) -> list[dict[str, Any]]:
+    hits: list[dict[str, Any]] = []
+    in_trans_sec = False
+    for line in extract.splitlines():
+        s = line.strip()
+        if not s:
+            continue
+        if s.startswith("=="):
+            low_h = s.lower()
+            in_trans_sec = any(k in low_h for k in ("english", "translation", "works", "bibliography", "selected"))
+            continue
+        for sent in re.split(r"(?<=[.!?])\s+", s):
+            s_norm = _strip_accents(sent).lower()
+            if len(orig_toks) >= 1 and not any(tok in s_norm for tok in orig_toks) and page_toks != orig_toks:
+                continue
+            if _WP_NEG_RE.search(sent):
+                continue
+            has_cue = bool(_WP_POS_RE.search(sent))
+            if is_author_page and in_trans_sec and not has_cue:
+                has_cue = bool(re.search(r"\b(?:isbn|press|penguin|nyrb|dedalus|norvik|knopf|harper|oxford|cambridge)\b", s_norm))
+            if has_cue:
+                hits.append(
+                    {
+                        "source": "en.wikipedia",
+                        "title": page_title,
+                        "year": _extract_year(sent),
+                        "evidence": sent.strip()[:180],
+                    }
+                )
+                return hits
+    return hits
 
 
 def check_wikipedia_and_wikidata(
@@ -265,9 +490,10 @@ def check_wikipedia_and_wikidata(
     author: str,
     fetch_json: Callable[[str], Any] = _fetch_json,
 ) -> tuple[list[dict[str, Any]], set[str], bool]:
-    """Check English Wikipedia article text and Wikidata English label."""
+    """Check full English Wikipedia article text (work + author pages) and Wikidata English labels."""
     clean_t = _clean_search_title(title)
-    surname = _author_surname(author)
+    surnames = {_author_surname(a) for a in _author_aliases(author) if _author_surname(a)}
+    primary_surname = _author_surname(author)
     aliases: set[str] = set()
     matches: list[dict[str, Any]] = []
     ok = False
@@ -279,33 +505,38 @@ def check_wikipedia_and_wikidata(
         for item in wd.get("search") or []:
             desc = str(item.get("description") or "").lower()
             lbl = str(item.get("label") or "").strip()
-            if lbl and (not surname or surname in _strip_accents(desc) or any(w in desc for w in ("novel", "story", "play", "book", "poem", "treatise", "essay", "work"))):
+            if lbl and (not primary_surname or any(sn in _strip_accents(desc) for sn in surnames) or any(w in desc for w in ("novel", "story", "play", "book", "poem", "treatise", "essay", "work"))):
                 if _strip_accents(lbl).lower() != _strip_accents(clean_t).lower():
                     aliases.add(lbl)
     except Exception:
         pass
 
-    # English Wikipedia search + extract inspection
+    orig_toks = _norm_tokens(clean_t)
+    seen_pages: set[str] = set()
+
+    # English Wikipedia work search + full extract inspection (no exchars truncation)
     try:
         wp_q = urllib.parse.urlencode(
-            {"action": "query", "list": "search", "srsearch": f'"{clean_t}" {surname}'.strip(), "format": "json", "srlimit": 3}
+            {"action": "query", "list": "search", "srsearch": f'"{clean_t}" {primary_surname}'.strip(), "format": "json", "srlimit": 3}
         )
         wp = fetch_json(f"https://en.wikipedia.org/w/api.php?{wp_q}")
         ok = True
         hits = wp.get("query", {}).get("search") or []
-        orig_toks = _norm_tokens(clean_t)
         for h in hits[:2]:
             page_title = str(h.get("title") or "")
-            page_toks = _norm_tokens(page_title)
-            if not (orig_toks & page_toks) and surname not in _strip_accents(page_title).lower():
+            if not page_title or page_title in seen_pages:
                 continue
+            page_toks = _norm_tokens(page_title)
+            page_norm = _strip_accents(page_title).lower()
+            if not (orig_toks & page_toks) and not any(sn in page_norm for sn in surnames):
+                continue
+            seen_pages.add(page_title)
             ext_q = urllib.parse.urlencode(
                 {
                     "action": "query",
                     "prop": "extracts",
                     "titles": page_title,
                     "explaintext": "1",
-                    "exchars": "5000",
                     "format": "json",
                 }
             )
@@ -314,26 +545,52 @@ def check_wikipedia_and_wikidata(
             extract = " ".join(str(p.get("extract") or "") for p in pages.values())
             if not extract:
                 continue
-            # Check paragraph/sentence level to avoid matching unrelated works by the same author
-            for sent in re.split(r"(?<=[.!?])\s+", extract):
-                s_norm = _strip_accents(sent).lower()
-                if len(orig_toks) >= 1 and not any(tok in s_norm for tok in orig_toks) and page_toks != orig_toks:
-                    continue
-                if _WP_NEG_RE.search(sent):
-                    continue
-                if _WP_POS_RE.search(sent):
-                    yr = _extract_year(sent)
-                    matches.append(
-                        {
-                            "source": "en.wikipedia",
-                            "title": page_title,
-                            "year": yr,
-                            "evidence": sent.strip()[:180],
-                        }
-                    )
-                    break
+            matches.extend(_scan_wikipedia_extract(extract, page_title, orig_toks, page_toks, is_author_page=False))
+            if matches:
+                break
     except Exception:
         pass
+
+    # Also check the author's English Wikipedia page directly (for bibliography / English translations sections)
+    if not matches and author:
+        for auth_title in _author_aliases(author)[:2]:
+            if auth_title in seen_pages:
+                continue
+            try:
+                ext_q = urllib.parse.urlencode(
+                    {
+                        "action": "query",
+                        "prop": "extracts",
+                        "titles": auth_title,
+                        "redirects": "1",
+                        "explaintext": "1",
+                        "format": "json",
+                    }
+                )
+                ext_data = fetch_json(f"https://en.wikipedia.org/w/api.php?{ext_q}")
+                pages = ext_data.get("query", {}).get("pages") or {}
+                for pid, page_obj in pages.items():
+                    if str(pid) == "-1":
+                        continue
+                    extract = str(page_obj.get("extract") or "")
+                    resolved_title = str(page_obj.get("title") or auth_title)
+                    if not extract:
+                        continue
+                    seen_pages.add(resolved_title)
+                    ok = True
+                    matches.extend(
+                        _scan_wikipedia_extract(
+                            extract,
+                            resolved_title,
+                            orig_toks,
+                            _norm_tokens(resolved_title),
+                            is_author_page=True,
+                        )
+                    )
+                if matches:
+                    break
+            except Exception:
+                continue
 
     return matches, aliases, ok
 
@@ -379,6 +636,70 @@ def check_wikisource(
     return matches, ok
 
 
+def check_internet_archive(
+    title: str,
+    author: str,
+    aliases: set[str],
+    fetch_json: Callable[[str], Any] = _fetch_json,
+) -> list[dict[str, Any]]:
+    """Query Internet Archive for genuine English editions matching title or aliases."""
+    clean_t = _clean_search_title(title)
+    candidate_titles = [clean_t] + sorted(aliases)[:2]
+    author_queries = _author_aliases(author)[:2]
+    matches: list[dict[str, Any]] = []
+    seen_ids: set[str] = set()
+
+    for qtitle in candidate_titles:
+        qtoks = _norm_tokens(qtitle)
+        if not qtoks:
+            continue
+        for auth_q in author_queries[:1]:
+            surname = _author_surname(auth_q)
+            if not surname:
+                continue
+            try:
+                query = f'title:("{qtitle}") AND creator:("{surname}") AND mediatype:texts AND (language:eng OR language:English)'
+                params = urllib.parse.urlencode(
+                    {
+                        "q": query,
+                        "fl[]": "identifier,title,creator,year,publisher,language",
+                        "rows": "5",
+                        "output": "json",
+                    }
+                )
+                data = fetch_json(f"https://archive.org/advancedsearch.php?{params}")
+                docs = (data.get("response") or {}).get("docs") or []
+                for doc in docs:
+                    ident = str(doc.get("identifier") or "")
+                    if not ident or ident in seen_ids:
+                        continue
+                    doc_title = str(doc.get("title") or "").strip()
+                    creator = doc.get("creator") or ""
+                    if not _author_matches(author, creator):
+                        continue
+                    pub = str(doc.get("publisher") or "").lower()
+                    if any(fp in pub for fp in FOREIGN_PUBLISHERS) or any(pod in pub for pod in POD_AND_REPRINT_PUBLISHERS):
+                        continue
+                    if any(marker in doc_title.lower() for marker in TEXTBOOK_MARKERS):
+                        continue
+                    doc_toks = _norm_tokens(doc_title)
+                    if not (qtoks & doc_toks):
+                        continue
+                    seen_ids.add(ident)
+                    matches.append(
+                        {
+                            "source": "internet_archive",
+                            "identifier": ident,
+                            "title": doc_title,
+                            "year": _extract_year(doc.get("year")),
+                            "url": f"https://archive.org/details/{ident}",
+                        }
+                    )
+            except Exception:
+                continue
+    return matches
+
+
 def load_english_pg_index(pg_catalog_gz: Path) -> dict[str, list[tuple[int, str, set[str]]]]:
     """Index English PG works by primary author surname -> [(pg_id, title, title_tokens)]."""
     idx: dict[str, list[tuple[int, str, set[str]]]] = {}
@@ -399,9 +720,12 @@ def load_english_pg_index(pg_catalog_gz: Path) -> dict[str, list[tuple[int, str,
             if not toks:
                 continue
             for a in row.get("Authors", "").split(";"):
-                sn = _strip_accents(a.split(",")[0].strip()).lower()
+                cleaned_a = re.sub(r"\([^)]*\)", "", a.split(",")[0]).strip()
+                sn = _strip_accents(cleaned_a).lower()
                 if len(sn) >= 3:
                     idx.setdefault(sn, []).append((tid, title, toks))
+                for tok in re.findall(r"[a-z]{3,}", sn):
+                    idx.setdefault(tok, []).append((tid, title, toks))
     return idx
 
 
@@ -413,8 +737,14 @@ def check_english_pg(
 ) -> list[dict[str, Any]]:
     if not en_pg_idx:
         return []
-    surname = _author_surname(author)
-    cands = en_pg_idx.get(surname, [])
+    cands: list[tuple[int, str, set[str]]] = []
+    seen_cands: set[int] = set()
+    for alias in _author_aliases(author):
+        sn = _author_surname(alias)
+        for item in en_pg_idx.get(sn, []):
+            if item[0] not in seen_cands:
+                seen_cands.add(item[0])
+                cands.append(item)
     if not cands:
         return []
     candidate_titles = [_clean_search_title(title)] + sorted(aliases)
@@ -422,13 +752,26 @@ def check_english_pg(
     seen_ids: set[int] = set()
     for qtitle in candidate_titles:
         qtoks = _norm_tokens(qtitle)
-        if len(qtoks) < 2:
+        if not qtoks:
             continue
+        q_norm = _strip_accents(qtitle).lower()
+        distinctive_toks = {t for t in qtoks if len(t) >= 6}
         for tid, pg_title, pg_toks in cands:
             if tid in seen_ids:
                 continue
             overlap = len(qtoks & pg_toks)
-            if overlap >= 2 and (overlap / len(qtoks)) >= 0.55:
+            pg_norm = _strip_accents(pg_title).lower()
+            matched = False
+            if len(qtoks) == 1:
+                only_tok = next(iter(qtoks))
+                if (len(only_tok) >= 4 and only_tok in pg_toks and len(pg_toks) <= 4) or pg_norm == q_norm:
+                    matched = True
+            else:
+                if (overlap >= 2 and (overlap / len(qtoks)) >= 0.55) or (
+                    distinctive_toks and (distinctive_toks & pg_toks) and len(pg_toks) <= 5
+                ):
+                    matched = True
+            if matched:
                 seen_ids.add(tid)
                 matches.append(
                     {
@@ -468,13 +811,20 @@ def audit_one_book(
 ) -> dict[str, Any]:
     title = str(book.get("title") or "")
     author = str(book.get("author") or "")
-    ol_matches, ol_aliases, ol_ok = check_openlibrary(title, author, fetch_json=fetch_json)
+    lang = str(book.get("language") or "")
     wp_matches, wd_aliases, wp_ok = check_wikipedia_and_wikidata(title, author, fetch_json=fetch_json)
+    ol_matches, ol_aliases, ol_ok = check_openlibrary(title, author, fetch_json=fetch_json, extra_aliases=wd_aliases)
     aliases = ol_aliases | wd_aliases
     ws_matches, ws_ok = check_wikisource(title, author, aliases, fetch_json=fetch_json)
     pg_matches = check_english_pg(title, author, aliases, en_pg_idx or {})
+    ia_matches = check_internet_archive(title, author, aliases, fetch_json=fetch_json)
 
-    all_matches = ol_matches + wp_matches + ws_matches + pg_matches
+    death_year = book.get("author_death_year")
+    if death_year is None and author:
+        death_year = lookup_author_death_year(author, fetch_json=fetch_json)
+    copyright_risk = is_territorial_copyright_risk(death_year, lang)
+
+    all_matches = ol_matches + wp_matches + ws_matches + pg_matches + ia_matches
     status = classify_audit_matches(
         all_matches,
         ol_ok=ol_ok,
@@ -485,7 +835,9 @@ def audit_one_book(
         "book_id": book["book_id"],
         "title": title,
         "author": author,
-        "language": book.get("language", ""),
+        "language": lang,
+        "author_death_year": death_year,
+        "territorial_copyright_risk": copyright_risk,
         "audited_at_utc": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
         "english_availability": status,
         "sources_ok": {"openlibrary": ol_ok, "wikipedia": wp_ok, "wikisource": ws_ok},
@@ -505,7 +857,12 @@ def run_batch_audit(top_n: int = 250, workers: int = 4, refresh: bool = False) -
     en_pg_idx = load_english_pg_index(ROOT / ".desk" / "pg_catalog.csv.gz")
     todo = [
         b for b in books
-        if refresh or b["book_id"] not in audit_map or audit_map[b["book_id"]].get("english_availability") == "none_known"
+        if refresh
+        or b["book_id"] not in audit_map
+        or (
+            not audit_map[b["book_id"]].get("manual_verified")
+            and audit_map[b["book_id"]].get("english_availability") == "none_known"
+        )
     ]
     print(f"Auditing {len(todo)} of top {len(books)} books ({len(audit_map)} already cached)...", flush=True)
 

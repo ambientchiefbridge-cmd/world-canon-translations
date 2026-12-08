@@ -7,8 +7,12 @@ sys.path.insert(0, str(ROOT / "tools"))
 
 from verify_translation_gap import (
     audit_one_book,
+    check_english_pg,
+    check_openlibrary,
+    check_wikipedia_and_wikidata,
     classify_audit_matches,
     is_genuine_openlibrary_english_edition,
+    is_territorial_copyright_risk,
 )
 
 
@@ -141,6 +145,91 @@ class TestVerifyTranslationGap(unittest.TestCase):
             ),
             "modern_available",
         )
+
+    def test_english_pg_single_word_and_distinctive_token_and_aliases(self):
+        en_pg_idx = {
+            "multatuli": [(30135, "Walter Pieterse: A Story of Holland", {"walter", "pieterse", "story", "holland"})],
+            "bang": [(99999, "Tine", {"tine"})],
+            "papadiamantis": [(88888, "The Murderess", {"murderess"})],
+        }
+        # Distinctive proper-noun token match (pieterse)
+        m1 = check_english_pg("De Geschiedenis van Woutertje Pieterse", "Multatuli", set(), en_pg_idx)
+        self.assertTrue(any(m["pg_id"] == 30135 for m in m1))
+        # Single-word title match
+        m2 = check_english_pg("Tine", "Herman Bang", set(), en_pg_idx)
+        self.assertTrue(any(m["pg_id"] == 99999 for m in m2))
+        # Author spelling alias match (Papadiamantes -> Papadiamantis)
+        m3 = check_english_pg("Η Φόνισσα", "Alexandros Papadiamantes", {"The Murderess"}, en_pg_idx)
+        self.assertTrue(any(m["pg_id"] == 88888 for m in m3))
+
+    def test_openlibrary_alias_author_query(self):
+        def fake_fetch(url: str):
+            if "openlibrary.org/search.json" in url and "language=eng" in url:
+                return {
+                    "docs": [
+                        {
+                            "key": "/works/OL1W",
+                            "title": "The Poet's Mystery",
+                            "author_name": ["Antonio Fogazzaro"],
+                            "language": ["eng"],
+                        }
+                    ]
+                }
+            if "openlibrary.org/search.json" in url:
+                return {"docs": []}
+            if "/works/OL1W/editions.json" in url:
+                return {
+                    "entries": [
+                        {
+                            "key": "/books/OL1M",
+                            "title": "The Poet's Mystery",
+                            "publish_date": "1903",
+                            "publishers": ["Duckworth"],
+                            "languages": [{"key": "/languages/eng"}],
+                        }
+                    ]
+                }
+            return {}
+
+        matches, aliases, ok = check_openlibrary(
+            "Il mistero del poeta",
+            "Antonio Fogazzaro",
+            fetch_json=fake_fetch,
+            extra_aliases={"The Poet's Mystery"},
+        )
+        self.assertTrue(ok)
+        self.assertEqual(len(matches), 1)
+        self.assertEqual(matches[0]["title"], "The Poet's Mystery")
+        self.assertIn("The Poet's Mystery", aliases)
+
+    def test_wikipedia_full_extract_past_5000_chars(self):
+        padding = " ".join(["Biography filler sentence."] * 400)
+        long_extract = f"{padding}\n\n== English translations ==\n* Zalacain the Adventurer (1998), translated by James P. Diendl."
+
+        def fake_fetch(url: str):
+            if "wikidata.org" in url:
+                return {"search": []}
+            if "en.wikipedia.org" in url and "list=search" in url:
+                return {"query": {"search": [{"title": "Pío Baroja"}]}}
+            if "en.wikipedia.org" in url and "prop=extracts" in url:
+                self.assertNotIn("exchars=", url)
+                return {"query": {"pages": {"1": {"title": "Pío Baroja", "extract": long_extract}}}}
+            return {}
+
+        matches, _, ok = check_wikipedia_and_wikidata("Zalacaín el Aventurero", "Pío Baroja", fetch_json=fake_fetch)
+        self.assertTrue(ok)
+        self.assertEqual(len(matches), 1)
+        self.assertEqual(matches[0]["year"], 1998)
+
+    def test_territorial_copyright_risk(self):
+        # Spain/Catalan 80-year rule for pre-1988 deaths
+        self.assertTrue(is_territorial_copyright_risk(1966, "ca", current_year=2026))
+        self.assertTrue(is_territorial_copyright_risk(1956, "es", current_year=2026))
+        self.assertFalse(is_territorial_copyright_risk(1940, "es", current_year=2026))
+        # EU life+70 rule
+        self.assertTrue(is_territorial_copyright_risk(1957, "de", current_year=2026))
+        self.assertFalse(is_territorial_copyright_risk(1954, "hu", current_year=2026))
+        self.assertFalse(is_territorial_copyright_risk(None, "es", current_year=2026))
 
 
 if __name__ == "__main__":

@@ -1,29 +1,38 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-04T22:56:17Z",
-  "total_audited": 262,
+  "updated_at_utc": "2026-12-08T20:44:52Z",
+  "total_audited": 270,
   "audits": {
     "pg-10480-kauppa-lopo": {
       "book_id": "pg-10480-kauppa-lopo",
       "title": "Kauppa-Lopo",
       "author": "Minna Canth",
       "language": "fi",
-      "audited_at_utc": "2026-12-04T22:42:44Z",
-      "english_availability": "verified_untranslated",
+      "audited_at_utc": "2026-12-08T20:44:52Z",
+      "english_availability": "scarce_or_partial",
       "sources_ok": {
         "openlibrary": true,
         "wikipedia": true,
         "wikisource": true
       },
       "aliases_checked": [],
-      "matches": []
+      "matches": [
+        {
+          "source": "manual_audit",
+          "title": "Lopo the Peddler (LitMT GPT edition)",
+          "translator": "LitMT (GPT)",
+          "year": null,
+          "publisher": "UMass LitMT"
+        }
+      ],
+      "manual_verified": true
     },
     "pg-51045-ephemerides-barometricae-mutinense": {
       "book_id": "pg-51045-ephemerides-barometricae-mutinense",
       "title": "Ephemerides Barometricae Mutinenses (anni M.DC.XCIV) Cum Disquisitione Causae ascensus ac descensus Mercurii in Torricelliana fistula iuxta diversum Aeris statum",
       "author": "Bernardino Ramazzini",
       "language": "la",
-      "audited_at_utc": "2026-12-04T22:42:44Z",
+      "audited_at_utc": "2026-12-08T20:44:52Z",
       "english_availability": "verified_untranslated",
       "sources_ok": {
         "openlibrary": true,
@@ -31,14 +40,17 @@
         "wikisource": true
       },
       "aliases_checked": [],
-      "matches": []
+      "matches": [],
+      "author_death_year": 1714,
+      "territorial_copyright_risk": false,
+      "manual_verified": true
     },
     "pg-14816-la-mare-balena": {
       "book_id": "pg-14816-la-mare-balena",
       "title": "La Mare-Balena",
       "author": "Víctor Català",
       "language": "ca",
-      "audited_at_utc": "2026-12-04T22:42:44Z",
+      "audited_at_utc": "2026-12-08T20:44:52Z",
       "english_availability": "verified_untranslated",
       "sources_ok": {
         "openlibrary": true,
@@ -46,14 +58,17 @@
         "wikisource": true
       },
       "aliases_checked": [],
-      "matches": []
+      "matches": [],
+      "author_death_year": 1966,
+      "territorial_copyright_risk": true,
+      "manual_verified": true
     },
     "pg-13445-suomalaisia-kirjailijoita": {
       "book_id": "pg-13445-suomalaisia-kirjailijoita",
       "title": "Suomalaisia kirjailijoita",
       "author": "Eino Leino",
       "language": "fi",
-      "audited_at_utc": "2026-12-04T22:42:46Z",
+      "audited_at_utc": "2026-12-08T20:44:52Z",
       "english_availability": "verified_untranslated",
       "sources_ok": {
         "openlibrary": true,
@@ -61,74 +76,115 @@
         "wikisource": true
       },
       "aliases_checked": [],
-      "matches": []
+      "matches": [],
+      "author_death_year": 1926,
+      "territorial_copyright_risk": false,
+      "manual_verified": true
     },
     "pg-10492-agnes": {
       "book_id": "pg-10492-agnes",
       "title": "Agnes",
       "author": "Minna Canth",
       "language": "fi",
-      "audited_at_utc": "2026-12-04T22:42:53Z",
-      "english_availability": "verified_untranslated",
+      "audited_at_utc": "2026-12-08T20:44:52Z",
+      "english_availability": "scarce_or_partial",
       "sources_ok": {
         "openlibrary": true,
         "wikipedia": true,
         "wikisource": true
       },
       "aliases_checked": [],
-      "matches": []
+      "matches": [
+        {
+          "source": "manual_audit",
+          "title": "Agnes (unpublished Otava/FILI mentorship translation)",
+          "translator": "Tabatha Leggett",
+          "year": null,
+          "publisher": "FILI mentorship"
+        }
+      ],
+      "manual_verified": true
     },
     "pg-45966-eurico-o-presbytero": {
       "book_id": "pg-45966-eurico-o-presbytero",
       "title": "Eurico, o presbytero",
       "author": "Alexandre Herculano",
       "language": "pt",
-      "audited_at_utc": "2026-12-04T22:42:53Z",
-      "english_availability": "verified_untranslated",
+      "audited_at_utc": "2026-12-08T20:44:52Z",
+      "english_availability": "modern_available",
       "sources_ok": {
         "openlibrary": true,
         "wikipedia": true,
         "wikisource": true
       },
       "aliases_checked": [],
-      "matches": []
+      "matches": [
+        {
+          "source": "manual_audit",
+          "title": "Eurico the Presbyter",
+          "translator": "M. Smouch",
+          "year": 2026,
+          "publisher": "Independent (ISBN 9798180526465)"
+        }
+      ],
+      "manual_verified": true
     },
     "pg-23796-de-geschiedenis-van-woutertje-piet": {
       "book_id": "pg-23796-de-geschiedenis-van-woutertje-piet",
       "title": "De Geschiedenis van Woutertje Pieterse, Deel 1 Uit de 'ideen' verzameld",
       "author": "Multatuli",
       "language": "nl",
-      "audited_at_utc": "2026-12-04T22:42:55Z",
-      "english_availability": "verified_untranslated",
+      "audited_at_utc": "2026-12-08T20:44:52Z",
+      "english_availability": "archaic_pd",
       "sources_ok": {
         "openlibrary": true,
         "wikipedia": true,
         "wikisource": true
       },
       "aliases_checked": [],
-      "matches": []
+      "matches": [
+        {
+          "source": "gutenberg_en",
+          "pg_id": 30135,
+          "title": "Walter Pieterse: A Story of Holland",
+          "translator": "Hubert Evans",
+          "year": 1904
+        }
+      ],
+      "manual_verified": true
     },
     "pg-13264-zalacain-el-aventurero-historia-de": {
       "book_id": "pg-13264-zalacain-el-aventurero-historia-de",
       "title": "Zalacaín El Aventurero (Historia de las buenas andanzas y fortunas de Martín Zalacaín el Aventurero)",
       "author": "Pío Baroja",
       "language": "es",
-      "audited_at_utc": "2026-12-04T22:43:03Z",
-      "english_availability": "verified_untranslated",
+      "audited_at_utc": "2026-12-08T20:44:52Z",
+      "english_availability": "modern_available",
       "sources_ok": {
         "openlibrary": true,
         "wikipedia": true,
         "wikisource": true
       },
       "aliases_checked": [],
-      "matches": []
+      "matches": [
+        {
+          "source": "manual_audit",
+          "title": "Zalacain the Adventurer",
+          "translator": "James P. Diendl",
+          "year": 1998,
+          "publisher": "Lost Coast Press / Cypress House"
+        }
+      ],
+      "author_death_year": 1956,
+      "territorial_copyright_risk": true,
+      "manual_verified": true
     },
     "pg-63585-a-bazini-zsidok-regeny": {
       "book_id": "pg-63585-a-bazini-zsidok-regeny",
       "title": "A bazini zsidók: Regény",
       "author": "Lajos Biró",
       "language": "hu",
-      "audited_at_utc": "2026-12-04T22:43:04Z",
+      "audited_at_utc": "2026-12-08T20:44:52Z",
       "english_availability": "verified_untranslated",
       "sources_ok": {
         "openlibrary": true,
@@ -136,29 +192,41 @@
         "wikisource": true
       },
       "aliases_checked": [],
-      "matches": []
+      "matches": [],
+      "author_death_year": 1948,
+      "territorial_copyright_risk": false,
+      "manual_verified": true
     },
     "pg-17927-a-queda-d-um-anjo-romance": {
       "book_id": "pg-17927-a-queda-d-um-anjo-romance",
       "title": "A Queda d'um Anjo: Romance",
       "author": "Camilo Castelo Branco",
       "language": "pt",
-      "audited_at_utc": "2026-12-04T22:43:07Z",
-      "english_availability": "verified_untranslated",
+      "audited_at_utc": "2026-12-08T20:44:52Z",
+      "english_availability": "modern_available",
       "sources_ok": {
         "openlibrary": true,
         "wikipedia": true,
         "wikisource": true
       },
       "aliases_checked": [],
-      "matches": []
+      "matches": [
+        {
+          "source": "manual_audit",
+          "title": "The Fall of an Angel",
+          "translator": "Samuel Dennis Proctor Clough",
+          "year": 1991,
+          "publisher": null
+        }
+      ],
+      "manual_verified": true
     },
     "pg-50365-los-raros-obras-completas-vol-vi": {
       "book_id": "pg-50365-los-raros-obras-completas-vol-vi",
       "title": "Los Raros Obras Completas Vol. VI",
       "author": "Rubén Darío",
       "language": "es",
-      "audited_at_utc": "2026-12-04T22:43:07Z",
+      "audited_at_utc": "2026-12-08T20:44:52Z",
       "english_availability": "verified_untranslated",
       "sources_ok": {
         "openlibrary": true,
@@ -166,14 +234,17 @@
         "wikisource": true
       },
       "aliases_checked": [],
-      "matches": []
+      "matches": [],
+      "author_death_year": 1916,
+      "territorial_copyright_risk": false,
+      "manual_verified": true
     },
     "pg-51624-dallo-stelvio-al-mare": {
       "book_id": "pg-51624-dallo-stelvio-al-mare",
       "title": "Dallo Stelvio al mare",
       "author": "Massimo Bontempelli",
       "language": "it",
-      "audited_at_utc": "2026-12-04T22:43:16Z",
+      "audited_at_utc": "2026-12-08T20:44:52Z",
       "english_availability": "verified_untranslated",
       "sources_ok": {
         "openlibrary": true,
@@ -181,14 +252,17 @@
         "wikisource": true
       },
       "aliases_checked": [],
-      "matches": []
+      "matches": [],
+      "author_death_year": 1960,
+      "territorial_copyright_risk": true,
+      "manual_verified": true
     },
     "pg-65444-die-beiden-freundinnen-und-ihr-gif": {
       "book_id": "pg-65444-die-beiden-freundinnen-und-ihr-gif",
       "title": "Die beiden Freundinnen und ihr Giftmord",
       "author": "Alfred Döblin",
       "language": "de",
-      "audited_at_utc": "2026-12-04T22:43:16Z",
+      "audited_at_utc": "2026-12-08T20:44:52Z",
       "english_availability": "modern_available",
       "sources_ok": {
         "openlibrary": true,
@@ -215,29 +289,41 @@
           "work_key": "/works/OL1434694W",
           "edition_key": "/books/OL33805775M"
         }
-      ]
+      ],
+      "author_death_year": 1957,
+      "territorial_copyright_risk": true,
+      "manual_verified": true
     },
     "pg-22123-zum-wilden-mann": {
       "book_id": "pg-22123-zum-wilden-mann",
       "title": "Zum wilden Mann",
       "author": "Wilhelm Raabe",
       "language": "de",
-      "audited_at_utc": "2026-12-04T22:43:18Z",
-      "english_availability": "verified_untranslated",
+      "audited_at_utc": "2026-12-08T20:44:52Z",
+      "english_availability": "modern_available",
       "sources_ok": {
         "openlibrary": true,
         "wikipedia": true,
         "wikisource": true
       },
       "aliases_checked": [],
-      "matches": []
+      "matches": [
+        {
+          "source": "manual_audit",
+          "title": "At the Sign of The Wild Man",
+          "translator": "Alison E. Martin, Erich Lehmann, Michael Ritterson",
+          "year": 2012,
+          "publisher": "MHRA"
+        }
+      ],
+      "manual_verified": true
     },
     "pg-52857-tierras-solares-obras-completas-vo": {
       "book_id": "pg-52857-tierras-solares-obras-completas-vo",
       "title": "Tierras Solares Obras Completas Vol. III",
       "author": "Rubén Darío",
       "language": "es",
-      "audited_at_utc": "2026-12-04T22:43:18Z",
+      "audited_at_utc": "2026-12-08T20:44:52Z",
       "english_availability": "verified_untranslated",
       "sources_ok": {
         "openlibrary": true,
@@ -245,29 +331,41 @@
         "wikisource": true
       },
       "aliases_checked": [],
-      "matches": []
+      "matches": [],
+      "author_death_year": 1916,
+      "territorial_copyright_risk": false,
+      "manual_verified": true
     },
     "pg-38937-sertum-anglicum-seu-plantae-rarior": {
       "book_id": "pg-38937-sertum-anglicum-seu-plantae-rarior",
       "title": "Sertum Anglicum, seu, Plantae Rariores quae in Hortis Juxta Londinum Imprimis in Horto Regio Kewensi excoluntur, ab anno 1786 ad annum 1787 observata",
       "author": "Charles Louis L'Héritier de Brutelle",
       "language": "la",
-      "audited_at_utc": "2026-12-04T22:43:25Z",
-      "english_availability": "verified_untranslated",
+      "audited_at_utc": "2026-12-08T20:44:52Z",
+      "english_availability": "modern_available",
       "sources_ok": {
         "openlibrary": true,
         "wikipedia": true,
         "wikisource": true
       },
       "aliases_checked": [],
-      "matches": []
+      "matches": [
+        {
+          "source": "manual_audit",
+          "title": "Sertum Anglicum (1788): Facsimile with Critical Studies and a Translation",
+          "translator": "ed. George H. M. Lawrence",
+          "year": 1963,
+          "publisher": "Hunt Botanical Library"
+        }
+      ],
+      "manual_verified": true
     },
     "pg-61757-tunderkert-szepasszonyok-hosszu-fa": {
       "book_id": "pg-61757-tunderkert-szepasszonyok-hosszu-fa",
       "title": "Tündérkert: Szépasszonyok hosszú farsangja",
       "author": "Zsigmond Móricz",
       "language": "hu",
-      "audited_at_utc": "2026-12-04T22:43:27Z",
+      "audited_at_utc": "2026-12-08T20:44:52Z",
       "english_availability": "verified_untranslated",
       "sources_ok": {
         "openlibrary": true,
@@ -275,14 +373,17 @@
         "wikisource": true
       },
       "aliases_checked": [],
-      "matches": []
+      "matches": [],
+      "author_death_year": 1942,
+      "territorial_copyright_risk": false,
+      "manual_verified": true
     },
     "pg-19433-tortenet-a-logody-utcarol-a-tavasz": {
       "book_id": "pg-19433-tortenet-a-logody-utcarol-a-tavasz",
       "title": "Történet A Lógody-utcáról, a tavaszról, a halálról és a messzeségről",
       "author": "Béla Balázs",
       "language": "hu",
-      "audited_at_utc": "2026-12-04T22:43:27Z",
+      "audited_at_utc": "2026-12-08T20:44:52Z",
       "english_availability": "verified_untranslated",
       "sources_ok": {
         "openlibrary": true,
@@ -290,15 +391,18 @@
         "wikisource": true
       },
       "aliases_checked": [],
-      "matches": []
+      "matches": [],
+      "author_death_year": 1949,
+      "territorial_copyright_risk": false,
+      "manual_verified": true
     },
     "pg-22504-il-mistero-del-poeta": {
       "book_id": "pg-22504-il-mistero-del-poeta",
       "title": "Il mistero del poeta",
       "author": "Antonio Fogazzaro",
       "language": "it",
-      "audited_at_utc": "2026-12-04T22:43:29Z",
-      "english_availability": "verified_untranslated",
+      "audited_at_utc": "2026-12-08T20:44:52Z",
+      "english_availability": "archaic_pd",
       "sources_ok": {
         "openlibrary": true,
         "wikipedia": true,
@@ -307,7 +411,16 @@
       "aliases_checked": [
         "The Mystery of the Poet"
       ],
-      "matches": []
+      "matches": [
+        {
+          "source": "manual_audit",
+          "title": "The Poet's Mystery",
+          "translator": "Anita MacMahon (verse by Algernon Warren)",
+          "year": 1903,
+          "publisher": "Duckworth"
+        }
+      ],
+      "manual_verified": true
     },
     "pg-29040-como-e-porque-sou-romancista": {
       "book_id": "pg-29040-como-e-porque-sou-romancista",
@@ -479,15 +592,24 @@
       "title": "Työmiehen vaimo",
       "author": "Minna Canth",
       "language": "fi",
-      "audited_at_utc": "2026-12-04T22:43:58Z",
-      "english_availability": "verified_untranslated",
+      "audited_at_utc": "2026-12-08T20:44:52Z",
+      "english_availability": "modern_available",
       "sources_ok": {
         "openlibrary": true,
         "wikipedia": true,
         "wikisource": true
       },
       "aliases_checked": [],
-      "matches": []
+      "matches": [
+        {
+          "source": "manual_audit",
+          "title": "The Workman's Wife, Anna Liisa",
+          "translator": "Alisa Manninen",
+          "year": null,
+          "publisher": "Trialogue Books"
+        }
+      ],
+      "manual_verified": true
     },
     "pg-12804-pankkiherroja": {
       "book_id": "pg-12804-pankkiherroja",
@@ -659,7 +781,7 @@
       "title": "La creació d'Eva i altres contes",
       "author": "Josep Carner",
       "language": "ca",
-      "audited_at_utc": "2026-12-04T22:44:28Z",
+      "audited_at_utc": "2026-12-08T20:44:52Z",
       "english_availability": "verified_untranslated",
       "sources_ok": {
         "openlibrary": true,
@@ -667,7 +789,10 @@
         "wikisource": true
       },
       "aliases_checked": [],
-      "matches": []
+      "matches": [],
+      "author_death_year": 1970,
+      "territorial_copyright_risk": true,
+      "manual_verified": true
     },
     "pg-11295-lehtori-hellmanin-vaimo": {
       "book_id": "pg-11295-lehtori-hellmanin-vaimo",
@@ -689,15 +814,24 @@
       "title": "Köyhää kansaa; Salakari",
       "author": "Minna Canth",
       "language": "fi",
-      "audited_at_utc": "2026-12-04T22:44:31Z",
-      "english_availability": "verified_untranslated",
+      "audited_at_utc": "2026-12-08T20:44:52Z",
+      "english_availability": "scarce_or_partial",
       "sources_ok": {
         "openlibrary": true,
         "wikipedia": true,
         "wikisource": true
       },
       "aliases_checked": [],
-      "matches": []
+      "matches": [
+        {
+          "source": "manual_audit",
+          "title": "Salakari / Maelstrom (mentorship translation; Köyhää kansaa untranslated)",
+          "translator": "Tabatha Leggett",
+          "year": null,
+          "publisher": "FILI mentorship"
+        }
+      ],
+      "manual_verified": true
     },
     "pg-13140-hanna": {
       "book_id": "pg-13140-hanna",
@@ -719,37 +853,55 @@
       "title": "Murtovarkaus; Roinilan talossa",
       "author": "Minna Canth",
       "language": "fi",
-      "audited_at_utc": "2026-12-04T22:44:40Z",
-      "english_availability": "verified_untranslated",
+      "audited_at_utc": "2026-12-08T20:44:52Z",
+      "english_availability": "modern_available",
       "sources_ok": {
         "openlibrary": true,
         "wikipedia": true,
         "wikisource": true
       },
       "aliases_checked": [],
-      "matches": []
+      "matches": [
+        {
+          "source": "manual_audit",
+          "title": "The Burglary and The House of Roinila",
+          "translator": "Richard Impola",
+          "year": 2010,
+          "publisher": "Aspasia Books"
+        }
+      ],
+      "manual_verified": true
     },
     "pg-13165-papin-perhe-han-on-sysmasta-spirit": {
       "book_id": "pg-13165-papin-perhe-han-on-sysmasta-spirit",
       "title": "Papin perhe; Hän on Sysmästä; Spiritistinen istunto",
       "author": "Minna Canth",
       "language": "fi",
-      "audited_at_utc": "2026-12-04T22:44:40Z",
-      "english_availability": "verified_untranslated",
+      "audited_at_utc": "2026-12-08T20:44:52Z",
+      "english_availability": "scarce_or_partial",
       "sources_ok": {
         "openlibrary": true,
         "wikipedia": true,
         "wikisource": true
       },
       "aliases_checked": [],
-      "matches": []
+      "matches": [
+        {
+          "source": "manual_audit",
+          "title": "The Parson's Family (Papin perhe)",
+          "translator": "Owen F. Witesman",
+          "year": null,
+          "publisher": null
+        }
+      ],
+      "manual_verified": true
     },
     "pg-24116-diamantstad": {
       "book_id": "pg-24116-diamantstad",
       "title": "Diamantstad",
       "author": "Herman Heijermans",
       "language": "nl",
-      "audited_at_utc": "2026-12-04T22:44:41Z",
+      "audited_at_utc": "2026-12-08T20:44:52Z",
       "english_availability": "verified_untranslated",
       "sources_ok": {
         "openlibrary": true,
@@ -757,22 +909,34 @@
         "wikisource": true
       },
       "aliases_checked": [],
-      "matches": []
+      "matches": [],
+      "author_death_year": 1924,
+      "territorial_copyright_risk": false,
+      "manual_verified": true
     },
     "pg-13173-anna-liisa-kotoa-pois": {
       "book_id": "pg-13173-anna-liisa-kotoa-pois",
       "title": "Anna Liisa; Kotoa pois",
       "author": "Minna Canth",
       "language": "fi",
-      "audited_at_utc": "2026-12-04T22:44:42Z",
-      "english_availability": "verified_untranslated",
+      "audited_at_utc": "2026-12-08T20:44:52Z",
+      "english_availability": "scarce_or_partial",
       "sources_ok": {
         "openlibrary": true,
         "wikipedia": true,
         "wikisource": true
       },
       "aliases_checked": [],
-      "matches": []
+      "matches": [
+        {
+          "source": "manual_audit",
+          "title": "The Workman's Wife, Anna Liisa (Anna Liisa only; Kotoa pois untranslated)",
+          "translator": "Alisa Manninen",
+          "year": null,
+          "publisher": "Trialogue Books"
+        }
+      ],
+      "manual_verified": true
     },
     "pg-13174-sylvi-kovan-onnen-lapsia": {
       "book_id": "pg-13174-sylvi-kovan-onnen-lapsia",
@@ -854,8 +1018,8 @@
       "title": "O Guarany: romance brazileiro, Vol. 1 (of 2)",
       "author": "José Martiniano de Alencar",
       "language": "pt",
-      "audited_at_utc": "2026-12-04T22:45:01Z",
-      "english_availability": "verified_untranslated",
+      "audited_at_utc": "2026-12-08T20:44:52Z",
+      "english_availability": "archaic_pd",
       "sources_ok": {
         "openlibrary": true,
         "wikipedia": true,
@@ -864,15 +1028,24 @@
       "aliases_checked": [
         "The Guarani"
       ],
-      "matches": []
+      "matches": [
+        {
+          "source": "manual_audit",
+          "title": "The Guarany: A Brazilian Novel",
+          "translator": "James W. Hawes",
+          "year": 1893,
+          "publisher": null
+        }
+      ],
+      "manual_verified": true
     },
     "pg-67725-o-guarany-romance-brazileiro-vol-2": {
       "book_id": "pg-67725-o-guarany-romance-brazileiro-vol-2",
       "title": "O Guarany: romance brazileiro, Vol. 2 (of 2)",
       "author": "José Martiniano de Alencar",
       "language": "pt",
-      "audited_at_utc": "2026-12-04T22:45:02Z",
-      "english_availability": "verified_untranslated",
+      "audited_at_utc": "2026-12-08T20:44:52Z",
+      "english_availability": "archaic_pd",
       "sources_ok": {
         "openlibrary": true,
         "wikipedia": true,
@@ -881,7 +1054,16 @@
       "aliases_checked": [
         "The Guarani"
       ],
-      "matches": []
+      "matches": [
+        {
+          "source": "manual_audit",
+          "title": "The Guarany: A Brazilian Novel",
+          "translator": "James W. Hawes",
+          "year": 1893,
+          "publisher": null
+        }
+      ],
+      "manual_verified": true
     },
     "pg-38496-ubirajara-lenda-tupi": {
       "book_id": "pg-38496-ubirajara-lenda-tupi",
@@ -903,7 +1085,7 @@
       "title": "I mattoidi al primo concorso pel monumento in Roma a Vittorio Emanuele",
       "author": "Carlo Dossi",
       "language": "it",
-      "audited_at_utc": "2026-12-04T22:45:10Z",
+      "audited_at_utc": "2026-12-08T20:44:52Z",
       "english_availability": "verified_untranslated",
       "sources_ok": {
         "openlibrary": true,
@@ -911,7 +1093,10 @@
         "wikisource": true
       },
       "aliases_checked": [],
-      "matches": []
+      "matches": [],
+      "author_death_year": 1910,
+      "territorial_copyright_risk": false,
+      "manual_verified": true
     },
     "pg-53413-prosa-politica-las-republicas-amer": {
       "book_id": "pg-53413-prosa-politica-las-republicas-amer",
@@ -993,7 +1178,7 @@
       "title": "Puhtauden ihanne",
       "author": "Arvid Järnefelt",
       "language": "fi",
-      "audited_at_utc": "2026-12-04T22:45:22Z",
+      "audited_at_utc": "2026-12-08T20:44:52Z",
       "english_availability": "verified_untranslated",
       "sources_ok": {
         "openlibrary": true,
@@ -1001,7 +1186,10 @@
         "wikisource": true
       },
       "aliases_checked": [],
-      "matches": []
+      "matches": [],
+      "author_death_year": 1932,
+      "territorial_copyright_risk": false,
+      "manual_verified": true
     },
     "pg-66841-szerelem-1-kotet": {
       "book_id": "pg-66841-szerelem-1-kotet",
@@ -1055,15 +1243,24 @@
       "title": "Hét krajczár",
       "author": "Zsigmond Móricz",
       "language": "hu",
-      "audited_at_utc": "2026-12-04T22:45:30Z",
-      "english_availability": "verified_untranslated",
+      "audited_at_utc": "2026-12-08T20:44:52Z",
+      "english_availability": "scarce_or_partial",
       "sources_ok": {
         "openlibrary": true,
         "wikipedia": true,
         "wikisource": true
       },
       "aliases_checked": [],
-      "matches": []
+      "matches": [
+        {
+          "source": "manual_audit",
+          "title": "Seven Pennies and Other Short Stories (title story translated)",
+          "translator": null,
+          "year": null,
+          "publisher": null
+        }
+      ],
+      "manual_verified": true
     },
     "pg-76118-szegeny-emberek": {
       "book_id": "pg-76118-szegeny-emberek",
@@ -1235,8 +1432,8 @@
       "title": "Helkavirsiä I-II",
       "author": "Eino Leino",
       "language": "fi",
-      "audited_at_utc": "2026-12-04T22:46:01Z",
-      "english_availability": "verified_untranslated",
+      "audited_at_utc": "2026-12-08T20:44:52Z",
+      "english_availability": "modern_available",
       "sources_ok": {
         "openlibrary": true,
         "wikipedia": true,
@@ -1245,14 +1442,23 @@
       "aliases_checked": [
         "Whitsongs"
       ],
-      "matches": []
+      "matches": [
+        {
+          "source": "manual_audit",
+          "title": "Whitsongs",
+          "translator": "Keith Bosley",
+          "year": 1978,
+          "publisher": "Menard Press"
+        }
+      ],
+      "manual_verified": true
     },
     "pg-75838-berge-meere-und-giganten": {
       "book_id": "pg-75838-berge-meere-und-giganten",
       "title": "Berge Meere und Giganten",
       "author": "Alfred Döblin",
       "language": "de",
-      "audited_at_utc": "2026-12-04T22:46:04Z",
+      "audited_at_utc": "2026-12-08T20:44:52Z",
       "english_availability": "modern_available",
       "sources_ok": {
         "openlibrary": true,
@@ -1287,7 +1493,10 @@
           "work_key": "/works/OL1434692W",
           "edition_key": "/books/OL29466546M"
         }
-      ]
+      ],
+      "author_death_year": 1957,
+      "territorial_copyright_risk": true,
+      "manual_verified": true
     },
     "pg-76333-runokirja": {
       "book_id": "pg-76333-runokirja",
@@ -1401,15 +1610,24 @@
       "title": "Carlota Angela",
       "author": "Camilo Castelo Branco",
       "language": "pt",
-      "audited_at_utc": "2026-12-04T22:46:23Z",
-      "english_availability": "verified_untranslated",
+      "audited_at_utc": "2026-12-08T20:44:52Z",
+      "english_availability": "modern_available",
       "sources_ok": {
         "openlibrary": true,
         "wikipedia": true,
         "wikisource": true
       },
       "aliases_checked": [],
-      "matches": []
+      "matches": [
+        {
+          "source": "manual_audit",
+          "title": "Carlota Angela",
+          "translator": "M. Smouch",
+          "year": 2026,
+          "publisher": "Independent"
+        }
+      ],
+      "manual_verified": true
     },
     "pg-28207-noites-de-insomnia-offerecidas-a-q": {
       "book_id": "pg-28207-noites-de-insomnia-offerecidas-a-q",
@@ -1461,15 +1679,24 @@
       "title": "Historias Sem Data",
       "author": "Machado de Assis",
       "language": "pt",
-      "audited_at_utc": "2026-12-04T22:46:35Z",
-      "english_availability": "verified_untranslated",
+      "audited_at_utc": "2026-12-08T20:44:52Z",
+      "english_availability": "modern_available",
       "sources_ok": {
         "openlibrary": true,
         "wikipedia": true,
         "wikisource": true
       },
       "aliases_checked": [],
-      "matches": []
+      "matches": [
+        {
+          "source": "manual_audit",
+          "title": "The Collected Stories of Machado de Assis",
+          "translator": "Margaret Jull Costa & Robin Patterson",
+          "year": 2018,
+          "publisher": "Liveright"
+        }
+      ],
+      "manual_verified": true
     },
     "pg-53930-parisiana-obras-completas-vol-v": {
       "book_id": "pg-53930-parisiana-obras-completas-vol-v",
@@ -1491,8 +1718,8 @@
       "title": "Azul... Obras Completas Vol. IV",
       "author": "Rubén Darío",
       "language": "es",
-      "audited_at_utc": "2026-12-04T22:46:38Z",
-      "english_availability": "verified_untranslated",
+      "audited_at_utc": "2026-12-08T20:44:52Z",
+      "english_availability": "scarce_or_partial",
       "sources_ok": {
         "openlibrary": true,
         "wikipedia": true,
@@ -1501,7 +1728,16 @@
       "aliases_checked": [
         "Azul"
       ],
-      "matches": []
+      "matches": [
+        {
+          "source": "manual_audit",
+          "title": "Stories and Poems of Rubén Darío (partial Dover dual-language selection)",
+          "translator": "Stanley Appelbaum",
+          "year": null,
+          "publisher": "Dover"
+        }
+      ],
+      "manual_verified": true
     },
     "pg-42264-magyarok-elbeszelesek": {
       "book_id": "pg-42264-magyarok-elbeszelesek",
@@ -1523,22 +1759,31 @@
       "title": "A fáklya",
       "author": "Zsigmond Móricz",
       "language": "hu",
-      "audited_at_utc": "2026-12-04T22:46:46Z",
-      "english_availability": "verified_untranslated",
+      "audited_at_utc": "2026-12-08T20:44:52Z",
+      "english_availability": "archaic_pd",
       "sources_ok": {
         "openlibrary": true,
         "wikipedia": true,
         "wikisource": true
       },
       "aliases_checked": [],
-      "matches": []
+      "matches": [
+        {
+          "source": "manual_audit",
+          "title": "The Torch",
+          "translator": "Emil Lengyel",
+          "year": 1931,
+          "publisher": "Alfred A. Knopf"
+        }
+      ],
+      "manual_verified": true
     },
     "pg-47092-historia-de-la-decadencia-de-espan": {
       "book_id": "pg-47092-historia-de-la-decadencia-de-espan",
       "title": "Historia de la decadencia de España",
       "author": "Antonio Cánovas del Castillo",
       "language": "es",
-      "audited_at_utc": "2026-12-04T22:46:46Z",
+      "audited_at_utc": "2026-12-08T20:44:52Z",
       "english_availability": "verified_untranslated",
       "sources_ok": {
         "openlibrary": true,
@@ -1546,15 +1791,18 @@
         "wikisource": true
       },
       "aliases_checked": [],
-      "matches": []
+      "matches": [],
+      "author_death_year": 1897,
+      "territorial_copyright_risk": false,
+      "manual_verified": true
     },
     "pg-69155-sararany": {
       "book_id": "pg-69155-sararany",
       "title": "Sárarany",
       "author": "Zsigmond Móricz",
       "language": "hu",
-      "audited_at_utc": "2026-12-04T22:46:52Z",
-      "english_availability": "verified_untranslated",
+      "audited_at_utc": "2026-12-08T20:44:52Z",
+      "english_availability": "modern_available",
       "sources_ok": {
         "openlibrary": true,
         "wikipedia": true,
@@ -1563,7 +1811,16 @@
       "aliases_checked": [
         "Sárarany : ELTeC edition"
       ],
-      "matches": []
+      "matches": [
+        {
+          "source": "manual_audit",
+          "title": "Gold in the Mud: A Hungarian Peasant Novel",
+          "translator": "Virginia L. Lewis",
+          "year": 2014,
+          "publisher": null
+        }
+      ],
+      "manual_verified": true
     },
     "pg-75636-nem-elhetek-muzsikaszo-nelkul": {
       "book_id": "pg-75636-nem-elhetek-muzsikaszo-nelkul",
@@ -1615,8 +1872,8 @@
       "title": "Rautatie",
       "author": "Juhani Aho",
       "language": "fi",
-      "audited_at_utc": "2026-12-04T22:47:01Z",
-      "english_availability": "verified_untranslated",
+      "audited_at_utc": "2026-12-08T20:44:52Z",
+      "english_availability": "modern_available",
       "sources_ok": {
         "openlibrary": true,
         "wikipedia": true,
@@ -1625,7 +1882,16 @@
       "aliases_checked": [
         "railway"
       ],
-      "matches": []
+      "matches": [
+        {
+          "source": "manual_audit",
+          "title": "The Railroad",
+          "translator": "Owen Witesman",
+          "year": 2012,
+          "publisher": "Norvik Press"
+        }
+      ],
+      "manual_verified": true
     },
     "pg-24339-suicida": {
       "book_id": "pg-24339-suicida",
@@ -1647,7 +1913,7 @@
       "title": "Descripción Geografica, Histórica y Estadística de Bolivia, Tomo 1.",
       "author": "Alcide Dessalines d' Orbigny",
       "language": "es",
-      "audited_at_utc": "2026-12-04T22:47:05Z",
+      "audited_at_utc": "2026-12-08T20:44:52Z",
       "english_availability": "verified_untranslated",
       "sources_ok": {
         "openlibrary": true,
@@ -1657,14 +1923,17 @@
       "aliases_checked": [
         "Geographical, historial and statistical description of Bolivia"
       ],
-      "matches": []
+      "matches": [],
+      "author_death_year": 1857,
+      "territorial_copyright_risk": false,
+      "manual_verified": true
     },
     "pg-64099-kolttain-mailta-kansatieteellisia": {
       "book_id": "pg-64099-kolttain-mailta-kansatieteellisia",
       "title": "Kolttain mailta: Kansatieteellisiä kuvauksia Kuollan-Lapista",
       "author": "Samuli Paulaharju",
       "language": "fi",
-      "audited_at_utc": "2026-12-04T22:47:10Z",
+      "audited_at_utc": "2026-12-08T20:44:52Z",
       "english_availability": "verified_untranslated",
       "sources_ok": {
         "openlibrary": true,
@@ -1672,7 +1941,10 @@
         "wikisource": true
       },
       "aliases_checked": [],
-      "matches": []
+      "matches": [],
+      "author_death_year": 1944,
+      "territorial_copyright_risk": false,
+      "manual_verified": true
     },
     "pg-25846-o-general-carlos-ribeiro-recordaco": {
       "book_id": "pg-25846-o-general-carlos-ribeiro-recordaco",
@@ -1758,7 +2030,7 @@
       "title": "Die drei Sprünge des Wang-lun: Chinesischer Roman",
       "author": "Alfred Döblin",
       "language": "de",
-      "audited_at_utc": "2026-12-04T22:47:25Z",
+      "audited_at_utc": "2026-12-08T20:44:52Z",
       "english_availability": "modern_available",
       "sources_ok": {
         "openlibrary": true,
@@ -1795,7 +2067,10 @@
           "work_key": "/works/OL1434676W",
           "edition_key": "/books/OL1773096M"
         }
-      ]
+      ],
+      "author_death_year": 1957,
+      "territorial_copyright_risk": true,
+      "manual_verified": true
     },
     "pg-14351-maaliskuun-lauluja-tarina-suuresta": {
       "book_id": "pg-14351-maaliskuun-lauluja-tarina-suuresta",
@@ -1847,8 +2122,8 @@
       "title": "Ludvigsbakke",
       "author": "Herman Bang",
       "language": "da",
-      "audited_at_utc": "2026-12-04T22:47:34Z",
-      "english_availability": "verified_untranslated",
+      "audited_at_utc": "2026-12-08T20:44:52Z",
+      "english_availability": "modern_available",
       "sources_ok": {
         "openlibrary": true,
         "wikipedia": true,
@@ -1857,7 +2132,16 @@
       "aliases_checked": [
         "Ida Brandt"
       ],
-      "matches": []
+      "matches": [
+        {
+          "source": "manual_audit",
+          "title": "Ida Brandt",
+          "translator": "W. Glyn Jones",
+          "year": 2012,
+          "publisher": "Dedalus Press"
+        }
+      ],
+      "manual_verified": true
     },
     "pg-14724-kangastuksia-talvi-yo-halla-tahtit": {
       "book_id": "pg-14724-kangastuksia-talvi-yo-halla-tahtit",
@@ -2467,15 +2751,24 @@
       "title": "Tine",
       "author": "Herman Bang",
       "language": "da",
-      "audited_at_utc": "2026-12-04T22:49:16Z",
-      "english_availability": "verified_untranslated",
+      "audited_at_utc": "2026-12-08T20:44:52Z",
+      "english_availability": "modern_available",
       "sources_ok": {
         "openlibrary": true,
         "wikipedia": true,
         "wikisource": true
       },
       "aliases_checked": [],
-      "matches": []
+      "matches": [
+        {
+          "source": "manual_audit",
+          "title": "Tina",
+          "translator": "Paul Christophersen",
+          "year": 1984,
+          "publisher": "Athlone Press"
+        }
+      ],
+      "manual_verified": true
     },
     "pg-62029-harminc-novella": {
       "book_id": "pg-62029-harminc-novella",
@@ -2587,7 +2880,7 @@
       "title": "Die Lobensteiner reisen nach Böhmen: Zwölf Novellen und Geschichten",
       "author": "Alfred Döblin",
       "language": "de",
-      "audited_at_utc": "2026-12-04T22:49:33Z",
+      "audited_at_utc": "2026-12-08T20:44:52Z",
       "english_availability": "verified_untranslated",
       "sources_ok": {
         "openlibrary": true,
@@ -2595,14 +2888,17 @@
         "wikisource": true
       },
       "aliases_checked": [],
-      "matches": []
+      "matches": [],
+      "author_death_year": 1957,
+      "territorial_copyright_risk": true,
+      "manual_verified": true
     },
     "pg-63301-blaubart-und-miss-ilsebill": {
       "book_id": "pg-63301-blaubart-und-miss-ilsebill",
       "title": "Blaubart und Miss Ilsebill",
       "author": "Alfred Döblin",
       "language": "de",
-      "audited_at_utc": "2026-12-04T22:49:36Z",
+      "audited_at_utc": "2026-12-08T20:44:52Z",
       "english_availability": "verified_untranslated",
       "sources_ok": {
         "openlibrary": true,
@@ -2610,7 +2906,10 @@
         "wikisource": true
       },
       "aliases_checked": [],
-      "matches": []
+      "matches": [],
+      "author_death_year": 1957,
+      "territorial_copyright_risk": true,
+      "manual_verified": true
     },
     "pg-23346-o-arrependimento": {
       "book_id": "pg-23346-o-arrependimento",
@@ -2872,15 +3171,24 @@
       "title": "Πασχαλινές ιστορίες",
       "author": "Alexandros Papadiamantes",
       "language": "el",
-      "audited_at_utc": "2026-12-04T22:50:29Z",
-      "english_availability": "verified_untranslated",
+      "audited_at_utc": "2026-12-08T20:44:52Z",
+      "english_availability": "scarce_or_partial",
       "sources_ok": {
         "openlibrary": true,
         "wikipedia": true,
         "wikisource": false
       },
       "aliases_checked": [],
-      "matches": []
+      "matches": [
+        {
+          "source": "manual_audit",
+          "title": "The Boundless Garden: Selected Short Stories (selected Easter stories)",
+          "translator": "various translators",
+          "year": 2007,
+          "publisher": "Denise Harvey"
+        }
+      ],
+      "manual_verified": true
     },
     "pg-78517-naamioita-vi": {
       "book_id": "pg-78517-naamioita-vi",
@@ -3253,15 +3561,24 @@
       "title": "Ved Vejen",
       "author": "Herman Bang",
       "language": "da",
-      "audited_at_utc": "2026-12-04T22:51:29Z",
-      "english_availability": "verified_untranslated",
+      "audited_at_utc": "2026-12-08T20:44:52Z",
+      "english_availability": "modern_available",
       "sources_ok": {
         "openlibrary": true,
         "wikipedia": true,
         "wikisource": true
       },
       "aliases_checked": [],
-      "matches": []
+      "matches": [
+        {
+          "source": "manual_audit",
+          "title": "Katinka",
+          "translator": "Tiina Nunnally",
+          "year": 1990,
+          "publisher": "Fjord Press"
+        }
+      ],
+      "manual_verified": true
     },
     "pg-39704-annali-d-italia-vol-1-dal-principi": {
       "book_id": "pg-39704-annali-d-italia-vol-1-dal-principi",
@@ -3343,7 +3660,7 @@
       "title": "Amerikan ensimäiset suomalaiset",
       "author": "S. (Salomon) Ilmonen",
       "language": "fi",
-      "audited_at_utc": "2026-12-04T22:51:53Z",
+      "audited_at_utc": "2026-12-08T20:44:52Z",
       "english_availability": "verified_untranslated",
       "sources_ok": {
         "openlibrary": true,
@@ -3351,22 +3668,34 @@
         "wikisource": true
       },
       "aliases_checked": [],
-      "matches": []
+      "matches": [],
+      "author_death_year": 1940,
+      "territorial_copyright_risk": false,
+      "manual_verified": true
     },
     "pg-16562-chemiam-artibus-academicis-jure-es": {
       "book_id": "pg-16562-chemiam-artibus-academicis-jure-es",
       "title": "Chemiam artibus academicis jure esse inserendam",
       "author": "Hieronymus David Gaubius",
       "language": "la",
-      "audited_at_utc": "2026-12-04T22:51:56Z",
-      "english_availability": "verified_untranslated",
+      "audited_at_utc": "2026-12-08T20:44:52Z",
+      "english_availability": "modern_available",
       "sources_ok": {
         "openlibrary": true,
         "wikipedia": true,
         "wikisource": true
       },
       "aliases_checked": [],
-      "matches": []
+      "matches": [
+        {
+          "source": "manual_audit",
+          "title": "Boerhaave's Orations (pp. 180-213)",
+          "translator": "E. Kegel-Brinkgreve & A. M. Luyendijk-Elshout",
+          "year": 1983,
+          "publisher": "E. J. Brill / Leiden UP"
+        }
+      ],
+      "manual_verified": true
     },
     "pg-16425-amor-de-perdicao-memorias-d-uma-fa": {
       "book_id": "pg-16425-amor-de-perdicao-memorias-d-uma-fa",
@@ -3443,7 +3772,7 @@
       "title": "La vita operosa: Nuovi racconti d'avventure",
       "author": "Massimo Bontempelli",
       "language": "it",
-      "audited_at_utc": "2026-12-04T22:52:04Z",
+      "audited_at_utc": "2026-12-08T20:44:52Z",
       "english_availability": "verified_untranslated",
       "sources_ok": {
         "openlibrary": true,
@@ -3451,7 +3780,10 @@
         "wikisource": true
       },
       "aliases_checked": [],
-      "matches": []
+      "matches": [],
+      "author_death_year": 1960,
+      "territorial_copyright_risk": true,
+      "manual_verified": true
     },
     "pg-33354-i-choleriasmeni-ta-meta-thanaton": {
       "book_id": "pg-33354-i-choleriasmeni-ta-meta-thanaton",
@@ -3488,8 +3820,8 @@
       "title": "Η νοσταλγός",
       "author": "Alexandros Papadiamantes",
       "language": "el",
-      "audited_at_utc": "2026-12-04T22:52:12Z",
-      "english_availability": "verified_untranslated",
+      "audited_at_utc": "2026-12-08T20:44:52Z",
+      "english_availability": "modern_available",
       "sources_ok": {
         "openlibrary": true,
         "wikipedia": true,
@@ -3499,7 +3831,16 @@
         "I Nostalgos",
         "The Woman Who Missed Home"
       ],
-      "matches": []
+      "matches": [
+        {
+          "source": "manual_audit",
+          "title": "Homesick",
+          "translator": "Leo Marshall",
+          "year": 1996,
+          "publisher": "Dialogos: Hellenic Studies Review"
+        }
+      ],
+      "manual_verified": true
     },
     "pg-43226-dopo-il-divorzio": {
       "book_id": "pg-43226-dopo-il-divorzio",
@@ -3667,15 +4008,26 @@
       "title": "Wallenstein. 1 (of 2)",
       "author": "Alfred Döblin",
       "language": "de",
-      "audited_at_utc": "2026-12-04T22:52:25Z",
-      "english_availability": "verified_untranslated",
+      "audited_at_utc": "2026-12-08T20:44:52Z",
+      "english_availability": "modern_available",
       "sources_ok": {
         "openlibrary": true,
         "wikipedia": true,
         "wikisource": true
       },
       "aliases_checked": [],
-      "matches": []
+      "matches": [
+        {
+          "source": "manual_audit",
+          "title": "Wallenstein (complete online English translation)",
+          "translator": "C. D. Godwin",
+          "year": null,
+          "publisher": "Beyond Alexanderplatz"
+        }
+      ],
+      "author_death_year": 1957,
+      "territorial_copyright_risk": true,
+      "manual_verified": true
     },
     "pg-36845-christoygenniatika-diigimata": {
       "book_id": "pg-36845-christoygenniatika-diigimata",
@@ -3697,30 +4049,50 @@
       "title": "Wallenstein. 2 (of 2)",
       "author": "Alfred Döblin",
       "language": "de",
-      "audited_at_utc": "2026-12-04T22:52:29Z",
-      "english_availability": "verified_untranslated",
+      "audited_at_utc": "2026-12-08T20:44:52Z",
+      "english_availability": "modern_available",
       "sources_ok": {
         "openlibrary": true,
         "wikipedia": true,
         "wikisource": true
       },
       "aliases_checked": [],
-      "matches": []
+      "matches": [
+        {
+          "source": "manual_audit",
+          "title": "Wallenstein (complete online English translation)",
+          "translator": "C. D. Godwin",
+          "year": null,
+          "publisher": "Beyond Alexanderplatz"
+        }
+      ],
+      "author_death_year": 1957,
+      "territorial_copyright_risk": true,
+      "manual_verified": true
     },
     "pg-25347-wu-jing-zh": {
       "book_id": "pg-25347-wu-jing-zh",
       "title": "貞觀政要",
       "author": "Wu Jing",
       "language": "zh",
-      "audited_at_utc": "2026-12-04T22:52:29Z",
-      "english_availability": "verified_untranslated",
+      "audited_at_utc": "2026-12-08T20:44:52Z",
+      "english_availability": "modern_available",
       "sources_ok": {
         "openlibrary": true,
         "wikipedia": true,
         "wikisource": false
       },
       "aliases_checked": [],
-      "matches": []
+      "matches": [
+        {
+          "source": "manual_audit",
+          "title": "The Essentials of Governance",
+          "translator": "Hilde De Weerdt, Glen Dudbridge, & Gabe van Beijeren",
+          "year": 2021,
+          "publisher": "Cambridge University Press"
+        }
+      ],
+      "manual_verified": true
     },
     "pg-25557-lian-heng-zh": {
       "book_id": "pg-25557-lian-heng-zh",
@@ -3757,15 +4129,24 @@
       "title": "Zágoni Mikes Kelemen törökországi levelei (1. kötet)",
       "author": "Kelemen Mikes",
       "language": "hu",
-      "audited_at_utc": "2026-12-04T22:52:43Z",
-      "english_availability": "verified_untranslated",
+      "audited_at_utc": "2026-12-08T20:44:52Z",
+      "english_availability": "modern_available",
       "sources_ok": {
         "openlibrary": true,
         "wikipedia": true,
         "wikisource": true
       },
       "aliases_checked": [],
-      "matches": []
+      "matches": [
+        {
+          "source": "manual_audit",
+          "title": "Letters from Turkey",
+          "translator": "Bernard Adams",
+          "year": 2000,
+          "publisher": "Kegan Paul / Corvina 2016"
+        }
+      ],
+      "manual_verified": true
     },
     "pg-44512-abel-sanchez-una-historia-de-pasio": {
       "book_id": "pg-44512-abel-sanchez-una-historia-de-pasio",
@@ -3848,15 +4229,24 @@
       "title": "La Tribuna",
       "author": "Emilia, condesa de Pardo Bazán",
       "language": "es",
-      "audited_at_utc": "2026-12-04T22:52:49Z",
-      "english_availability": "verified_untranslated",
+      "audited_at_utc": "2026-12-08T20:44:52Z",
+      "english_availability": "modern_available",
       "sources_ok": {
         "openlibrary": true,
         "wikipedia": true,
         "wikisource": true
       },
       "aliases_checked": [],
-      "matches": []
+      "matches": [
+        {
+          "source": "manual_audit",
+          "title": "La Tribuna: Translated with Commentary",
+          "translator": "Graham Whittaker",
+          "year": 2017,
+          "publisher": "Liverpool University Press"
+        }
+      ],
+      "manual_verified": true
     },
     "pg-12003-extaze-een-boek-van-geluk": {
       "book_id": "pg-12003-extaze-een-boek-van-geluk",
@@ -3914,7 +4304,7 @@
       "title": "Heräämiseni",
       "author": "Arvid Järnefelt",
       "language": "fi",
-      "audited_at_utc": "2026-12-04T22:52:54Z",
+      "audited_at_utc": "2026-12-08T20:44:52Z",
       "english_availability": "verified_untranslated",
       "sources_ok": {
         "openlibrary": true,
@@ -3922,7 +4312,10 @@
         "wikisource": true
       },
       "aliases_checked": [],
-      "matches": []
+      "matches": [],
+      "author_death_year": 1932,
+      "territorial_copyright_risk": false,
+      "manual_verified": true
     },
     "pg-14208-orjan-oppi": {
       "book_id": "pg-14208-orjan-oppi",
@@ -4060,52 +4453,79 @@
       "title": "Les Femmes de la Révolution",
       "author": "Jules Michelet",
       "language": "fr",
-      "audited_at_utc": "2026-12-04T22:54:51Z",
-      "english_availability": "verified_untranslated",
+      "audited_at_utc": "2026-12-08T20:44:52Z",
+      "english_availability": "archaic_pd",
       "sources_ok": {
         "openlibrary": true,
         "wikipedia": true,
         "wikisource": true
       },
       "aliases_checked": [],
-      "matches": []
+      "matches": [
+        {
+          "source": "internet_archive",
+          "title": "The Women of the French Revolution",
+          "translator": null,
+          "year": 1855,
+          "publisher": "Henry Carey Baird"
+        }
+      ],
+      "manual_verified": true
     },
     "pg-65164-op-hoop-van-zegen-spel-van-de-zee": {
       "book_id": "pg-65164-op-hoop-van-zegen-spel-van-de-zee",
       "title": "Op Hoop van Zegen: Spel van de Zee in 4 Bedrijven",
       "author": "Herman Heijermans",
       "language": "nl",
-      "audited_at_utc": "2026-12-04T22:54:51Z",
-      "english_availability": "verified_untranslated",
+      "audited_at_utc": "2026-12-08T20:44:52Z",
+      "english_availability": "archaic_pd",
       "sources_ok": {
         "openlibrary": true,
         "wikipedia": true,
         "wikisource": true
       },
       "aliases_checked": [],
-      "matches": []
+      "matches": [
+        {
+          "source": "gutenberg_en",
+          "pg_id": 58473,
+          "title": "The Good Hope",
+          "translator": "Harriet Gampert Higgins",
+          "year": 1912
+        }
+      ],
+      "manual_verified": true
     },
     "pg-17859-colloquium-heptaplomeres-de-rerum": {
       "book_id": "pg-17859-colloquium-heptaplomeres-de-rerum",
       "title": "Colloquium heptaplomeres de rerum sublimium arcanis abditis",
       "author": "Jean Bodin",
       "language": "la",
-      "audited_at_utc": "2026-12-04T22:54:51Z",
-      "english_availability": "verified_untranslated",
+      "audited_at_utc": "2026-12-08T20:44:52Z",
+      "english_availability": "modern_available",
       "sources_ok": {
         "openlibrary": true,
         "wikipedia": true,
         "wikisource": true
       },
       "aliases_checked": [],
-      "matches": []
+      "matches": [
+        {
+          "source": "manual_audit",
+          "title": "Colloquium of the Seven about Secrets of the Sublime",
+          "translator": "Marion Leathers Daniels Kuntz",
+          "year": 1975,
+          "publisher": "Princeton UP / Penn State Press 2008"
+        }
+      ],
+      "manual_verified": true
     },
     "pg-31660-die-ermordung-einer-butterblume-un": {
       "book_id": "pg-31660-die-ermordung-einer-butterblume-un",
       "title": "Die Ermordung einer Butterblume und andere Erzählungen",
       "author": "Alfred Döblin",
       "language": "de",
-      "audited_at_utc": "2026-12-04T22:54:53Z",
+      "audited_at_utc": "2026-12-08T20:44:52Z",
       "english_availability": "verified_untranslated",
       "sources_ok": {
         "openlibrary": true,
@@ -4115,14 +4535,17 @@
       "aliases_checked": [
         "The Murder of a Buttercup"
       ],
-      "matches": []
+      "matches": [],
+      "author_death_year": 1957,
+      "territorial_copyright_risk": true,
+      "manual_verified": true
     },
     "pg-31434-i-vavylonia-i-i-kata-topoys-diafth": {
       "book_id": "pg-31434-i-vavylonia-i-i-kata-topoys-diafth",
       "title": "Η Βαβυλωνία ή η κατά τόπους διαφθορά της ελληνικής γλώσσης Κωμωδία εις πέντε πράξεις",
       "author": "D. K. (Demetrios Konstantinou) Vyzantios",
       "language": "el",
-      "audited_at_utc": "2026-12-04T22:55:00Z",
+      "audited_at_utc": "2026-12-08T20:44:52Z",
       "english_availability": "verified_untranslated",
       "sources_ok": {
         "openlibrary": true,
@@ -4130,7 +4553,10 @@
         "wikisource": false
       },
       "aliases_checked": [],
-      "matches": []
+      "matches": [],
+      "author_death_year": 1853,
+      "territorial_copyright_risk": false,
+      "manual_verified": true
     },
     "pg-38224-suomalaisen-talonpojan-koti-laakar": {
       "book_id": "pg-38224-suomalaisen-talonpojan-koti-laakar",
@@ -4152,23 +4578,32 @@
       "title": "Schach von Wuthenow Erzählung aus der Zeit des Regiments Gensdarmes",
       "author": "Theodor Fontane",
       "language": "de",
-      "audited_at_utc": "2026-12-04T22:55:00Z",
-      "english_availability": "verified_untranslated",
+      "audited_at_utc": "2026-12-08T20:44:52Z",
+      "english_availability": "modern_available",
       "sources_ok": {
         "openlibrary": true,
         "wikipedia": true,
         "wikisource": true
       },
       "aliases_checked": [],
-      "matches": []
+      "matches": [
+        {
+          "source": "manual_audit",
+          "title": "A Man of Honor",
+          "translator": "R. J. Hollingdale",
+          "year": 1975,
+          "publisher": "Ungar"
+        }
+      ],
+      "manual_verified": true
     },
     "pg-27081-sonety-adama-mickiewicza": {
       "book_id": "pg-27081-sonety-adama-mickiewicza",
       "title": "Sonety Adama Mickiewicza",
       "author": "Adam Mickiewicz",
       "language": "pl",
-      "audited_at_utc": "2026-12-04T22:55:04Z",
-      "english_availability": "verified_untranslated",
+      "audited_at_utc": "2026-12-08T20:44:52Z",
+      "english_availability": "archaic_pd",
       "sources_ok": {
         "openlibrary": true,
         "wikipedia": true,
@@ -4178,14 +4613,23 @@
         "Sonety Adama Mickiewicza/Dobrywieczór",
         "Sonety Adama Mickiewicza/Exkuza"
       ],
-      "matches": []
+      "matches": [
+        {
+          "source": "gutenberg_en",
+          "pg_id": 27069,
+          "title": "Sonnets from the Crimea",
+          "translator": "Edna Worthley Underwood",
+          "year": 1917
+        }
+      ],
+      "manual_verified": true
     },
     "pg-78200-vanhempieni-romaani": {
       "book_id": "pg-78200-vanhempieni-romaani",
       "title": "Vanhempieni romaani",
       "author": "Arvid Järnefelt",
       "language": "fi",
-      "audited_at_utc": "2026-12-04T22:55:11Z",
+      "audited_at_utc": "2026-12-08T20:44:52Z",
       "english_availability": "verified_untranslated",
       "sources_ok": {
         "openlibrary": true,
@@ -4193,7 +4637,10 @@
         "wikisource": true
       },
       "aliases_checked": [],
-      "matches": []
+      "matches": [],
+      "author_death_year": 1932,
+      "territorial_copyright_risk": false,
+      "manual_verified": true
     },
     "pg-56431-annali-d-italia-vol-6-dal-principi": {
       "book_id": "pg-56431-annali-d-italia-vol-6-dal-principi",
@@ -4230,7 +4677,7 @@
       "title": "La Argentina, o La conquista del Rio de La Plata. Poema histórico",
       "author": "Martín del Barco Centenera",
       "language": "es",
-      "audited_at_utc": "2026-12-04T22:55:18Z",
+      "audited_at_utc": "2026-12-08T20:44:52Z",
       "english_availability": "verified_untranslated",
       "sources_ok": {
         "openlibrary": true,
@@ -4238,7 +4685,10 @@
         "wikisource": true
       },
       "aliases_checked": [],
-      "matches": []
+      "matches": [],
+      "author_death_year": 1603,
+      "territorial_copyright_risk": false,
+      "manual_verified": true
     },
     "pg-12987-det-graa-hus": {
       "book_id": "pg-12987-det-graa-hus",
@@ -4288,6 +4738,180 @@
         "Peregrinaciones y recuerdos. Asia, América, Europa-- y España"
       ],
       "matches": []
+    },
+    "pg-33534-souvenirs-de-roustam-mamelouck-de": {
+      "book_id": "pg-33534-souvenirs-de-roustam-mamelouck-de",
+      "title": "Souvenirs de Roustam, mamelouck de Napoléon Ier Introduction et notes de Paul Cottin",
+      "author": "Roustam",
+      "language": "fr",
+      "audited_at_utc": "2026-12-08T20:44:52Z",
+      "english_availability": "modern_available",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": [
+        {
+          "source": "manual_audit",
+          "title": "The Memoirs of Roustam: Napoleon's Mamluk Imperial Bodyguard",
+          "translator": "Catherine Carpenter",
+          "year": 2014,
+          "publisher": "Bennett & Bloom"
+        }
+      ],
+      "manual_verified": true
+    },
+    "pg-46931-voyage-en-orient-volume-1-les-femm": {
+      "book_id": "pg-46931-voyage-en-orient-volume-1-les-femm",
+      "title": "Voyage en Orient, Volume 1: Les femmes de Caire; Druses et Maronites",
+      "author": "Gérard de Nerval",
+      "language": "fr",
+      "audited_at_utc": "2026-12-08T20:44:52Z",
+      "english_availability": "archaic_pd",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": [
+        {
+          "source": "manual_audit",
+          "title": "The Women of Cairo / Journey to the Orient",
+          "translator": "Conrad Elphinstone",
+          "year": 1930,
+          "publisher": "Harcourt Brace / Antipodes 2012"
+        }
+      ],
+      "manual_verified": true
+    },
+    "pg-25123-li-gao-zh": {
+      "book_id": "pg-25123-li-gao-zh",
+      "title": "脾胃論",
+      "author": "Li Gao",
+      "language": "zh",
+      "audited_at_utc": "2026-12-08T20:44:52Z",
+      "english_availability": "modern_available",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": [
+        {
+          "source": "manual_audit",
+          "title": "Li Dong-yuan's Treatise on the Spleen & Stomach",
+          "translator": "Bob Flaws",
+          "year": 1993,
+          "publisher": "Blue Poppy Press"
+        }
+      ],
+      "manual_verified": true
+    },
+    "pg-54670-yu-yonghe-zh": {
+      "book_id": "pg-54670-yu-yonghe-zh",
+      "title": "裨海紀遊",
+      "author": "Yu Yonghe",
+      "language": "zh",
+      "audited_at_utc": "2026-12-08T20:44:52Z",
+      "english_availability": "modern_available",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": [
+        {
+          "source": "manual_audit",
+          "title": "Small Sea Travel Diaries: Yu Yonghe's Records of Taiwan",
+          "translator": "Macabe Keliher",
+          "year": 2004,
+          "publisher": "SMC Publishing"
+        }
+      ],
+      "manual_verified": true
+    },
+    "pg-24137-meng-yuanlao-zh": {
+      "book_id": "pg-24137-meng-yuanlao-zh",
+      "title": "東京夢華錄",
+      "author": "Meng Yuanlao",
+      "language": "zh",
+      "audited_at_utc": "2026-12-08T20:44:52Z",
+      "english_availability": "modern_available",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": [
+        {
+          "source": "manual_audit",
+          "title": "A Record of the Dream of Splendour: Life in the Northern Song Capital, Kaifeng",
+          "translator": "East Asian Textual Heritage Association",
+          "year": null,
+          "publisher": "EATHA"
+        }
+      ],
+      "manual_verified": true
+    },
+    "pg-76006-frosten": {
+      "book_id": "pg-76006-frosten",
+      "title": "Frosten",
+      "author": "Astrid Väring",
+      "language": "sv",
+      "audited_at_utc": "2026-12-08T20:44:52Z",
+      "english_availability": "none_known",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": [],
+      "author_death_year": 1978,
+      "territorial_copyright_risk": true,
+      "manual_verified": true
+    },
+    "pg-3455-nederlandsche-sagen-en-legenden": {
+      "book_id": "pg-3455-nederlandsche-sagen-en-legenden",
+      "title": "Nederlandsche Sagen en Legenden",
+      "author": "Josef Cohen",
+      "language": "nl",
+      "audited_at_utc": "2026-12-08T20:44:52Z",
+      "english_availability": "none_known",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": [],
+      "author_death_year": 1965,
+      "territorial_copyright_risk": true,
+      "manual_verified": true
+    },
+    "pg-75035-az-elet-kapuja": {
+      "book_id": "pg-75035-az-elet-kapuja",
+      "title": "Az élet kapuja",
+      "author": "Ferenc Herczeg",
+      "language": "hu",
+      "audited_at_utc": "2026-12-08T20:44:52Z",
+      "english_availability": "verified_untranslated",
+      "sources_ok": {
+        "openlibrary": true,
+        "wikipedia": true,
+        "wikisource": true
+      },
+      "aliases_checked": [],
+      "matches": [],
+      "author_death_year": 1954,
+      "territorial_copyright_risk": false,
+      "manual_verified": true
     }
   }
 }

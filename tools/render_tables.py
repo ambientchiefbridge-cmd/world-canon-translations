@@ -88,6 +88,8 @@ def _fmt_row(b: dict[str, Any], status: str, trans_cell: str) -> str:
     bid = b["book_id"]
     src_cell = f"[PG #{b['source_id']}]({b['source_page_url']})" if b.get("source_page_url") else str(b.get("source_id", ""))
     gap_str = gap_labels.get(str(b.get("english_availability", "")), str(b.get("english_availability", "")))
+    if b.get("territorial_copyright_risk"):
+        gap_str = f"{gap_str} (US-only PD)"
     title_short = _esc_md(b.get("title", ""))[:72]
     author_short = _esc_md(b.get("author", ""))[:36]
     words_val = b.get("en_equiv_words")

@@ -268,6 +268,8 @@ def cmd_next(args: argparse.Namespace) -> int:
             continue
         if bid in done or bid in claims or bid in open_prs:
             continue
+        if b.get("territorial_copyright_risk"):
+            continue
         if args.lang and str(b.get("language", "")).split(";")[0].lower() != args.lang.lower():
             continue
         if args.max_words:

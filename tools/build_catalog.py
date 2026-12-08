@@ -417,6 +417,8 @@ def build_catalog(limit_extra: bool = True, skip_wikidata: bool = False) -> dict
                 "canonical_tier": int(s.get("canonical_tier", 1)),
                 "english_availability": s["english_availability"],
                 "availability_note": s.get("availability_note", ""),
+                "author_death_year": s.get("author_death_year"),
+                "territorial_copyright_risk": bool(s.get("territorial_copyright_risk", False)),
                 "raw_word_count": counts["raw_words"],
                 "en_equiv_words": counts["en_equiv_words"],
                 "chapter_count": sections,
@@ -460,6 +462,8 @@ def build_catalog(limit_extra: bool = True, skip_wikidata: bool = False) -> dict
                 "canonical_tier": int(s.get("canonical_tier", 0)),
                 "english_availability": s["english_availability"],
                 "availability_note": s.get("availability_note", ""),
+                "author_death_year": s.get("author_death_year"),
+                "territorial_copyright_risk": bool(s.get("territorial_copyright_risk", False)),
                 "raw_word_count": None,
                 "en_equiv_words": None,
                 "chapter_count": None,
@@ -480,6 +484,10 @@ def build_catalog(limit_extra: bool = True, skip_wikidata: bool = False) -> dict
             a = audits.get(b["book_id"])
             if not a:
                 continue
+            if a.get("author_death_year") is not None:
+                b["author_death_year"] = a["author_death_year"]
+            if "territorial_copyright_risk" in a:
+                b["territorial_copyright_risk"] = bool(a["territorial_copyright_risk"]) or bool(b.get("territorial_copyright_risk"))
             st = a.get("english_availability")
             matches = a.get("matches") or []
             if st in ("modern_available", "archaic_pd", "scarce_or_partial"):

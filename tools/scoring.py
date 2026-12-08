@@ -138,6 +138,8 @@ def score_book(book: dict[str, Any]) -> dict[str, Any]:
         "tractability": compute_tractability_score(en_words),
     }
     total = sum(WEIGHTS[k] * breakdown[k] for k in WEIGHTS)
+    if book.get("territorial_copyright_risk"):
+        total = max(0.0, total - 25.0)
     return {
         "importance_score": round(total, 2),
         "score_breakdown": breakdown,

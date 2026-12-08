@@ -85,6 +85,23 @@ class TestScoring(unittest.TestCase):
         self.assertGreater(s_scarce["importance_score"], s_arch["importance_score"])
         self.assertGreater(s_arch["importance_score"], s_mod["importance_score"])
 
+    def test_territorial_copyright_penalty(self):
+        base = {
+            "book_id": "pg-1-ca",
+            "language": "ca",
+            "english_availability": "verified_untranslated",
+            "genre": "literary_fiction",
+            "canonical_tier": 3,
+            "author_sitelinks": 20,
+            "en_equiv_words": 20000,
+            "text_quality_score": 96.0,
+        }
+        s_clean = score_book(base)
+        s_risk = score_book({**base, "territorial_copyright_risk": True})
+        self.assertAlmostEqual(s_clean["importance_score"] - s_risk["importance_score"], 25.0, places=2)
+        s_floor = score_book({"book_id": "x", "language": "fr", "english_availability": "modern_available", "en_equiv_words": 1000, "text_quality_score": 0.0, "territorial_copyright_risk": True})
+        self.assertGreaterEqual(s_floor["importance_score"], 0.0)
+
 
 if __name__ == "__main__":
     unittest.main()
