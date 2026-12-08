@@ -1,6 +1,6 @@
 # World Canon Translation Catalog
 
-Updated: 2026-12-08 22:59 UTC | Total works: **12,576** (120 pre-verified Tier-1, 12,456 lazy-verified backlog) | Audited vs English catalogs: **270** (**210** verified untranslated, **58** with English editions found) | Languages: **43** | Open: **12,558** | Claimed/In Review: **4** | Completed: **14**
+Updated: 2026-12-08 23:00 UTC | Total works: **12,576** (120 pre-verified Tier-1, 12,456 lazy-verified backlog) | Audited vs English catalogs: **270** (**210** verified untranslated, **58** with English editions found) | Languages: **43** | Open: **12,558** | Claimed/In Review: **3** | Completed: **15**
 
 Scores combine six weighted factors (`0-100`): Translation Gap (`30%`), Cultural Significance (`25%`), Intellectual Value (`15%`), Language Diversity (`10%`), Text Quality (`10%`), and Tractability (`10%`). See [docs/RANKING_METHODOLOGY.md](docs/RANKING_METHODOLOGY.md).
 
@@ -17,7 +17,7 @@ python tools/desk.py list --verified-only --top 50
 | Language | Total Works | Open Untranslated / Unverified | Scarce/Partial | Completed |
 |---|---:|---:|---:|---:|
 | `fr` | 3,486 | 1,675 | 1,651 | 0 |
-| `fi` | 2,134 | 1,683 | 433 | 5 |
+| `fi` | 2,134 | 1,683 | 433 | 6 |
 | `de` | 2,099 | 1,048 | 1,018 | 0 |
 | `it` | 996 | 697 | 281 | 1 |
 | `nl` | 796 | 508 | 269 | 1 |
@@ -64,11 +64,11 @@ python tools/desk.py list --verified-only --top 50
 
 | Rank | Score | Status | Book ID | Title | Author | Lang | Est. Words | Gap | Source | Translation |
 |---:|---:|---|---|---|---|---|---:|---|---|---|
-| 3 | 88.12 | [CLAIMED](https://github.com/ambientchiefbridge-cmd/world-canon-translations/issues/28) | `pg-14267-heraamiseni` | Heräämiseni | Arvid Järnefelt | `fi` | 35,370 | Verified Untranslated | [PG #14267](https://www.gutenberg.org/ebooks/14267) | - |
 | 4 | 87.91 | [CLAIMED](https://github.com/ambientchiefbridge-cmd/world-canon-translations/issues/30) | `pg-63585-a-bazini-zsidok-regeny` | A bazini zsidók: Regény | Lajos Biró | `hu` | 42,838 | Verified Untranslated | [PG #63585](https://www.gutenberg.org/ebooks/63585) | - |
 | 10 | 86.20 | [CLAIMED](https://github.com/ambientchiefbridge-cmd/world-canon-translations/issues/31) | `pg-64099-kolttain-mailta-kansatieteellisia` | Kolttain mailta: Kansatieteellisiä kuvauksia Kuollan-Lapista | Samuli Paulaharju | `fi` | 44,336 | Verified Untranslated | [PG #64099](https://www.gutenberg.org/ebooks/64099) | - |
 | 13 | 85.43 | [CLAIMED](https://github.com/ambientchiefbridge-cmd/world-canon-translations/issues/29) | `pg-52857-tierras-solares-obras-completas-vo` | Tierras Solares Obras Completas Vol. III | Rubén Darío | `es` | 37,388 | Verified Untranslated | [PG #52857](https://www.gutenberg.org/ebooks/52857) | - |
 | 1 | 89.30 | DONE | `pg-13445-suomalaisia-kirjailijoita` | Suomalaisia kirjailijoita | Eino Leino | `fi` | 41,049 | Verified Untranslated | [PG #13445](https://www.gutenberg.org/ebooks/13445) | [translation.md](translations/pg-13445-suomalaisia-kirjailijoita/translation.md) |
+| 3 | 88.12 | DONE | `pg-14267-heraamiseni` | Heräämiseni | Arvid Järnefelt | `fi` | 35,370 | Verified Untranslated | [PG #14267](https://www.gutenberg.org/ebooks/14267) | [translation.md](translations/pg-14267-heraamiseni/translation.md) |
 | 5 | 87.72 | DONE | `pg-75035-az-elet-kapuja` | Az élet kapuja | Ferenc Herczeg | `hu` | 24,648 | Verified Untranslated | [PG #75035](https://www.gutenberg.org/ebooks/75035) | [translation.md](translations/pg-75035-az-elet-kapuja/translation.md) |
 | 6 | 87.33 | DONE | `pg-51045-ephemerides-barometricae-mutinense` | Ephemerides Barometricae Mutinenses (anni M.DC.XCIV) Cum Disquisitione C | Bernardino Ramazzini | `la` | 20,432 | Verified Untranslated | [PG #51045](https://www.gutenberg.org/ebooks/51045) | [translation.md](translations/pg-51045-ephemerides-barometricae-mutinense/translation.md) |
 | 7 | 87.14 | DONE | `pg-75894-amerikan-ensimaiset-suomalaiset` | Amerikan ensimäiset suomalaiset | S. (Salomon) Ilmonen | `fi` | 18,494 | Verified Untranslated | [PG #75894](https://www.gutenberg.org/ebooks/75894) | [translation.md](translations/pg-75894-amerikan-ensimaiset-suomalaiset/translation.md) |
