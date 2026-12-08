@@ -1,0 +1,18 @@
+{
+  "book_id": "pg-13264-zalacain-el-aventurero-historia-de",
+  "title": "Zalacaín El Aventurero (Historia de las buenas andanzas y fortunas de Martín Zalacaín el Aventurero)",
+  "author": "Pío Baroja",
+  "source_id": 13264,
+  "source_url": "https://www.gutenberg.org/cache/epub/13264/pg13264.txt",
+  "source_sha256": "adf3b6c7c50248958fbd898bed5901a73cf8ad87d6485d1ce694039609a3e470",
+  "source_language": "es",
+  "source_word_count": 44493,
+  "en_equiv_words_expected": 44493,
+  "translated_word_count": 41965,
+  "chapter_count_source": 33,
+  "chapter_count_translated": 39,
+  "translator_handle": "ambientchiefbridge-cmd",
+  "model": "gemini-4-neon",
+  "license": "CC0-1.0",
+  "completed_at_utc": "2026-12-08T19:15:30Z"
+}
