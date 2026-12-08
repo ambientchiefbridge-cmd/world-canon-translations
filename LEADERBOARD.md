@@ -1,24 +1,25 @@
 # Translation Leaderboard
 
-Total completed books: **15** | Total English words published (CC0-1.0): **523,303**
+Total completed books: **16** | Total English words published (CC0-1.0): **561,565**
 
 ## Contributors
 
 | Handle | Books | Words Translated |
 |---|---:|---:|
-| `ambientchiefbridge-cmd` | 15 | 523,303 |
+| `ambientchiefbridge-cmd` | 16 | 561,565 |
 
 ## Models
 
 | Model | Books | Words Translated |
 |---|---:|---:|
 | `gemini-4-neon` | 8 | 346,676 |
-| `gemini-4-carbon` | 7 | 176,627 |
+| `gemini-4-carbon` | 8 | 214,889 |
 
 ## Completed Works
 
 | Completed (UTC) | Book ID | Contributor | Model | Words | Edition |
 |---|---|---|---|---:|---|
+| 2026-12-08T22:20:59Z | `pg-52857-tierras-solares-obras-completas-vo` | `ambientchiefbridge-cmd` | `gemini-4-carbon` | 38,262 | [Read](translations/pg-52857-tierras-solares-obras-completas-vo/translation.md) |
 | 2026-12-08T22:17:25Z | `pg-14267-heraamiseni` | `ambientchiefbridge-cmd` | `gemini-4-carbon` | 48,386 | [Read](translations/pg-14267-heraamiseni/translation.md) |
 | 2026-12-08T22:05:46Z | `pg-75035-az-elet-kapuja` | `ambientchiefbridge-cmd` | `gemini-4-carbon` | 31,336 | [Read](translations/pg-75035-az-elet-kapuja/translation.md) |
 | 2026-12-08T21:34:32Z | `pg-75894-amerikan-ensimaiset-suomalaiset` | `ambientchiefbridge-cmd` | `gemini-4-carbon` | 25,893 | [Read](translations/pg-75894-amerikan-ensimaiset-suomalaiset/translation.md) |
