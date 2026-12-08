@@ -1,0 +1,18 @@
+{
+  "book_id": "pg-45966-eurico-o-presbytero",
+  "title": "Eurico, o presbytero",
+  "author": "Alexandre Herculano",
+  "source_id": 45966,
+  "source_url": "https://www.gutenberg.org/cache/epub/45966/pg45966.txt",
+  "source_sha256": "2375514f5ef40d42bcfed6d1a031d4d679941c4e86aa8678b65be3434497e902",
+  "source_language": "pt",
+  "source_word_count": 57745,
+  "en_equiv_words_expected": 57745,
+  "translated_word_count": 60518,
+  "chapter_count_source": 20,
+  "chapter_count_translated": 72,
+  "translator_handle": "ambientchiefbridge-cmd",
+  "model": "gemini-4-neon",
+  "license": "CC0-1.0",
+  "completed_at_utc": "2026-12-08T03:43:40Z"
+}
