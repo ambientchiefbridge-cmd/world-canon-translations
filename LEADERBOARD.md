@@ -1,24 +1,25 @@
 # Translation Leaderboard
 
-Total completed books: **22** | Total English words published (CC0-1.0): **1,046,533**
+Total completed books: **23** | Total English words published (CC0-1.0): **1,204,409**
 
 ## Contributors
 
 | Handle | Books | Words Translated |
 |---|---:|---:|
-| `ambientchiefbridge-cmd` | 22 | 1,046,533 |
+| `ambientchiefbridge-cmd` | 23 | 1,204,409 |
 
 ## Models
 
 | Model | Books | Words Translated |
 |---|---:|---:|
-| `gemini-4-carbon` | 14 | 699,857 |
+| `gemini-4-carbon` | 15 | 857,733 |
 | `gemini-4-neon` | 8 | 346,676 |
 
 ## Completed Works
 
 | Completed (UTC) | Book ID | Contributor | Model | Words | Edition |
 |---|---|---|---|---:|---|
+| 2026-12-09T02:58:27Z | `pg-61757-tunderkert-szepasszonyok-hosszu-fa` | `ambientchiefbridge-cmd` | `gemini-4-carbon` | 157,876 | [Read](translations/pg-61757-tunderkert-szepasszonyok-hosszu-fa/translation.md) |
 | 2026-12-09T01:15:58Z | `pg-50365-los-raros-obras-completas-vol-vi` | `ambientchiefbridge-cmd` | `gemini-4-carbon` | 66,621 | [Read](translations/pg-50365-los-raros-obras-completas-vol-vi/translation.md) |
 | 2026-12-09T00:41:57Z | `pg-25317-la-argentina-o-la-conquista-del-ri` | `ambientchiefbridge-cmd` | `gemini-4-carbon` | 108,541 | [Read](translations/pg-25317-la-argentina-o-la-conquista-del-ri/translation.md) |
 | 2026-12-09T00:30:37Z | `pg-24116-diamantstad` | `ambientchiefbridge-cmd` | `gemini-4-carbon` | 91,675 | [Read](translations/pg-24116-diamantstad/translation.md) |
