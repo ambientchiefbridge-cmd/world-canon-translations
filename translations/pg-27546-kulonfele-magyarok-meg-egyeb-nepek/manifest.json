@@ -1,0 +1,18 @@
+{
+  "book_id": "pg-27546-kulonfele-magyarok-meg-egyeb-nepek",
+  "title": "Különféle magyarok meg egyéb népek",
+  "author": "István Tömörkény",
+  "source_id": 27546,
+  "source_url": "https://www.gutenberg.org/cache/epub/27546/pg27546.txt",
+  "source_sha256": "e1ff68d96ca31ba50279852291797f41241c6e091a93121f494357b3ef843c80",
+  "source_language": "hu",
+  "source_word_count": 38626,
+  "en_equiv_words_expected": 38626,
+  "translated_word_count": 50099,
+  "chapter_count_source": 3,
+  "chapter_count_translated": 34,
+  "translator_handle": "ambientchiefbridge-cmd",
+  "model": "gemini-4-neon",
+  "license": "CC0-1.0",
+  "completed_at_utc": "2026-12-09T19:17:43Z"
+}
