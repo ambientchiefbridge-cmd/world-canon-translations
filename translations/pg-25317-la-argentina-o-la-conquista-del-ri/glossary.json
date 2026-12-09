@@ -1,0 +1,144 @@
+{
+  "entries": [
+    {
+      "source": "La Argentina / Argentino",
+      "translation": "La Argentina / Argentine",
+      "notes": "Title of the 1602 epic and Centenera's poetic name for the Río de la Plata province (from Latin argentum, silver). Keep untranslated as the work's title; render the demonym/adjective 'Argentino' as 'Argentine' or 'of the Río de la Plata' according to context."
+    },
+    {
+      "source": "Río de la Plata",
+      "translation": "Río de la Plata",
+      "notes": "Literally 'River of Silver'; retain the Spanish river name consistently throughout the epic rather than alternating with 'River Plate'."
+    },
+    {
+      "source": "Arcediano",
+      "translation": "Archdeacon",
+      "notes": "Ecclesiastical office held by Martín del Barco Centenera in the cathedral chapter of Paraguay. Used both as his title and in direct address ('mi Señor Arcediano' -> 'my Lord Archdeacon')."
+    },
+    {
+      "source": "Discurso Preliminar",
+      "translation": "Preliminary Discourse",
+      "notes": "Nineteenth-century critical and historical preface written by Pedro de Angelis for the 1836 Buenos Aires edition; translate in formal nineteenth-century scholarly prose."
+    },
+    {
+      "source": "Marqués de Castel Rodrigo",
+      "translation": "Marquis of Castel Rodrigo",
+      "notes": "Cristóbal de Moura (1538–1613), Viceroy of Portugal and dedicatee of the 1602 Lisbon first edition."
+    },
+    {
+      "source": "Adelantado",
+      "translation": "Adelantado",
+      "notes": "Royal colonial title for a frontier governor and military commander invested with authority to conquer, settle, and administer a province (e.g., Juan Ortiz de Zárate). Retain in Spanish, italicized on first mention or capitalized as a title."
+    },
+    {
+      "source": "Juan Ortiz de Zárate (Ortiz el zaratino)",
+      "translation": "Juan Ortiz de Zárate (Ortiz of Zárate)",
+      "notes": "Third Adelantado of the Río de la Plata; normalize 'Zarate' to 'Zárate' and render the epithet 'Ortiz el zaratino' as 'Ortiz of Zárate'."
+    },
+    {
+      "source": "Cáceres",
+      "translation": "Cáceres",
+      "notes": "Felipe de Cáceres, lieutenant governor left in charge of Asunción by Ortiz de Zárate; portrayed by Centenera as faction-ridden and seditious before being deposed and shipped to Spain."
+    },
+    {
+      "source": "Garay",
+      "translation": "Garay",
+      "notes": "Juan de Garay, Basque conquistador who founded Santa Fe (1573) and refounded Buenos Aires (1580); a central military protagonist in the middle cantos."
+    },
+    {
+      "source": "Rui Diaz",
+      "translation": "Ruy Díaz",
+      "notes": "Captain Ruy Díaz Melgarejo (or Ruy Díaz de Guzmán where context dictates); normalize archaic 'Rui' to 'Ruy Díaz'."
+    },
+    {
+      "source": "Asumpción (Asumpcion)",
+      "translation": "Asunción",
+      "notes": "Colonial capital of Paraguay and seat of the Río de la Plata province; normalize 1602/1836 spelling 'Asumpcion' to 'Asunción'."
+    },
+    {
+      "source": "Nombre de Dios",
+      "translation": "Nombre de Dios",
+      "notes": "Caribbean port on the Isthmus of Panama from which treasure ships sailed to Cartagena. Watch out for lowercase printings ('En nombre de Dios parte á Cartagena'): this is the port town Nombre de Dios, not the pious phrase 'in the name of God'."
+    },
+    {
+      "source": "Isla de la Espera",
+      "translation": "Isla de la Espera (Island of Waiting)",
+      "notes": "Marshy island in the Uruguay/Paraná river delta where Garay camped his troops during the gale; keep the Spanish toponym and gloss its meaning ('Island of Waiting') on first mention."
+    },
+    {
+      "source": "Obera",
+      "translation": "Oberá",
+      "notes": "Guaraní messianic prophet and rebel leader ('Resplendent One') who proclaimed himself son of God and named his sons 'Pope' and 'Emperor'; normalize 'Obera' with accent to 'Oberá'."
+    },
+    {
+      "source": "Candish",
+      "translation": "Cavendish",
+      "notes": "Thomas Cavendish (1560–1592), English privateer and circumnavigator whose raids and disastrous second South Atlantic voyage occupy the closing cantos; normalize Spanish phonetic 'Candish' to 'Cavendish'."
+    },
+    {
+      "source": "Davis",
+      "translation": "Davis",
+      "notes": "John Davis (c. 1550–1605), English navigator and captain under Cavendish whose ship broke away in the South Atlantic."
+    },
+    {
+      "source": "Almirante (vs. General)",
+      "translation": "Vice-Admiral (vs. General)",
+      "notes": "In sixteenth-century Spanish naval usage, 'el almirante' denotes the vice-admiral or second-in-command (as opposed to 'el General', the fleet commander—here Cavendish). Do not conflate the two ranks in the Cavendish cantos."
+    },
+    {
+      "source": "Ingleses luteranos",
+      "translation": "English Lutherans",
+      "notes": "Standard sixteenth-century Spanish Catholic polemical label for English Protestant corsairs regardless of Anglican or Calvinist doctrine; keep 'English Lutherans' or 'Lutheran Englishmen' to preserve the period voice."
+    },
+    {
+      "source": "Indio / indias",
+      "translation": "Indian / Indian women",
+      "notes": "Period colonial usage throughout the epic; render as 'Indian' / 'Indians' (or 'Indian women' for 'indias') unless Centenera names a specific people (Guaraní, Charrúa, Chiriguano, Timbú)."
+    },
+    {
+      "source": "Mestizo",
+      "translation": "mestizo",
+      "notes": "Person of mixed Spanish and Indigenous ancestry; retain 'mestizo' as standard English historical vocabulary."
+    },
+    {
+      "source": "Ladino",
+      "translation": "Spanish-speaking / Hispanicized (ladino)",
+      "notes": "In colonial Spanish America, an Indigenous person fluent in Spanish and versed in Spanish ways (often shrewd and resourceful, as in 'ladino en gran manera y ardidoso'); never confuse with Judaeo-Spanish."
+    },
+    {
+      "source": "Pesos / barras",
+      "translation": "pesos / silver bars (ingots)",
+      "notes": "Colonial silver currency and Potosí silver bullion ('ochenta mil pesos', 'barras'). Keep 'pesos' untranslated and render 'barras' as 'silver bars' or 'ingots'."
+    },
+    {
+      "source": "Bergantín",
+      "translation": "brigantine",
+      "notes": "Shallow-draft, two-masted vessel driven by sails and oars, built for navigating the Paraná, Paraguay, and Uruguay rivers."
+    },
+    {
+      "source": "Balsa",
+      "translation": "raft",
+      "notes": "Lashed-timber or reed river raft used alongside brigantines to ferry soldiers, supplies, and gear across the Río de la Plata basin."
+    },
+    {
+      "source": "Escopeta",
+      "translation": "arquebus / musket",
+      "notes": "Early-modern shoulder firearm carried by Spanish frontier troops and by Centenera himself on horseback; avoid anachronistic 'shotgun'."
+    },
+    {
+      "source": "A la jineta (á la gineta)",
+      "translation": "a la jineta (short-stirruped)",
+      "notes": "Moorish-derived Spanish riding style with short stirrups and high saddle for agile frontier skirmishing; keep 'a la jineta' italicized or gloss as 'short-stirruped a la jineta'."
+    },
+    {
+      "source": "El sur (el sur bravoso)",
+      "translation": "the fierce south wind",
+      "notes": "Violent southern gale (pampero / sudestada) sweeping across the Río de la Plata and Uruguay channels; render directly as 'the fierce south wind' or 'south gale'."
+    },
+    {
+      "source": "Amainar vela / mato / rima / laceria",
+      "translation": "strike sail / dense thicket / stack (heap) / misery (destitution)",
+      "notes": "Archaic Spanish nautical surrender demand ('amaina vela, antena') and two Golden Age/regional lexical traps recurring in the text: 'mato' (dense brushwood/thicket, Luso-Platense usage), 'rima' (archaic 'pile/stack', not 'rhyme', as in 'de barras lleva hecha grande rima'), and 'laceria' (archaic 'misery/destitution', not 'laceration')."
+    }
+  ]
+}

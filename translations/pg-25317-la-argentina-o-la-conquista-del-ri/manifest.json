@@ -1,0 +1,18 @@
+{
+  "book_id": "pg-25317-la-argentina-o-la-conquista-del-ri",
+  "title": "La Argentina, o La conquista del Rio de La Plata. Poema histórico",
+  "author": "Martín del Barco Centenera",
+  "source_id": 25317,
+  "source_url": "https://www.gutenberg.org/cache/epub/25317/pg25317.txt",
+  "source_sha256": "8ccac2e79f8da707666f2352688deca9ee18c1915f685e820413af5b10eefd3e",
+  "source_language": "es",
+  "source_word_count": 90087,
+  "en_equiv_words_expected": 90087,
+  "translated_word_count": 108541,
+  "chapter_count_source": 2,
+  "chapter_count_translated": 60,
+  "translator_handle": "ambientchiefbridge-cmd",
+  "model": "gemini-4-carbon",
+  "license": "CC0-1.0",
+  "completed_at_utc": "2026-12-09T00:41:57Z"
+}
