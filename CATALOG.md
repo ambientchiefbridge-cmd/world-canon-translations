@@ -1,6 +1,6 @@
 # World Canon Translation Catalog
 
-Updated: 2026-12-09 03:54 UTC | Total works: **12,576** (120 pre-verified Tier-1, 12,456 lazy-verified backlog) | Audited vs English catalogs: **270** (**210** verified untranslated, **58** with English editions found) | Languages: **43** | Open: **12,551** | Claimed/In Review: **0** | Completed: **25**
+Updated: 2026-12-09 07:05 UTC | Total works: **12,576** (120 pre-verified Tier-1, 12,456 lazy-verified backlog) | Audited vs English catalogs: **270** (**210** verified untranslated, **58** with English editions found) | Languages: **43** | Open: **12,550** | Claimed/In Review: **0** | Completed: **26**
 
 Scores combine six weighted factors (`0-100`): Translation Gap (`30%`), Cultural Significance (`25%`), Intellectual Value (`15%`), Language Diversity (`10%`), Text Quality (`10%`), and Tractability (`10%`). See [docs/RANKING_METHODOLOGY.md](docs/RANKING_METHODOLOGY.md).
 
@@ -22,7 +22,7 @@ python tools/desk.py list --verified-only --top 50
 | `it` | 996 | 697 | 281 | 1 |
 | `nl` | 796 | 508 | 269 | 2 |
 | `es` | 727 | 366 | 346 | 6 |
-| `pt` | 585 | 485 | 90 | 1 |
+| `pt` | 585 | 485 | 90 | 2 |
 | `hu` | 566 | 362 | 200 | 4 |
 | `zh` | 398 | 325 | 69 | 0 |
 | `sv` | 219 | 156 | 63 | 0 |
@@ -65,6 +65,7 @@ python tools/desk.py list --verified-only --top 50
 | Rank | Score | Status | Book ID | Title | Author | Lang | Est. Words | Gap | Source | Translation |
 |---:|---:|---|---|---|---|---|---:|---|---|---|
 | 1 | 89.30 | DONE | `pg-13445-suomalaisia-kirjailijoita` | Suomalaisia kirjailijoita | Eino Leino | `fi` | 41,049 | Verified Untranslated | [PG #13445](https://www.gutenberg.org/ebooks/13445) | [translation.md](translations/pg-13445-suomalaisia-kirjailijoita/translation.md) |
+| 2 | 88.84 | DONE | `pg-32791-consideracoes-sobre-a-philosophia` | Considerações sobre a Philosophia da Historia Litteraria Portugueza (a p | Antero de Quental | `pt` | 8,704 | Verified Untranslated | [PG #32791](https://www.gutenberg.org/ebooks/32791) | [translation.md](translations/pg-32791-consideracoes-sobre-a-philosophia/translation.md) |
 | 3 | 88.12 | DONE | `pg-14267-heraamiseni` | Heräämiseni | Arvid Järnefelt | `fi` | 35,370 | Verified Untranslated | [PG #14267](https://www.gutenberg.org/ebooks/14267) | [translation.md](translations/pg-14267-heraamiseni/translation.md) |
 | 4 | 87.91 | DONE | `pg-63585-a-bazini-zsidok-regeny` | A bazini zsidók: Regény | Lajos Biró | `hu` | 42,838 | Verified Untranslated | [PG #63585](https://www.gutenberg.org/ebooks/63585) | [translation.md](translations/pg-63585-a-bazini-zsidok-regeny/translation.md) |
 | 5 | 87.72 | DONE | `pg-75035-az-elet-kapuja` | Az élet kapuja | Ferenc Herczeg | `hu` | 24,648 | Verified Untranslated | [PG #75035](https://www.gutenberg.org/ebooks/75035) | [translation.md](translations/pg-75035-az-elet-kapuja/translation.md) |
@@ -90,11 +91,10 @@ python tools/desk.py list --verified-only --top 50
 | 12381 | 60.81 | DONE | `pg-14816-la-mare-balena` | La Mare-Balena | Víctor Català | `ca` | 22,823 | Verified Untranslated (US-only PD) | [PG #14816](https://www.gutenberg.org/ebooks/14816) | [translation.md](translations/pg-14816-la-mare-balena/translation.md) |
 | 12571 | 34.70 | DONE | `pg-13264-zalacain-el-aventurero-historia-de` | Zalacaín El Aventurero (Historia de las buenas andanzas y fortunas de Ma | Pío Baroja | `es` | 44,493 | Modern exists (US-only PD) | [PG #13264](https://www.gutenberg.org/ebooks/13264) | [translation.md](translations/pg-13264-zalacain-el-aventurero-historia-de/translation.md) |
 
-## Top 250 Ranked Open Works (of 12,551 open)
+## Top 250 Ranked Open Works (of 12,550 open)
 
 | Rank | Score | Status | Book ID | Title | Author | Lang | Est. Words | Gap | Source | Translation |
 |---:|---:|---|---|---|---|---|---:|---|---|---|
-| 2 | 88.84 | OPEN | `pg-32791-consideracoes-sobre-a-philosophia` | Considerações sobre a Philosophia da Historia Litteraria Portugueza (a p | Antero de Quental | `pt` | 8,704 | Verified Untranslated | [PG #32791](https://www.gutenberg.org/ebooks/32791) | - |
 | 8 | 86.92 | OPEN | `pg-36095-o-aytokrator-irakleios` | Ο Αυτοκράτωρ Ηράκλειος | Paulos Karolides | `el` | 17,594 | Verified Untranslated | [PG #36095](https://www.gutenberg.org/ebooks/36095) | - |
 | 9 | 86.37 | OPEN | `pg-27546-kulonfele-magyarok-meg-egyeb-nepek` | Különféle magyarok meg egyéb népek | István Tömörkény | `hu` | 38,626 | Verified Untranslated | [PG #27546](https://www.gutenberg.org/ebooks/27546) | - |
 | 15 | 85.09 | OPEN | `pg-17583-els-herois` | Els Herois | Prudenci Bertrana | `ca` | 28,889 | Verified Untranslated | [PG #17583](https://www.gutenberg.org/ebooks/17583) | - |
@@ -344,3 +344,4 @@ python tools/desk.py list --verified-only --top 50
 | 266 | 78.05 | OPEN | `pg-60723-lapset-kuvauksia-lapsille-lapsista` | Lapset: Kuvauksia lapsille lapsista | Jalmari Finne | `fi` | tbd | Unverified | [PG #60723](https://www.gutenberg.org/ebooks/60723) | - |
 | 267 | 78.02 | OPEN | `pg-49688-suomen-herannaisyyden-historia-xix` | Suomen herännäisyyden historia XIX:llä vuosisadalla I. 1796-1835 | Mauno Rosendal | `fi` | tbd | Unverified | [PG #49688](https://www.gutenberg.org/ebooks/49688) | - |
 | 268 | 78.02 | OPEN | `pg-49857-suomen-herannaisyyden-historia-xix` | Suomen herännäisyyden historia XIX:llä vuosisadalla IV. 1853-1900 | Mauno Rosendal | `fi` | tbd | Unverified | [PG #49857](https://www.gutenberg.org/ebooks/49857) | - |
+| 269 | 78.01 | OPEN | `pg-29996-manifesto-dos-estudantes-da-univer` | Manifesto dos Estudantes da Universidade de Coimbra á opinião illustrada | Antero de Quental | `pt` | tbd | Unverified | [PG #29996](https://www.gutenberg.org/ebooks/29996) | - |
