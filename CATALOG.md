@@ -1,6 +1,6 @@
 # World Canon Translation Catalog
 
-Updated: 2026-12-09 00:43 UTC | Total works: **12,576** (120 pre-verified Tier-1, 12,456 lazy-verified backlog) | Audited vs English catalogs: **270** (**210** verified untranslated, **58** with English editions found) | Languages: **43** | Open: **12,554** | Claimed/In Review: **3** | Completed: **19**
+Updated: 2026-12-09 00:43 UTC | Total works: **12,576** (120 pre-verified Tier-1, 12,456 lazy-verified backlog) | Audited vs English catalogs: **270** (**210** verified untranslated, **58** with English editions found) | Languages: **43** | Open: **12,554** | Claimed/In Review: **2** | Completed: **20**
 
 Scores combine six weighted factors (`0-100`): Translation Gap (`30%`), Cultural Significance (`25%`), Intellectual Value (`15%`), Language Diversity (`10%`), Text Quality (`10%`), and Tractability (`10%`). See [docs/RANKING_METHODOLOGY.md](docs/RANKING_METHODOLOGY.md).
 
@@ -21,7 +21,7 @@ python tools/desk.py list --verified-only --top 50
 | `de` | 2,099 | 1,048 | 1,018 | 0 |
 | `it` | 996 | 697 | 281 | 1 |
 | `nl` | 796 | 508 | 269 | 2 |
-| `es` | 727 | 366 | 346 | 2 |
+| `es` | 727 | 366 | 346 | 3 |
 | `pt` | 585 | 485 | 90 | 1 |
 | `hu` | 566 | 362 | 200 | 3 |
 | `zh` | 398 | 325 | 69 | 0 |
@@ -65,7 +65,6 @@ python tools/desk.py list --verified-only --top 50
 | Rank | Score | Status | Book ID | Title | Author | Lang | Est. Words | Gap | Source | Translation |
 |---:|---:|---|---|---|---|---|---:|---|---|---|
 | 14 | 85.10 | [CLAIMED](https://github.com/ambientchiefbridge-cmd/world-canon-translations/issues/37) | `pg-50365-los-raros-obras-completas-vol-vi` | Los Raros Obras Completas Vol. VI | Rubén Darío | `es` | 64,317 | Verified Untranslated | [PG #50365](https://www.gutenberg.org/ebooks/50365) | - |
-| 58 | 82.18 | [CLAIMED](https://github.com/ambientchiefbridge-cmd/world-canon-translations/issues/39) | `pg-25317-la-argentina-o-la-conquista-del-ri` | La Argentina, o La conquista del Rio de La Plata. Poema histórico | Martín del Barco Centenera | `es` | 90,087 | Verified Untranslated | [PG #25317](https://www.gutenberg.org/ebooks/25317) | - |
 | 315 | 77.73 | [CLAIMED](https://github.com/ambientchiefbridge-cmd/world-canon-translations/issues/40) | `pg-13479-descripcion-geografica-historica-y` | Descripción Geografica, Histórica y Estadística de Bolivia, Tomo 1. | Alcide Dessalines d' Orbigny | `es` | 106,260 | Verified Untranslated | [PG #13479](https://www.gutenberg.org/ebooks/13479) | - |
 | 1 | 89.30 | DONE | `pg-13445-suomalaisia-kirjailijoita` | Suomalaisia kirjailijoita | Eino Leino | `fi` | 41,049 | Verified Untranslated | [PG #13445](https://www.gutenberg.org/ebooks/13445) | [translation.md](translations/pg-13445-suomalaisia-kirjailijoita/translation.md) |
 | 3 | 88.12 | DONE | `pg-14267-heraamiseni` | Heräämiseni | Arvid Järnefelt | `fi` | 35,370 | Verified Untranslated | [PG #14267](https://www.gutenberg.org/ebooks/14267) | [translation.md](translations/pg-14267-heraamiseni/translation.md) |
@@ -80,6 +79,7 @@ python tools/desk.py list --verified-only --top 50
 | 21 | 83.86 | DONE | `pg-24116-diamantstad` | Diamantstad | Herman Heijermans | `nl` | 78,901 | Verified Untranslated | [PG #24116](https://www.gutenberg.org/ebooks/24116) | [translation.md](translations/pg-24116-diamantstad/translation.md) |
 | 24 | 83.39 | DONE | `pg-19433-tortenet-a-logody-utcarol-a-tavasz` | Történet A Lógody-utcáról, a tavaszról, a halálról és a messzeségről | Béla Balázs | `hu` | 7,024 | Verified Untranslated | [PG #19433](https://www.gutenberg.org/ebooks/19433) | [translation.md](translations/pg-19433-tortenet-a-logody-utcarol-a-tavasz/translation.md) |
 | 55 | 82.28 | DONE | `pg-48682-i-mattoidi-al-primo-concorso-pel-m` | I mattoidi al primo concorso pel monumento in Roma a Vittorio Emanuele | Carlo Dossi | `it` | 13,343 | Verified Untranslated | [PG #48682](https://www.gutenberg.org/ebooks/48682) | [translation.md](translations/pg-48682-i-mattoidi-al-primo-concorso-pel-m/translation.md) |
+| 58 | 82.18 | DONE | `pg-25317-la-argentina-o-la-conquista-del-ri` | La Argentina, o La conquista del Rio de La Plata. Poema histórico | Martín del Barco Centenera | `es` | 90,087 | Verified Untranslated | [PG #25317](https://www.gutenberg.org/ebooks/25317) | [translation.md](translations/pg-25317-la-argentina-o-la-conquista-del-ri/translation.md) |
 | 590 | 76.81 | DONE | `pg-10480-kauppa-lopo` | Kauppa-Lopo | Minna Canth | `fi` | 9,634 | Scarce/Partial | [PG #10480](https://www.gutenberg.org/ebooks/10480) | [translation.md](translations/pg-10480-kauppa-lopo/translation.md) |
 | 2126 | 75.06 | DONE | `pg-10492-agnes` | Agnes | Minna Canth | `fi` | 16,635 | Scarce/Partial | [PG #10492](https://www.gutenberg.org/ebooks/10492) | [translation.md](translations/pg-10492-agnes/translation.md) |
 | 11047 | 66.60 | DONE | `pg-23796-de-geschiedenis-van-woutertje-piet` | De Geschiedenis van Woutertje Pieterse, Deel 1 Uit de 'ideen' verzameld | Multatuli | `nl` | 105,646 | Archaic PD | [PG #23796](https://www.gutenberg.org/ebooks/23796) | [translation.md](translations/pg-23796-de-geschiedenis-van-woutertje-piet/translation.md) |
