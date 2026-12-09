@@ -1,0 +1,134 @@
+{
+  "entries": [
+    {
+      "source": "Felipe III",
+      "translation": "Philip III",
+      "notes": "King of Spain (r. 1598–1621); anglicize reigning Spanish monarchs throughout per English historiographical convention."
+    },
+    {
+      "source": "Felipe IV",
+      "translation": "Philip IV",
+      "notes": "King of Spain (r. 1621–1665); central monarch of Books III through VIII."
+    },
+    {
+      "source": "Carlos II",
+      "translation": "Charles II",
+      "notes": "Last Habsburg King of Spain (r. 1665–1700); subject of Books IX and X."
+    },
+    {
+      "source": "El Conde-Duque",
+      "translation": "the Count-Duke",
+      "notes": "Gaspar de Guzmán, Count-Duke of Olivares, chief minister of Philip IV; keep the capitalized short title whenever Cánovas uses it alone, adding 'of Olivares' only when present in the Spanish."
+    },
+    {
+      "source": "El Cardenal Infante",
+      "translation": "the Cardinal-Infante",
+      "notes": "Ferdinand of Austria, brother of Philip IV and Governor of the Spanish Netherlands; retain the hyphenated English historical title."
+    },
+    {
+      "source": "D. Juan de Austria",
+      "translation": "Don John of Austria",
+      "notes": "Illegitimate son of Philip IV (Juan José de Austria) and central figure of Book IX; expand 'D.' to 'Don' throughout and use the established English historical name."
+    },
+    {
+      "source": "Doña Mariana",
+      "translation": "Doña Mariana / Queen Mariana",
+      "notes": "Mariana of Austria, Queen Regent during Charles II's minority; retain 'Doña Mariana' in headings and formal styling, using 'Queen Mariana' where contextually paired with 'la Reina'."
+    },
+    {
+      "source": "El Excmo. Señor",
+      "translation": "His Excellency",
+      "notes": "Title-page and front-matter honorific ('Excelentísimo Señor'); render as 'His Excellency' in formal apparatus while preserving full academic titles and memberships."
+    },
+    {
+      "source": "Orden del Toisón de Oro",
+      "translation": "Order of the Golden Fleece",
+      "notes": "Premier chivalric order of the Spanish Habsburgs, cited among Cánovas's honors on the title page; keep the standard capitalized English name."
+    },
+    {
+      "source": "Privado / favorito",
+      "translation": "favorite / royal favorite",
+      "notes": "Chief minister exercising royal authority in 17th-century Spain (e.g., Lerma, Olivares, Nithard, Valenzuela); render as 'favorite' or 'royal favorite' rather than anachronistic 'prime minister'."
+    },
+    {
+      "source": "La Hacienda",
+      "translation": "the Treasury / the Royal Treasury",
+      "notes": "The royal fiscal administration; capitalize 'Treasury' to preserve institutional weight in passages on crown penury and campaign funding."
+    },
+    {
+      "source": "Bajar la moneda",
+      "translation": "devalue the coinage / cry down the coinage",
+      "notes": "Recurring Habsburg monetary crisis caused by decreeing downward revaluations of copper vellón coinage, prompting price spikes and hoarding; avoid modern central-bank jargon."
+    },
+    {
+      "source": "Países Bajos / Flandes",
+      "translation": "the Low Countries / Flanders",
+      "notes": "Distinguish 'Países Bajos' ('the Low Countries' or 'the Spanish Netherlands') from 'Flandes' ('Flanders'), mirroring Cánovas's own distinction between the wider dominion and the theater of war."
+    },
+    {
+      "source": "Los Estados",
+      "translation": "the Estates / dominions",
+      "notes": "Context-sensitive term: render as 'the Estates' for representative assemblies (e.g., 'Clamaron los Estados'), 'the Provinces' for the Netherlandish provinces, and 'dominions' or 'territories' in phrases like 'en sus Estados'."
+    },
+    {
+      "source": "Plaza",
+      "translation": "fortress / stronghold / fortified town",
+      "notes": "Early modern military term for a fortified city or garrisoned post (e.g., 'plaza de Cambray', 'plazas rebeldes'); never translate literally as 'square' or 'place'."
+    },
+    {
+      "source": "Trozo",
+      "translation": "division (army) / squadron (navy)",
+      "notes": "17th-century military term for a detached body of troops or vessels ('partiéndose el ejército en dos trozos', 'un trozo de nuestra armada')."
+    },
+    {
+      "source": "Brulotes",
+      "translation": "fireships",
+      "notes": "Incendiary vessels deployed in 17th-century naval warfare; where Cánovas glosses 'brulotes ó navíos de fuego', render smoothly as 'fireships, or incendiary vessels'."
+    },
+    {
+      "source": "A la deshilada",
+      "translation": "piecemeal / in small detachments",
+      "notes": "Military and naval idiom meaning straggling or sent out one by one to slip past an enemy blockade, as in Don John's piecemeal dispatches of men and bullion to Flanders."
+    },
+    {
+      "source": "Con honrosos partidos",
+      "translation": "on honorable terms",
+      "notes": "Standard 17th-century siege capitulation formula (e.g., at Thionville); 'partidos' here denotes terms of surrender, never political 'parties'."
+    },
+    {
+      "source": "Debajo de mano",
+      "translation": "underhandedly / behind the scenes",
+      "notes": "Recurring diplomatic idiom for covert hostility or clandestine intrigue, as in France's secret aid to the Dutch Republic despite formal peace treaties."
+    },
+    {
+      "source": "Inteligencias / mala inteligencia",
+      "translation": "secret dealings (collusion) / misunderstanding (discord)",
+      "notes": "Early modern military-diplomatic idiom: 'inteligencias' with a town means treasonous correspondence or collusion, while 'mala inteligencia' among commanders means mutual misunderstanding or discord."
+    },
+    {
+      "source": "El conde de Busquoi",
+      "translation": "the Count of Bucquoy",
+      "notes": "Charles Bonaventure de Longueval, Count of Bucquoy; normalize Cánovas's Hispanized spellings of non-Spanish commanders and nobles (e.g., 'Brezé' -> 'Brézé', 'Chatillon' -> 'Châtillon') to standard English/French historical forms."
+    },
+    {
+      "source": "Emerique / fuerte de Schenque / isla de Bomel",
+      "translation": "Emmerich / Fort Schenk / the island of Bommel",
+      "notes": "Representative Hispanized Dutch and Rhenish toponyms from Book I (alongside 'Mosa' -> 'Meuse', 'Wael' -> 'Waal', 'Rhin' -> 'Rhine', 'Amberes' -> 'Antwerp', 'Tréveris' -> 'Trier', 'Haynaut' -> 'Hainaut', 'Rocroy' -> 'Rocroi'); normalize all European place names to standard English historical geography."
+    },
+    {
+      "source": "Trin / San Yá / Astí",
+      "translation": "Trino / Santhià / Asti",
+      "notes": "Hispanized Piedmontese fortress names from the northern Italian campaigns; normalize Italian and French toponyms consistently to standard English historical spellings."
+    },
+    {
+      "source": "Los nuestros / nuestras armas",
+      "translation": "our men (our forces) / our arms",
+      "notes": "Cánovas's civic first-person plural binding narrator and reader to the Spanish Monarchy; preserve 'our' and 'we' consistently instead of neutralizing into detached third-person 'the Spanish'."
+    },
+    {
+      "source": "Corte estragada",
+      "translation": "corrupt court / debauched court",
+      "notes": "Characteristic Cánovas verdict on Philip IV's Madrid; convey severe moral and political decay rather than mild 'spoiled' or modern colloquialisms."
+    }
+  ]
+}

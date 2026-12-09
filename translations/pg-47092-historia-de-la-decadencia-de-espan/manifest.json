@@ -1,0 +1,18 @@
+{
+  "book_id": "pg-47092-historia-de-la-decadencia-de-espan",
+  "title": "Historia de la decadencia de España",
+  "author": "Antonio Cánovas del Castillo",
+  "source_id": 47092,
+  "source_url": "https://www.gutenberg.org/cache/epub/47092/pg47092.txt",
+  "source_sha256": "417f870afb6cfe2195e9a002383966a6741678890918dab254414320bb69556c",
+  "source_language": "es",
+  "source_word_count": 229759,
+  "en_equiv_words_expected": 229759,
+  "translated_word_count": 244097,
+  "chapter_count_source": 12,
+  "chapter_count_translated": 37,
+  "translator_handle": "ambientchiefbridge-cmd",
+  "model": "gemini-4-carbon",
+  "license": "CC0-1.0",
+  "completed_at_utc": "2026-12-09T03:51:01Z"
+}
