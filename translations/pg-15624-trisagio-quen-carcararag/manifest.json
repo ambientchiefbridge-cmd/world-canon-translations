@@ -1,0 +1,18 @@
+{
+  "book_id": "pg-15624-trisagio-quen-carcararag",
+  "title": "Trisagio Quen Carcararag",
+  "author": "Justo Claudio Fojas",
+  "source_id": 15624,
+  "source_url": "https://www.gutenberg.org/cache/epub/15624/pg15624.txt",
+  "source_sha256": "56e150c4ac7b3748796b7838fcf472d9f73c5872c94fec9b76315a10b94ea09d",
+  "source_language": "ilo",
+  "source_word_count": 3244,
+  "en_equiv_words_expected": 3244,
+  "translated_word_count": 3850,
+  "chapter_count_source": 1,
+  "chapter_count_translated": 26,
+  "translator_handle": "ambientchiefbridge-cmd",
+  "model": "gemini-4-neon",
+  "license": "CC0-1.0",
+  "completed_at_utc": "2026-12-09T16:36:08Z"
+}
