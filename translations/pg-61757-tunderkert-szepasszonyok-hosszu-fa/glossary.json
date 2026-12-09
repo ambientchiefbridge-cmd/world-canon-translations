@@ -1,0 +1,154 @@
+{
+  "entries": [
+    {
+      "source": "Báthory Gábor",
+      "translation": "Gábor Báthory",
+      "notes": "Reigning Prince of Transylvania (1608-1613) and central protagonist: impulsive, sensual, charismatic, and self-destructive. Flip Hungarian Surname-First order to Given-Surname while keeping Hungarian spelling and diacritics."
+    },
+    {
+      "source": "Bethlen Gábor",
+      "translation": "Gábor Bethlen",
+      "notes": "Sober, calculating nobleman whose youth and rise frame the novel, culminating in his reluctant accession as Prince of Transylvania in 1613."
+    },
+    {
+      "source": "Károlyi Zsuzsanna (Bethlenné / Károli Zsuzsánna)",
+      "translation": "Zsuzsanna Károlyi (Lady Bethlen)",
+      "notes": "Wife of Gábor Bethlen; sharp-tongued and composed. Standardize Móricz's archaic spelling (Károli Zsuzsánna) and render Hungarian -né married forms (Bethlenné, Bethlen Gáborné) as Lady Bethlen."
+    },
+    {
+      "source": "Palotsay Anna",
+      "translation": "Anna Palocsai",
+      "notes": "Gábor Báthory's proud, estranged wife and Princess consort (Anna Horváth of Palocsa). Standardize Móricz's archaic Palotsay spelling."
+    },
+    {
+      "source": "Török Kata",
+      "translation": "Kata Török",
+      "notes": "Báthory's earthy, spirited court favorite and mistress, whose teasing candor punctures noble pretense."
+    },
+    {
+      "source": "Nagy András",
+      "translation": "András Nagy",
+      "notes": "Grizzled Hajduk commander; speaks in clipped, rustic Hungarian (e.g., 'Montam én Bucskaj uramnak'). Render his speech with blunt, earthy cadence without eye-dialect."
+    },
+    {
+      "source": "Géczy (Géczy András)",
+      "translation": "Géczy (András Géczy)",
+      "notes": "Handsome, glib, and treacherous diplomat/courtier who plots at the Porte and orchestrates Báthory's downfall."
+    },
+    {
+      "source": "Imreffy (Imreffy János)",
+      "translation": "Imreffy (János Imreffy)",
+      "notes": "Báthory's tireless chancellor and political operator, architect of the seizure of Szeben and the Székely levy."
+    },
+    {
+      "source": "Bocskai uram (Bucskaj uram)",
+      "translation": "Lord Bocskai",
+      "notes": "István Bocskai (1557-1606), the late Prince of Transylvania whose legacy haunts Báthory. Render Nagy András's dialectal 'Bucskaj uram' as plain 'Lord Bocskai' within his rougher sentence rhythm."
+    },
+    {
+      "source": "Szkender basa (Skender basa)",
+      "translation": "Iskender Pasha",
+      "notes": "Ottoman pasha overseeing Transylvanian affairs and Gábor Bethlen's installation as prince. Standardize the source's Szkender/Skender variants."
+    },
+    {
+      "source": "Weiss Mihály",
+      "translation": "Mihály Weiss",
+      "notes": "Judge and mayor of Brassó who leads the Saxon armed resistance against Báthory (historically Michael Weiss); keep Given-Surname Hungarian form for consistency with Transylvanian narrative naming."
+    },
+    {
+      "source": "Erdély",
+      "translation": "Transylvania",
+      "notes": "Semi-autonomous principality caught between the Habsburg Empire and the Ottoman Porte; poetically invoked throughout the novel as the 'fairy garden' (Tündérkert) and 'Fairyland' (Tündérország)."
+    },
+    {
+      "source": "Szeben",
+      "translation": "Szeben",
+      "notes": "Nagyszeben (Saxon Hermannstadt, modern Sibiu), wealthiest Saxon city in Transylvania, seized by Báthory. Keep Hungarian narrative toponym consistently across the book."
+    },
+    {
+      "source": "Brassó",
+      "translation": "Brassó",
+      "notes": "Fortified Saxon city (Saxon Kronstadt, modern Brașov) that defies Báthory; render 'brassaiak' as 'the men of Brassó' or 'the burghers of Brassó'."
+    },
+    {
+      "source": "Felföld",
+      "translation": "Upper Hungary",
+      "notes": "Northern Royal Hungary under Habsburg authority, home to magnates such as Illésházy and Thurzó ('felföldi uraimék' -> 'my lords of Upper Hungary')."
+    },
+    {
+      "source": "Okespurga",
+      "translation": "Augsburg",
+      "notes": "17th-century Hungarian chronicle corruption of Augsburg; used in Báthory's scornful tirade telling the Transylvanian Saxons to pack up and go back to Germany."
+    },
+    {
+      "source": "szász / szászok",
+      "translation": "Saxon / Saxons",
+      "notes": "Transylvanian Saxons, the German-speaking burgher estate of the Seven Towns and one of Transylvania's Three Nations."
+    },
+    {
+      "source": "székely / székelyföldiek",
+      "translation": "Székely / the men of Székely Land",
+      "notes": "Historic Hungarian-speaking border-guard estate of eastern Transylvania; keep Székely untranslated rather than Anglicizing to Sekler ('székelyföldiek' -> 'the men of Székely Land')."
+    },
+    {
+      "source": "fejedelem / fejedelemné",
+      "translation": "Prince / Princess",
+      "notes": "Sovereign Prince of Transylvania and his consort. Capitalize 'Prince' when referring directly to the reigning ruler ('the Prince')."
+    },
+    {
+      "source": "Nagyságod",
+      "translation": "Your Highness",
+      "notes": "Deferential third-person court address to the Prince of Transylvania, contrasting with Báthory's imperious familiar 'te' to courtiers and women. Render 'uram' as 'my lord' or 'Sir' and 'asszony' as 'Lady' or 'Mistress' by rank."
+    },
+    {
+      "source": "nádor",
+      "translation": "Palatine",
+      "notes": "Highest secular office in Royal Hungary, held in this period by István Illésházy and then György Thurzó."
+    },
+    {
+      "source": "országgyűlés",
+      "translation": "Diet",
+      "notes": "The Transylvanian parliament of the Three Nations (Hungarian nobility, Székelys, and Saxons), which elected princes and ratified laws."
+    },
+    {
+      "source": "Főkapitány / porkoláb",
+      "translation": "Captain-General / castellan",
+      "notes": "Military offices: Captain-General for the supreme commander of the realm or Székely levies; castellan for the warden holding a fortress such as Hermány."
+    },
+    {
+      "source": "porta / győzhetetlen császár",
+      "translation": "the Porte / the invincible Sultan",
+      "notes": "The Ottoman imperial court in Constantinople and the Ottoman Sultan. Render 'császár' as 'Sultan' whenever context points to the Porte, reserving 'Emperor' for the Habsburg ruler in Vienna."
+    },
+    {
+      "source": "hajdú / hajdúvezér",
+      "translation": "Hajduk / Hajduk captain",
+      "notes": "Irregular Hungarian infantry and mercenaries settled by Bocskai; fierce, heavily cloaked border soldiers who serve as kingmakers in Transylvania."
+    },
+    {
+      "source": "mente / szűr / forgó",
+      "translation": "pelisse / frieze cloak / jeweled aigrette",
+      "notes": "17th-century Hungarian dress and treasure: 'mente' (fur-lined short cloak worn over the shoulders), 'szűr' (heavy wool frieze cloak), and 'forgó' (jeweled plumed cap-ornament kept in the Görgény treasury)."
+    },
+    {
+      "source": "arany / forint / tallér",
+      "translation": "gold ducat / florin / thaler",
+      "notes": "17th-century Transylvanian and Central European currency units: gold ducat (arany), florin (forint), and silver thaler (tallér). Keep consistent across tributes, ransoms, and treasury accounts."
+    },
+    {
+      "source": "véres nyárs",
+      "translation": "bloody spear",
+      "notes": "Ancient Székely war summons (historically the bloody sword; Móricz writes 'nyárs', a spit/pike) carried from village to village to call the people to arms."
+    },
+    {
+      "source": "tündérkert / farsang",
+      "translation": "fairy garden / Carnival",
+      "notes": "Central thematic motif: Transylvania's dazzling, reckless Shrovetide Carnival under Báthory before ending in Bethlen's closing lament as a 'ruined fairy garden' (kipusztított tündérkert)."
+    },
+    {
+      "source": "a Tiszába ejtette a kalapácsot",
+      "translation": "dropped his hammer in the Tisza",
+      "notes": "Recurring political idiom (used of Bocskai's Turkish peace) meaning to botch a hard-won advantage; pair with similar earthy soldier idioms like 'varjúfészek' ('crow's nest' for a petty stronghold) and translate period loanwords ('égettbor' -> 'brandy', 'früstök' -> 'breakfast', 'diadémum' -> 'diadem') cleanly into English."
+    }
+  ]
+}
