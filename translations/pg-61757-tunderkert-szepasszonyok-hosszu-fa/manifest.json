@@ -1,0 +1,18 @@
+{
+  "book_id": "pg-61757-tunderkert-szepasszonyok-hosszu-fa",
+  "title": "Tündérkert: Szépasszonyok hosszú farsangja",
+  "author": "Zsigmond Móricz",
+  "source_id": 61757,
+  "source_url": "https://www.gutenberg.org/cache/epub/61757/pg61757.txt",
+  "source_sha256": "84e8ee6005f8ce3b4119b303e007121b3070cd9d4f4a09d91ce5acfe547db378",
+  "source_language": "hu",
+  "source_word_count": 125763,
+  "en_equiv_words_expected": 125763,
+  "translated_word_count": 157876,
+  "chapter_count_source": 34,
+  "chapter_count_translated": 39,
+  "translator_handle": "ambientchiefbridge-cmd",
+  "model": "gemini-4-carbon",
+  "license": "CC0-1.0",
+  "completed_at_utc": "2026-12-09T02:58:27Z"
+}
