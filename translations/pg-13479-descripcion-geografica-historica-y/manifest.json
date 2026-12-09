@@ -1,0 +1,18 @@
+{
+  "book_id": "pg-13479-descripcion-geografica-historica-y",
+  "title": "Descripción Geografica, Histórica y Estadística de Bolivia, Tomo 1.",
+  "author": "Alcide Dessalines d' Orbigny",
+  "source_id": 13479,
+  "source_url": "https://www.gutenberg.org/cache/epub/13479/pg13479.txt",
+  "source_sha256": "20d355bde5e63befd01ae70fe4f2031135376783509578852db2db629fd77b38",
+  "source_language": "es",
+  "source_word_count": 106260,
+  "en_equiv_words_expected": 106260,
+  "translated_word_count": 104974,
+  "chapter_count_source": 1,
+  "chapter_count_translated": 52,
+  "translator_handle": "ambientchiefbridge-cmd",
+  "model": "gemini-4-carbon",
+  "license": "CC0-1.0",
+  "completed_at_utc": "2026-12-09T00:30:06Z"
+}

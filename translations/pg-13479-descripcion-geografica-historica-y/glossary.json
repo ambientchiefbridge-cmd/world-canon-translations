@@ -1,0 +1,144 @@
+{
+  "entries": [
+    {
+      "source": "Alcides de Orbigny",
+      "translation": "Alcide d'Orbigny",
+      "notes": "Author's name, Hispanized on the 1843 Spanish title page; use the standard French form in English metadata and text."
+    },
+    {
+      "source": "Su Excelencia el General don José Ballivian",
+      "translation": "His Excellency General José Ballivián",
+      "notes": "President of Bolivia (1841–1847) and patron to whom the book is dedicated; restore the modern Spanish accent on Ballivián and drop 'don' after General in idiomatic English."
+    },
+    {
+      "source": "el señor don Antonio Acosta",
+      "translation": "Don Antonio Acosta",
+      "notes": "Bolivian official preparing an expedition from England to survey the Madeira River (Chunk 037); keep 'Don' to preserve formal Hispanic gentry address."
+    },
+    {
+      "source": "Viedma",
+      "translation": "Viedma",
+      "notes": "Francisco de Viedma y Narváez, late-18th-century colonial governor-intendant of Cochabamba, cited for his 1788 Informe on Moxos demographics."
+    },
+    {
+      "source": "Moxos",
+      "translation": "Moxos",
+      "notes": "Historic Amazonian lowland province of former Jesuit missions (modern Beni department); preserve d'Orbigny's 19th-century spelling rather than modernizing to Mojos."
+    },
+    {
+      "source": "Chiquitos",
+      "translation": "Chiquitos",
+      "notes": "Historic eastern lowland province of former Jesuit missions paired with Moxos in d'Orbigny's demographic chapters; retain as Chiquitos."
+    },
+    {
+      "source": "Cochabamba",
+      "translation": "Cochabamba",
+      "notes": "Major Bolivian city and department; silently correct original print/OCR variants such as 'Cachabamba' (Chunk 022) to Cochabamba."
+    },
+    {
+      "source": "rio de Madeiras",
+      "translation": "Madeira River",
+      "notes": "Major Amazon tributary formed by the Beni and Mamoré rivers; use the established English hydronym rather than the pluralized Spanish form."
+    },
+    {
+      "source": "rio Ivari",
+      "translation": "Ivari River",
+      "notes": "Blackwater river draining the eastern marshes toward a branch of the Mamoré (modern Ibare River); retain d'Orbigny's spelling 'Ivari' for consistency with his routes."
+    },
+    {
+      "source": "rio Securi",
+      "translation": "Securi River",
+      "notes": "Large tributary of the Mamoré descending from the Cordillera of Yuracarés (modern Sécure River), explored by d'Orbigny on the route from Cochabamba to Moxos."
+    },
+    {
+      "source": "cordillera de Yuracáres",
+      "translation": "Cordillera of Yuracarés",
+      "notes": "Andean foothill range named for the Yuracaré people; retain 'Cordillera' as an established English geographic term."
+    },
+    {
+      "source": "indios quichuas",
+      "translation": "Quechua Indians",
+      "notes": "Indigenous Andean population of highland cantons such as Pata; modernize 'quichuas' to standard English 'Quechua' while keeping 'Indians' for period ethnographic fidelity."
+    },
+    {
+      "source": "nacion de los Pacaguaras",
+      "translation": "Pacaguara nation",
+      "notes": "Indigenous people living at the confluence of the Beni and Mamoré rivers; retain 'nation' for d'Orbigny's standard 19th-century ethnographic term 'nación'."
+    },
+    {
+      "source": "indios salvages",
+      "translation": "savage Indians",
+      "notes": "D'Orbigny's 19th-century ethnographic category for non-missionized indigenous groups (contrasted in Chunk 029 with 'Bolivianos indígenos cristianos'); translate faithfully as 'savage Indians' (never soften anachronistically), while rendering 'animales salvages' as 'wild animals'."
+    },
+    {
+      "source": "canton",
+      "translation": "canton",
+      "notes": "Basic Bolivian local administrative subdivision beneath a province (e.g., the canton of Pata); retain as 'canton'."
+    },
+    {
+      "source": "mision",
+      "translation": "mission",
+      "notes": "Former Jesuit reduction (such as Trinidad, Loreto, or Exaltación) reorganized after the Jesuit expulsion into a state-administered indigenous town; translate consistently as 'mission'."
+    },
+    {
+      "source": "hacienda",
+      "translation": "hacienda",
+      "notes": "Ranching and agricultural estate founded on flood-free high ground in the Moxos plains; retain 'hacienda' for the institutional estate."
+    },
+    {
+      "source": "alcalde del puerto",
+      "translation": "port alcalde",
+      "notes": "Local municipal officer stationed at a river landing (e.g., the port of Loreto) to oversee river traffic, lodging, and provisioning; keep 'alcalde' to preserve Hispanic civic terminology."
+    },
+    {
+      "source": "curas y gobernadores",
+      "translation": "parish priests and governors",
+      "notes": "Dual ecclesiastical and civil administrators managing the former Jesuit missions of Moxos and Chiquitos under the Bolivian republic."
+    },
+    {
+      "source": "policía",
+      "translation": "civil administration",
+      "notes": "False friend in 19th-century administrative prose (Chunk 029: 'la policía demasiado escrupulosa que instituyeron los Jesuitas'); means civic oversight, public order, and parish record-keeping—not a modern police force."
+    },
+    {
+      "source": "legua",
+      "translation": "league",
+      "notes": "Traditional Spanish-American unit of distance used throughout all route tables (roughly 3 to 3.5 miles); always render as 'league' and never convert to miles or kilometers."
+    },
+    {
+      "source": "temperamento",
+      "translation": "climate",
+      "notes": "19th-century Spanish geographical term for local climate and atmospheric temperature (Chunk 008: 'un temperamento húmedo y abrigado'), not human disposition."
+    },
+    {
+      "source": "carestía de agua",
+      "translation": "scarcity of water",
+      "notes": "Period idiom meaning physical shortage or scarcity rather than high monetary cost (Chunk 008: 'A pesar de la carestía de agua')."
+    },
+    {
+      "source": "tigres",
+      "translation": "jaguars",
+      "notes": "South American Spanish vernacular for Panthera onca (Chunk 015); render as 'jaguars' in English natural-history prose so readers do not picture Old World tigers."
+    },
+    {
+      "source": "bañado",
+      "translation": "marshland",
+      "notes": "South American geographical term (Chunk 022) for a low-lying, seasonally inundated wetland or riverine backwater."
+    },
+    {
+      "source": "galpon",
+      "translation": "galpón",
+      "notes": "Large, often open-sided communal shelter building used at river ports to lodge travelers and cargo (Chunk 022); retain 'galpón' where d'Orbigny's sentence itself explains its function."
+    },
+    {
+      "source": "cacahual",
+      "translation": "cacao grove",
+      "notes": "Cultivated or semi-wild grove of cacao trees along riverbanks and mission approaches (Chunk 022)."
+    },
+    {
+      "source": "planilla",
+      "translation": "statistical table",
+      "notes": "Tabulated demographic or fiscal schedule drawn from parish records (Chunk 029: 'la planilla precedente')."
+    }
+  ]
+}
