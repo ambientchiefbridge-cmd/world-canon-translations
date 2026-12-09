@@ -1,6 +1,6 @@
 # World Canon Translation Catalog
 
-Updated: 2026-12-09 00:44 UTC | Total works: **12,576** (120 pre-verified Tier-1, 12,456 lazy-verified backlog) | Audited vs English catalogs: **270** (**210** verified untranslated, **58** with English editions found) | Languages: **43** | Open: **12,554** | Claimed/In Review: **1** | Completed: **21**
+Updated: 2026-12-09 03:52 UTC | Total works: **12,576** (120 pre-verified Tier-1, 12,456 lazy-verified backlog) | Audited vs English catalogs: **270** (**210** verified untranslated, **58** with English editions found) | Languages: **43** | Open: **12,551** | Claimed/In Review: **3** | Completed: **22**
 
 Scores combine six weighted factors (`0-100`): Translation Gap (`30%`), Cultural Significance (`25%`), Intellectual Value (`15%`), Language Diversity (`10%`), Text Quality (`10%`), and Tractability (`10%`). See [docs/RANKING_METHODOLOGY.md](docs/RANKING_METHODOLOGY.md).
 
@@ -21,7 +21,7 @@ python tools/desk.py list --verified-only --top 50
 | `de` | 2,099 | 1,048 | 1,018 | 0 |
 | `it` | 996 | 697 | 281 | 1 |
 | `nl` | 796 | 508 | 269 | 2 |
-| `es` | 727 | 366 | 346 | 4 |
+| `es` | 727 | 366 | 346 | 5 |
 | `pt` | 585 | 485 | 90 | 1 |
 | `hu` | 566 | 362 | 200 | 3 |
 | `zh` | 398 | 325 | 69 | 0 |
@@ -64,7 +64,9 @@ python tools/desk.py list --verified-only --top 50
 
 | Rank | Score | Status | Book ID | Title | Author | Lang | Est. Words | Gap | Source | Translation |
 |---:|---:|---|---|---|---|---|---:|---|---|---|
-| 14 | 85.10 | [CLAIMED](https://github.com/ambientchiefbridge-cmd/world-canon-translations/issues/37) | `pg-50365-los-raros-obras-completas-vol-vi` | Los Raros Obras Completas Vol. VI | Rubén Darío | `es` | 64,317 | Verified Untranslated | [PG #50365](https://www.gutenberg.org/ebooks/50365) | - |
+| 17 | 84.75 | [CLAIMED](https://github.com/ambientchiefbridge-cmd/world-canon-translations/issues/44) | `pg-61757-tunderkert-szepasszonyok-hosszu-fa` | Tündérkert: Szépasszonyok hosszú farsangja | Zsigmond Móricz | `hu` | 125,763 | Verified Untranslated | [PG #61757](https://www.gutenberg.org/ebooks/61757) | - |
+| 35 | 82.75 | [CLAIMED](https://github.com/ambientchiefbridge-cmd/world-canon-translations/issues/45) | `pg-78200-vanhempieni-romaani` | Vanhempieni romaani | Arvid Järnefelt | `fi` | 137,887 | Verified Untranslated | [PG #78200](https://www.gutenberg.org/ebooks/78200) | - |
+| 257 | 78.13 | [CLAIMED](https://github.com/ambientchiefbridge-cmd/world-canon-translations/issues/46) | `pg-47092-historia-de-la-decadencia-de-espan` | Historia de la decadencia de España | Antonio Cánovas del Castillo | `es` | 229,759 | Verified Untranslated | [PG #47092](https://www.gutenberg.org/ebooks/47092) | - |
 | 1 | 89.30 | DONE | `pg-13445-suomalaisia-kirjailijoita` | Suomalaisia kirjailijoita | Eino Leino | `fi` | 41,049 | Verified Untranslated | [PG #13445](https://www.gutenberg.org/ebooks/13445) | [translation.md](translations/pg-13445-suomalaisia-kirjailijoita/translation.md) |
 | 3 | 88.12 | DONE | `pg-14267-heraamiseni` | Heräämiseni | Arvid Järnefelt | `fi` | 35,370 | Verified Untranslated | [PG #14267](https://www.gutenberg.org/ebooks/14267) | [translation.md](translations/pg-14267-heraamiseni/translation.md) |
 | 4 | 87.91 | DONE | `pg-63585-a-bazini-zsidok-regeny` | A bazini zsidók: Regény | Lajos Biró | `hu` | 42,838 | Verified Untranslated | [PG #63585](https://www.gutenberg.org/ebooks/63585) | [translation.md](translations/pg-63585-a-bazini-zsidok-regeny/translation.md) |
@@ -75,6 +77,7 @@ python tools/desk.py list --verified-only --top 50
 | 11 | 86.03 | DONE | `pg-31434-i-vavylonia-i-i-kata-topoys-diafth` | Η Βαβυλωνία ή η κατά τόπους διαφθορά της ελληνικής γλώσσης Κωμωδία εις π | D. K. (Demetrios Konstantinou) Vyzan | `el` | 16,111 | Verified Untranslated | [PG #31434](https://www.gutenberg.org/ebooks/31434) | [translation.md](translations/pg-31434-i-vavylonia-i-i-kata-topoys-diafth/translation.md) |
 | 12 | 85.80 | DONE | `pg-47482-puhtauden-ihanne` | Puhtauden ihanne | Arvid Järnefelt | `fi` | 19,428 | Verified Untranslated | [PG #47482](https://www.gutenberg.org/ebooks/47482) | [translation.md](translations/pg-47482-puhtauden-ihanne/translation.md) |
 | 13 | 85.43 | DONE | `pg-52857-tierras-solares-obras-completas-vo` | Tierras Solares Obras Completas Vol. III | Rubén Darío | `es` | 37,388 | Verified Untranslated | [PG #52857](https://www.gutenberg.org/ebooks/52857) | [translation.md](translations/pg-52857-tierras-solares-obras-completas-vo/translation.md) |
+| 14 | 85.10 | DONE | `pg-50365-los-raros-obras-completas-vol-vi` | Los Raros Obras Completas Vol. VI | Rubén Darío | `es` | 64,317 | Verified Untranslated | [PG #50365](https://www.gutenberg.org/ebooks/50365) | [translation.md](translations/pg-50365-los-raros-obras-completas-vol-vi/translation.md) |
 | 21 | 83.86 | DONE | `pg-24116-diamantstad` | Diamantstad | Herman Heijermans | `nl` | 78,901 | Verified Untranslated | [PG #24116](https://www.gutenberg.org/ebooks/24116) | [translation.md](translations/pg-24116-diamantstad/translation.md) |
 | 24 | 83.39 | DONE | `pg-19433-tortenet-a-logody-utcarol-a-tavasz` | Történet A Lógody-utcáról, a tavaszról, a halálról és a messzeségről | Béla Balázs | `hu` | 7,024 | Verified Untranslated | [PG #19433](https://www.gutenberg.org/ebooks/19433) | [translation.md](translations/pg-19433-tortenet-a-logody-utcarol-a-tavasz/translation.md) |
 | 55 | 82.28 | DONE | `pg-48682-i-mattoidi-al-primo-concorso-pel-m` | I mattoidi al primo concorso pel monumento in Roma a Vittorio Emanuele | Carlo Dossi | `it` | 13,343 | Verified Untranslated | [PG #48682](https://www.gutenberg.org/ebooks/48682) | [translation.md](translations/pg-48682-i-mattoidi-al-primo-concorso-pel-m/translation.md) |
@@ -87,7 +90,7 @@ python tools/desk.py list --verified-only --top 50
 | 12381 | 60.81 | DONE | `pg-14816-la-mare-balena` | La Mare-Balena | Víctor Català | `ca` | 22,823 | Verified Untranslated (US-only PD) | [PG #14816](https://www.gutenberg.org/ebooks/14816) | [translation.md](translations/pg-14816-la-mare-balena/translation.md) |
 | 12571 | 34.70 | DONE | `pg-13264-zalacain-el-aventurero-historia-de` | Zalacaín El Aventurero (Historia de las buenas andanzas y fortunas de Ma | Pío Baroja | `es` | 44,493 | Modern exists (US-only PD) | [PG #13264](https://www.gutenberg.org/ebooks/13264) | [translation.md](translations/pg-13264-zalacain-el-aventurero-historia-de/translation.md) |
 
-## Top 250 Ranked Open Works (of 12,554 open)
+## Top 250 Ranked Open Works (of 12,551 open)
 
 | Rank | Score | Status | Book ID | Title | Author | Lang | Est. Words | Gap | Source | Translation |
 |---:|---:|---|---|---|---|---|---:|---|---|---|
@@ -96,7 +99,6 @@ python tools/desk.py list --verified-only --top 50
 | 9 | 86.37 | OPEN | `pg-27546-kulonfele-magyarok-meg-egyeb-nepek` | Különféle magyarok meg egyéb népek | István Tömörkény | `hu` | 38,626 | Verified Untranslated | [PG #27546](https://www.gutenberg.org/ebooks/27546) | - |
 | 15 | 85.09 | OPEN | `pg-17583-els-herois` | Els Herois | Prudenci Bertrana | `ca` | 28,889 | Verified Untranslated | [PG #17583](https://www.gutenberg.org/ebooks/17583) | - |
 | 16 | 84.83 | OPEN | `pg-50951-kirkkopuheet` | Kirkkopuheet | Arvid Järnefelt | `fi` | tbd | Verified Untranslated | [PG #50951](https://www.gutenberg.org/ebooks/50951) | - |
-| 17 | 84.75 | OPEN | `pg-61757-tunderkert-szepasszonyok-hosszu-fa` | Tündérkert: Szépasszonyok hosszú farsangja | Zsigmond Móricz | `hu` | 125,763 | Verified Untranslated | [PG #61757](https://www.gutenberg.org/ebooks/61757) | - |
 | 18 | 84.38 | OPEN | `pg-51283-maa-kuuluu-kaikille-matkoiltani-la` | Maa kuuluu kaikille! Matkoiltani Laukon laulumailla | Arvid Järnefelt | `fi` | tbd | Verified Untranslated | [PG #51283](https://www.gutenberg.org/ebooks/51283) | - |
 | 19 | 84.20 | OPEN | `pg-50851-evankeliumin-alku-eli-jeesuksen-sy` | Evankeliumin alku eli Jeesuksen syntyminen ihmisestä ja jumalasta | Arvid Järnefelt | `fi` | tbd | Verified Untranslated | [PG #50851](https://www.gutenberg.org/ebooks/50851) | - |
 | 20 | 84.12 | OPEN | `pg-29417-d-antonio-alves-martins-bispo-de-v` | D. Antonio Alves Martins: bispo de Vizeu: esboço biographico | Camilo Castelo Branco | `pt` | tbd | Verified Untranslated | [PG #29417](https://www.gutenberg.org/ebooks/29417) | - |
@@ -112,7 +114,6 @@ python tools/desk.py list --verified-only --top 50
 | 32 | 82.88 | OPEN | `pg-63548-die-philosophie-unserer-klassiker` | Die Philosophie unserer Klassiker: Lessing, Herder, Schiller, Goethe | Karl Vorländer | `de` | 59,933 | Verified Untranslated | [PG #63548](https://www.gutenberg.org/ebooks/63548) | - |
 | 33 | 82.85 | OPEN | `pg-15806-hiljaisuudessa-kokoelma-kertomuksi` | Hiljaisuudessa: Kokoelma kertomuksia ja näytelmiä | Arvid Järnefelt | `fi` | tbd | Verified Untranslated | [PG #15806](https://www.gutenberg.org/ebooks/15806) | - |
 | 34 | 82.80 | OPEN | `pg-74073-verben-vasban` | Vérben, vasban | Zsigmond Móricz | `hu` | tbd | Verified Untranslated | [PG #74073](https://www.gutenberg.org/ebooks/74073) | - |
-| 35 | 82.75 | OPEN | `pg-78200-vanhempieni-romaani` | Vanhempieni romaani | Arvid Järnefelt | `fi` | 137,887 | Verified Untranslated | [PG #78200](https://www.gutenberg.org/ebooks/78200) | - |
 | 36 | 82.70 | OPEN | `pg-14438-mesikammen-musti-ahven-ja-kultakal` | Mesikämmen; Musti; Ahven ja kultakalat | Eino Leino | `fi` | tbd | Verified Untranslated | [PG #14438](https://www.gutenberg.org/ebooks/14438) | - |
 | 37 | 82.70 | OPEN | `pg-14440-alla-kasvon-kaikkivallan-mystillin` | Alla kasvon kaikkivallan: Mystillinen trilogia | Eino Leino | `fi` | tbd | Verified Untranslated | [PG #14440](https://www.gutenberg.org/ebooks/14440) | - |
 | 38 | 82.66 | OPEN | `pg-66963-a-molitor-haz-detektivregeny` | A Molitor-ház: Detektivregény | Lajos Biró | `hu` | tbd | Verified Untranslated | [PG #66963](https://www.gutenberg.org/ebooks/66963) | - |
@@ -332,7 +333,6 @@ python tools/desk.py list --verified-only --top 50
 | 254 | 78.14 | OPEN | `pg-63434-rainha-sem-reino-estudo-historico` | Rainha sem reino (Estudo historico do seculo XV) | Alberto Pimentel | `pt` | tbd | Unverified | [PG #63434](https://www.gutenberg.org/ebooks/63434) | - |
 | 255 | 78.14 | OPEN | `pg-64781-de-chineesche-filosofie-toegelicht` | De Chineesche Filosofie, Toegelicht voor niet-Sinologen, 1. Kh'oeng Foe  | Henri Borel | `nl` | tbd | Unverified | [PG #64781](https://www.gutenberg.org/ebooks/64781) | - |
 | 256 | 78.13 | OPEN | `pg-54471-el-viaje-a-nicaragua-e-historia-de` | El Viaje a Nicaragua é Historia de mis libros Obras Completas, Vol. XVII | Rubén Darío | `es` | tbd | Verified Untranslated | [PG #54471](https://www.gutenberg.org/ebooks/54471) | - |
-| 257 | 78.13 | OPEN | `pg-47092-historia-de-la-decadencia-de-espan` | Historia de la decadencia de España | Antonio Cánovas del Castillo | `es` | 229,759 | Verified Untranslated | [PG #47092](https://www.gutenberg.org/ebooks/47092) | - |
 | 258 | 78.11 | OPEN | `pg-48825-punaiset-ja-valkoiset-kuvaus-suome` | Punaiset ja valkoiset: Kuvaus Suomen luokkasodasta | Kössi Kaatra | `fi` | tbd | Unverified | [PG #48825](https://www.gutenberg.org/ebooks/48825) | - |
 | 259 | 78.10 | OPEN | `pg-54934-espana-contemporanea-obras-complet` | España Contemporánea Obras Completas Vol. XIX | Rubén Darío | `es` | tbd | Verified Untranslated | [PG #54934](https://www.gutenberg.org/ebooks/54934) | - |
 | 260 | 78.10 | OPEN | `pg-76992-ennustus` | Ennustus | Kaarle Halme | `fi` | tbd | Unverified | [PG #76992](https://www.gutenberg.org/ebooks/76992) | - |
@@ -341,3 +341,6 @@ python tools/desk.py list --verified-only --top 50
 | 263 | 78.06 | OPEN | `pg-76568-seina-valia` | Seinä väliä | Martti Wuori | `fi` | tbd | Unverified | [PG #76568](https://www.gutenberg.org/ebooks/76568) | - |
 | 264 | 78.06 | OPEN | `pg-76705-kiusankappale` | Kiusankappale | Martti Wuori | `fi` | tbd | Unverified | [PG #76705](https://www.gutenberg.org/ebooks/76705) | - |
 | 265 | 78.05 | OPEN | `pg-56807-sysmalainen-humoristinen-historial` | Sysmäläinen: Humoristinen historiallinen romaani | Jalmari Finne | `fi` | tbd | Unverified | [PG #56807](https://www.gutenberg.org/ebooks/56807) | - |
+| 266 | 78.05 | OPEN | `pg-60723-lapset-kuvauksia-lapsille-lapsista` | Lapset: Kuvauksia lapsille lapsista | Jalmari Finne | `fi` | tbd | Unverified | [PG #60723](https://www.gutenberg.org/ebooks/60723) | - |
+| 267 | 78.02 | OPEN | `pg-49688-suomen-herannaisyyden-historia-xix` | Suomen herännäisyyden historia XIX:llä vuosisadalla I. 1796-1835 | Mauno Rosendal | `fi` | tbd | Unverified | [PG #49688](https://www.gutenberg.org/ebooks/49688) | - |
+| 268 | 78.02 | OPEN | `pg-49857-suomen-herannaisyyden-historia-xix` | Suomen herännäisyyden historia XIX:llä vuosisadalla IV. 1853-1900 | Mauno Rosendal | `fi` | tbd | Unverified | [PG #49857](https://www.gutenberg.org/ebooks/49857) | - |
