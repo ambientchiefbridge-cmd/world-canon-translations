@@ -1,0 +1,154 @@
+{
+  "entries": [
+    {
+      "source": "Elisabet",
+      "translation": "Elisabet",
+      "notes": "Elisabet Järnefelt (née Clodt von Jürgensburg), the narrator's mother and central figure of the novel. Keep the Finnish/Nordic spelling rather than anglicizing to Elizabeth."
+    },
+    {
+      "source": "Aleksander",
+      "translation": "Alexander",
+      "notes": "August Alexander Järnefelt, the narrator's father, a Finnish-born Imperial Russian military topographer who became a general, provincial governor, and senator. Standardize to the historical English and Swedish spelling Alexander across the book."
+    },
+    {
+      "source": "pappa / mamma",
+      "translation": "Pappa / Mamma",
+      "notes": "The Järnefelt children's affectionate, Swedish-inflected household names for Alexander and Elisabet. Keep Pappa and Mamma in childhood recollections and family speech rather than modernizing to Dad or Mom."
+    },
+    {
+      "source": "Eerik",
+      "translation": "Eerik",
+      "notes": "The narrator Arvid's younger brother (later known as the painter Eero Järnefelt). Keep Eerik where the Finnish text uses the family's childhood form; keep older brother Kasper unchanged."
+    },
+    {
+      "source": "Njanja",
+      "translation": "Nyanya",
+      "notes": "Russian affectionate term for a family nursemaid (Part I, Ch. III). Retain in standard English transliteration to preserve the St. Petersburg household atmosphere."
+    },
+    {
+      "source": "Vasili Ivanovitsh Jakovlev",
+      "translation": "Vasili Ivanovich Yakovlev",
+      "notes": "Russian family acquaintance in Part I (Ch. IV). Standardize Finnish Cyrillic transliterations (-tsh, J-) to conventional English (-ch, Y-) across all Russian given names, patronymics, and surnames."
+    },
+    {
+      "source": "Setä Pjotr Karlovitsh",
+      "translation": "Uncle Pyotr Karlovich",
+      "notes": "Elisabet's uncle, Baron Pyotr Karlovich Clodt von Jürgensburg, the noted St. Petersburg sculptor (Part I, Ch. V and VII). Translate Setä as Uncle and standardize the Russian name and patronymic."
+    },
+    {
+      "source": "Nikolai Konstantinovitsh, paroni C.",
+      "translation": "Nikolai Konstantinovich, Baron C.",
+      "notes": "Alexander's reserved fellow officer at the St. Petersburg military academy (Part I, Ch. XII; Elisabet's brother Nikolai Clodt von Jürgensburg). Keep the discreet initial Baron C. wherever the original uses it."
+    },
+    {
+      "source": "Kolja, Shura, Olia",
+      "translation": "Kolya, Shura, Olya",
+      "notes": "Russian diminutives used in the St. Petersburg and family correspondence chapters (Kolya for Nikolai, Shura for Alexander, Olya for Olga). Standardize to English transliteration (-ya for Finnish -ja/-ia)."
+    },
+    {
+      "source": "Lauri Kivekäs",
+      "translation": "Lauri Kivekäs",
+      "notes": "Charismatic student leader of the radical Fennoman faction in Helsinki (Part II, Ch. XV). Preserve the Finnish name and diacritics, keeping bare-surname references as in the original."
+    },
+    {
+      "source": "Juhani Aho",
+      "translation": "Juhani Aho",
+      "notes": "Major Finnish realist writer (born Johannes Brofeldt) and close member of Elisabet's literary circle (Part II, Ch. XVII). Retain his Finnish name unchanged."
+    },
+    {
+      "source": "Pietari",
+      "translation": "St. Petersburg",
+      "notes": "Capital of the Russian Empire where Part I takes place. Always render Pietari as St. Petersburg, and render Keisarikunnan pääkaupunki as the imperial capital."
+    },
+    {
+      "source": "Viipuri",
+      "translation": "Viipuri",
+      "notes": "Historic Karelian city in the Grand Duchy of Finland where Alexander served as head of the topographical corps (modern Vyborg). Keep the Finnish name Viipuri to stay anchored in the book's Finnish historical geography."
+    },
+    {
+      "source": "Vieremä",
+      "translation": "Vieremä",
+      "notes": "The Järnefelt farmstead by Lake Lohja (Part III), home to Elisabet's and Arvid's Tolstoyan rural life and reading room. Retain Finnish place names (Vieremä, Lohja, Kuopio, Vaasa, Kontiolahti); render Lohjan vanha kivikirkko as the old stone church of Lohja."
+    },
+    {
+      "source": "laita-Töölö",
+      "translation": "the outskirts of Töölö",
+      "notes": "Outer edge of Helsinki's Töölö district where Elisabet lived in poverty during her final years (Part III, Ch. XX). Retain Töölö with diacritics."
+    },
+    {
+      "source": "kenraalska",
+      "translation": "the General's lady",
+      "notes": "Colloquial Swedish-derived Finnish feminine title for a general's wife, spoken with rural deference and gentle authorial irony (e.g., Part III, Ch. III: The General's Lady in the Potato Field). Prefer this period-natural rendering over a stiff literal phrase or an untranslated loanword."
+    },
+    {
+      "source": "topografikunnan päällikkö",
+      "translation": "chief of the topographical corps",
+      "notes": "Alexander's military-surveying command in Finland under the Imperial Russian Army (Part II, Ch. III). Keep military and civil offices concise and period-accurate (e.g., sota-akatemia as military academy)."
+    },
+    {
+      "source": "vouti",
+      "translation": "steward",
+      "notes": "Estate manager or farm overseer in service at Vieremä (Part III, Ch. VI and XIII). Use steward for the farm-management role rather than the tax-collecting sense of bailiff."
+    },
+    {
+      "source": "Suomalainen Alkeisopisto",
+      "translation": "the Finnish Elementary School",
+      "notes": "Pioneering Finnish-language preparatory secondary school in Helsinki (Part II, Ch. VII). Capitalize as an institutional name, keeping the narrator's quotation marks where he uses them."
+    },
+    {
+      "source": "kansakoulu",
+      "translation": "primary school",
+      "notes": "Finnish public elementary/folk school (Part II, Ch. VI). Render as primary school (or folk school only when emphasizing the rural nineteenth-century institution) to distinguish it clearly from Suomalainen Alkeisopisto."
+    },
+    {
+      "source": "Laskiainen",
+      "translation": "Shrovetide",
+      "notes": "Pre-Lenten winter festival (Part I, Ch. XIV; Russian Maslenitsa in St. Petersburg, Finnish Laskiainen). Render consistently as Shrovetide rather than mixing Mardi Gras, Carnival, or Butter Week."
+    },
+    {
+      "source": "fennomaanit",
+      "translation": "Fennomans",
+      "notes": "Advocates of the nineteenth-century Finnish language and national movement (Part II, Ch. VIII and XII). Use the established English historical term Fennomans; capitalize Moderates and Radicals when referring to the rival factions."
+    },
+    {
+      "source": "k.p.t.-läinen (\"koko programmi toimeen\")",
+      "translation": "a K.P.T. partisan (\"the whole program into action\")",
+      "notes": "Radical Fennoman student wing demanding full, immediate Finnish linguistic dominance (Part II, Ch. XV). Keep the abbreviation K.P.T. and render Järnefelt's own gloss idiomatically as the whole program into action."
+    },
+    {
+      "source": "lukutupa",
+      "translation": "reading room",
+      "notes": "Communal lending library and discussion parlor at Vieremä (Part III, Ch. V-VI, \"Emmy's Reading Room\"), where neighbors borrowed Tolstoyan books and held Saturday meetings."
+    },
+    {
+      "source": "pieneläjät",
+      "translation": "smallholders",
+      "notes": "Modest rural cottagers and small-scale farmers around Lohja and Vieremä (Part III, Ch. VI). Render plainly as smallholders (and työväki as workers or farmhands) without condescension or artificial dialect."
+    },
+    {
+      "source": "suuri rakkaudenoppi",
+      "translation": "the great doctrine of love",
+      "notes": "Tolstoyan Christian ethic of universal brotherhood, conscience, and equality across classes, nations, and races embraced by Elisabet at Vieremä (Part III, Ch. VI). Keep plain and unornamented, matching Arvid's direct religious vocabulary."
+    },
+    {
+      "source": "rupla / markka",
+      "translation": "ruble / markka",
+      "notes": "Currencies of the Russian Empire and the Grand Duchy / Republic of Finland. Use standard English ruble (and kopeck) for Russian sums; use markka (or Finnish marks in plural amounts) for Finnish sums."
+    },
+    {
+      "source": "Sitä kuusta kuuleminen, jonka juurella asunto.",
+      "translation": "Heed the spruce beneath whose roots you dwell.",
+      "notes": "Traditional Finnish proverb proposed by Elisabet for the student union banner (Part II, Ch. XV), expressing allegiance to the land and people one lives among. Keep the spruce-and-root image crisp and aphoristic."
+    },
+    {
+      "source": "Yksi mieli, yksi kieli.",
+      "translation": "One mind, one tongue.",
+      "notes": "Radical Fennoman K.P.T. slogan championed by Lauri Kivekäs (Part II, Ch. XV). Using tongue preserves the clipped two-beat cadence and slogan punch of Finnish mieli / kieli."
+    },
+    {
+      "source": "Katti vieraissa — hiiret pöydällä",
+      "translation": "When the Cat's Away, the Mice Will Play",
+      "notes": "Finnish proverb used as the heading for Part II, Ch. XV (literally \"Cat visiting abroad — mice on the table\"), framing Elisabet's Fennoman awakening while Alexander maps the Balkans. Use the natural English equivalent proverb for the chapter title."
+    }
+  ]
+}
