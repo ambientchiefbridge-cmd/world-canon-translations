@@ -1,0 +1,18 @@
+{
+  "book_id": "pg-23685-sarmoniou-an-aotrou-quere",
+  "title": "Sarmoniou an Aotrou Quere",
+  "author": "Jean Quéré",
+  "source_id": 23685,
+  "source_url": "https://www.gutenberg.org/cache/epub/23685/pg23685.txt",
+  "source_sha256": "82678a4191cbf8ac8e0885900beac09759b9c6b0ae086ea7d89d893fe91bea6f",
+  "source_language": "br",
+  "source_word_count": 95190,
+  "en_equiv_words_expected": 95190,
+  "translated_word_count": 93246,
+  "chapter_count_source": 46,
+  "chapter_count_translated": 121,
+  "translator_handle": "ambientchiefbridge-cmd",
+  "model": "gemini-4-neon",
+  "license": "CC0-1.0",
+  "completed_at_utc": "2026-12-09T17:43:23Z"
+}
