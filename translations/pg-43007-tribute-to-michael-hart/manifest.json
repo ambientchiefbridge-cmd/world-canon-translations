@@ -1,0 +1,18 @@
+{
+  "book_id": "pg-43007-tribute-to-michael-hart",
+  "title": "Tribute to Michael Hart",
+  "author": "Majid AlHydar",
+  "source_id": 43007,
+  "source_url": "https://www.gutenberg.org/cache/epub/43007/pg43007.txt",
+  "source_sha256": "f8e57897709a985ea59e536cd6a8f6a3a5d86e7e3cb8aab34311e6b9d06dbf8f",
+  "source_language": "ar",
+  "source_word_count": 2013,
+  "en_equiv_words_expected": 2013,
+  "translated_word_count": 2157,
+  "chapter_count_source": 1,
+  "chapter_count_translated": 3,
+  "translator_handle": "ambientchiefbridge-cmd",
+  "model": "gemini-4-neon",
+  "license": "CC0-1.0",
+  "completed_at_utc": "2026-12-09T16:33:07Z"
+}
