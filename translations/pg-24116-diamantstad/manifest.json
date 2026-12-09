@@ -1,0 +1,18 @@
+{
+  "book_id": "pg-24116-diamantstad",
+  "title": "Diamantstad",
+  "author": "Herman Heijermans",
+  "source_id": 24116,
+  "source_url": "https://www.gutenberg.org/cache/epub/24116/pg24116.txt",
+  "source_sha256": "4397cdca0a2da0794ff87e80576c2424642b8d9e1a8286b6496f99a13b2eb24e",
+  "source_language": "nl",
+  "source_word_count": 78901,
+  "en_equiv_words_expected": 78901,
+  "translated_word_count": 91675,
+  "chapter_count_source": 17,
+  "chapter_count_translated": 20,
+  "translator_handle": "ambientchiefbridge-cmd",
+  "model": "gemini-4-carbon",
+  "license": "CC0-1.0",
+  "completed_at_utc": "2026-12-09T00:30:37Z"
+}

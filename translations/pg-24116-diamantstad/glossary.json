@@ -1,0 +1,149 @@
+{
+  "entries": [
+    {
+      "source": "Eleazar / Eli",
+      "translation": "Eleazar / Eli",
+      "notes": "Protagonist, a sensitive, tubercular young Jewish man caught between Amsterdam slum life and socialist labor unrest; family and intimates call him 'Eli'."
+    },
+    {
+      "source": "Dovid",
+      "translation": "Dovid",
+      "notes": "Eleazar's volatile, careworn kinsman; preserve the Ashkenazi Yiddish-Dutch spelling 'Dovid' instead of standardizing to 'David'."
+    },
+    {
+      "source": "tante Reggie",
+      "translation": "Aunt Reggie",
+      "notes": "Blind elderly aunt in the tenement household; translate the relational title 'tante' to 'Aunt' while keeping her familiar name 'Reggie'."
+    },
+    {
+      "source": "Soortje / Soor",
+      "translation": "Soortje / Soor",
+      "notes": "Household member frequently drawn into domestic rows with Dovid and Suikerpeer; keep the Dutch diminutive 'Soortje' and clipped vocative 'Soor'."
+    },
+    {
+      "source": "Suikerpeer",
+      "translation": "Suikerpeer",
+      "notes": "Quarrelsome, oily-voiced neighborhood figure; keep the Dutch nickname untranslated (literally 'Sugar-Pear') to preserve Amsterdam Jodenbuurt flavor without turning it cartoonish."
+    },
+    {
+      "source": "Saartje",
+      "translation": "Saartje",
+      "notes": "Young girl Eleazar fetches from school; keep the Dutch diminutive '-tje' form rather than Anglicizing to 'Sarah'."
+    },
+    {
+      "source": "Poddy",
+      "translation": "Poddy",
+      "notes": "Close female confidante of Eleazar, central to his guilt and memories after the tenement fire; retain unchanged."
+    },
+    {
+      "source": "Joozep",
+      "translation": "Joozep",
+      "notes": "Rebecca's partner in the tenement household; retain the dialectal Yiddish-Dutch spelling 'Joozep' rather than normalizing to 'Joseph'."
+    },
+    {
+      "source": "Klaroen",
+      "translation": "Klaroen",
+      "notes": "Fellow diamond-worker striker standing alongside Eleazar, Juda, and Hes; keep as a proper name/nickname (literally 'Bugle' or 'Clarion')."
+    },
+    {
+      "source": "Mijntje",
+      "translation": "Mijntje",
+      "notes": "Young woman/child in the tenement whose shrieking wakes Eleazar during the fire; keep the Dutch diminutive unchanged."
+    },
+    {
+      "source": "Breestraat",
+      "translation": "Breestraat",
+      "notes": "Main thoroughfare of Amsterdam's historic Jewish quarter (Jodenbreestraat); retain the Dutch street name untranslated."
+    },
+    {
+      "source": "Jodenhouttuinen",
+      "translation": "Jodenhouttuinen",
+      "notes": "Crowded market street of Jewish peddlers and rain-slicked stalls in central Amsterdam; retain the Dutch place name untranslated."
+    },
+    {
+      "source": "'t Park",
+      "translation": "the Park",
+      "notes": "Local Amsterdam park bordering the Jewish quarter (Wertheimpark / Plantage area) where Eleazar wanders in despair; capitalize to preserve local specificity."
+    },
+    {
+      "source": "gasthuis",
+      "translation": "charity hospital / hospital",
+      "notes": "Public municipal hospital in Amsterdam where Eleazar is admitted with burns and hemoptysis; use 'charity hospital' on first contextual mention and 'hospital' thereafter."
+    },
+    {
+      "source": "plaats",
+      "translation": "back yard / yard",
+      "notes": "Cramped, foul-smelling inner yard or lightwell behind Amsterdam tenements; avoid stately 'courtyard' in favor of 'back yard' or 'yard'."
+    },
+    {
+      "source": "cent / cente",
+      "translation": "cent / cents",
+      "notes": "One-hundredth of a Dutch guilder; keep 'cent(s)' in literal sums and retain its clipped rhythm in money-related retorts."
+    },
+    {
+      "source": "diamantbewerkers",
+      "translation": "diamond workers",
+      "notes": "Amsterdam's largely Jewish working class of diamond cutters, polishers, and cleavers, whose strikes and poverty anchor the book."
+    },
+    {
+      "source": "bargoensch",
+      "translation": "Bargoens / street cant",
+      "notes": "Amsterdam underworld and Jewish-quarter Dutch slang infused with Yiddish and Hebrew; render as 'Bargoens cant' or 'street cant' in the preface without adding footnotes."
+    },
+    {
+      "source": "Sjabbes",
+      "translation": "Shabbos",
+      "notes": "The Jewish Sabbath in Ashkenazi/Yiddish-Dutch usage; use 'Shabbos' in dialogue and interior monologue to preserve lived Jodenbuurt cadence over gentile 'Sunday' or formal 'Sabbath'."
+    },
+    {
+      "source": "mezoesos",
+      "translation": "mezuzahs",
+      "notes": "Parchment scrolls affixed to Jewish doorposts (Ashkenazi plural of mezuzah); italicize 'mezuzahs' to match Heijermans's italicized Dutch '_mezoesos_'."
+    },
+    {
+      "source": "bandeau",
+      "translation": "bandeau",
+      "notes": "Headband worn beneath a cap or hair covering by observant married Jewish women (here, Aunt Reggie's); retain 'bandeau' in English."
+    },
+    {
+      "source": "koperen doofpot",
+      "translation": "copper ember-pot",
+      "notes": "Traditional lidded Dutch hearth vessel used to smother live coals or peat embers for reuse; 'copper ember-pot' is concrete and self-explanatory."
+    },
+    {
+      "source": "alkoof",
+      "translation": "alcove",
+      "notes": "Windowless recessed sleeping nook built into working-class Amsterdam tenements; render as 'alcove' (or 'sleeping alcove' on first architectural mention)."
+    },
+    {
+      "source": "Emmes!",
+      "translation": "Truth! / God's truth!",
+      "notes": "Yiddish-Dutch interjection (from Hebrew 'emet', truth) shouted during arguments to swear veracity; render idiomatically without glossing."
+    },
+    {
+      "source": "'n Pietsie 'n makke! / 'n Cent 'n zeer oog!",
+      "translation": "Not a blasted bit! / A cent, my sore eye!",
+      "notes": "Fiery Yiddish-Dutch dismissals ('pietsie' = tiny bit; 'makke' from Hebrew 'makkah', plague/affliction, used sarcastically for 'nothing'); translate for rhythmic bite rather than literal gloss."
+    },
+    {
+      "source": "lek me de màarsch!",
+      "translation": "kiss my ass!",
+      "notes": "Raw Amsterdam-Yiddish vulgarity (literally 'lick my arse'); never bowdlerize or soften, keeping the harsh tenement register intact."
+    },
+    {
+      "source": "Wat sjadt 't",
+      "translation": "What's the harm / What does it matter",
+      "notes": "Yiddish-inflected Dutch calming phrase (cf. German 'was schadet es'); render naturally in appeasing, gentle speech."
+    },
+    {
+      "source": "Googeme rakker",
+      "translation": "Clever little rascal",
+      "notes": "Affectionate Bargoens phrase ('googem'/'chochem' from Hebrew 'chakham', clever + 'rakker', rascal) spoken to a cat; preserve warm, streetwise colloquialism."
+    },
+    {
+      "source": "Wat hellept smoeze?",
+      "translation": "What's the use of sweet-talk?",
+      "notes": "Fatalistic working-class dismissal using 'smoezen' (from Yiddish 'schmoozen', to chat or make excuses); keep blunt and weary."
+    }
+  ]
+}
