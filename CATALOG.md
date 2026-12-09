@@ -1,6 +1,6 @@
 # World Canon Translation Catalog
 
-Updated: 2026-12-09 03:52 UTC | Total works: **12,576** (120 pre-verified Tier-1, 12,456 lazy-verified backlog) | Audited vs English catalogs: **270** (**210** verified untranslated, **58** with English editions found) | Languages: **43** | Open: **12,551** | Claimed/In Review: **2** | Completed: **23**
+Updated: 2026-12-09 03:53 UTC | Total works: **12,576** (120 pre-verified Tier-1, 12,456 lazy-verified backlog) | Audited vs English catalogs: **270** (**210** verified untranslated, **58** with English editions found) | Languages: **43** | Open: **12,551** | Claimed/In Review: **1** | Completed: **24**
 
 Scores combine six weighted factors (`0-100`): Translation Gap (`30%`), Cultural Significance (`25%`), Intellectual Value (`15%`), Language Diversity (`10%`), Text Quality (`10%`), and Tractability (`10%`). See [docs/RANKING_METHODOLOGY.md](docs/RANKING_METHODOLOGY.md).
 
@@ -17,7 +17,7 @@ python tools/desk.py list --verified-only --top 50
 | Language | Total Works | Open Untranslated / Unverified | Scarce/Partial | Completed |
 |---|---:|---:|---:|---:|
 | `fr` | 3,486 | 1,675 | 1,651 | 0 |
-| `fi` | 2,134 | 1,683 | 433 | 7 |
+| `fi` | 2,134 | 1,683 | 433 | 8 |
 | `de` | 2,099 | 1,048 | 1,018 | 0 |
 | `it` | 996 | 697 | 281 | 1 |
 | `nl` | 796 | 508 | 269 | 2 |
@@ -64,7 +64,6 @@ python tools/desk.py list --verified-only --top 50
 
 | Rank | Score | Status | Book ID | Title | Author | Lang | Est. Words | Gap | Source | Translation |
 |---:|---:|---|---|---|---|---|---:|---|---|---|
-| 35 | 82.75 | [CLAIMED](https://github.com/ambientchiefbridge-cmd/world-canon-translations/issues/45) | `pg-78200-vanhempieni-romaani` | Vanhempieni romaani | Arvid Järnefelt | `fi` | 137,887 | Verified Untranslated | [PG #78200](https://www.gutenberg.org/ebooks/78200) | - |
 | 257 | 78.13 | [CLAIMED](https://github.com/ambientchiefbridge-cmd/world-canon-translations/issues/46) | `pg-47092-historia-de-la-decadencia-de-espan` | Historia de la decadencia de España | Antonio Cánovas del Castillo | `es` | 229,759 | Verified Untranslated | [PG #47092](https://www.gutenberg.org/ebooks/47092) | - |
 | 1 | 89.30 | DONE | `pg-13445-suomalaisia-kirjailijoita` | Suomalaisia kirjailijoita | Eino Leino | `fi` | 41,049 | Verified Untranslated | [PG #13445](https://www.gutenberg.org/ebooks/13445) | [translation.md](translations/pg-13445-suomalaisia-kirjailijoita/translation.md) |
 | 3 | 88.12 | DONE | `pg-14267-heraamiseni` | Heräämiseni | Arvid Järnefelt | `fi` | 35,370 | Verified Untranslated | [PG #14267](https://www.gutenberg.org/ebooks/14267) | [translation.md](translations/pg-14267-heraamiseni/translation.md) |
@@ -80,6 +79,7 @@ python tools/desk.py list --verified-only --top 50
 | 17 | 84.75 | DONE | `pg-61757-tunderkert-szepasszonyok-hosszu-fa` | Tündérkert: Szépasszonyok hosszú farsangja | Zsigmond Móricz | `hu` | 125,763 | Verified Untranslated | [PG #61757](https://www.gutenberg.org/ebooks/61757) | [translation.md](translations/pg-61757-tunderkert-szepasszonyok-hosszu-fa/translation.md) |
 | 21 | 83.86 | DONE | `pg-24116-diamantstad` | Diamantstad | Herman Heijermans | `nl` | 78,901 | Verified Untranslated | [PG #24116](https://www.gutenberg.org/ebooks/24116) | [translation.md](translations/pg-24116-diamantstad/translation.md) |
 | 24 | 83.39 | DONE | `pg-19433-tortenet-a-logody-utcarol-a-tavasz` | Történet A Lógody-utcáról, a tavaszról, a halálról és a messzeségről | Béla Balázs | `hu` | 7,024 | Verified Untranslated | [PG #19433](https://www.gutenberg.org/ebooks/19433) | [translation.md](translations/pg-19433-tortenet-a-logody-utcarol-a-tavasz/translation.md) |
+| 35 | 82.75 | DONE | `pg-78200-vanhempieni-romaani` | Vanhempieni romaani | Arvid Järnefelt | `fi` | 137,887 | Verified Untranslated | [PG #78200](https://www.gutenberg.org/ebooks/78200) | [translation.md](translations/pg-78200-vanhempieni-romaani/translation.md) |
 | 55 | 82.28 | DONE | `pg-48682-i-mattoidi-al-primo-concorso-pel-m` | I mattoidi al primo concorso pel monumento in Roma a Vittorio Emanuele | Carlo Dossi | `it` | 13,343 | Verified Untranslated | [PG #48682](https://www.gutenberg.org/ebooks/48682) | [translation.md](translations/pg-48682-i-mattoidi-al-primo-concorso-pel-m/translation.md) |
 | 58 | 82.18 | DONE | `pg-25317-la-argentina-o-la-conquista-del-ri` | La Argentina, o La conquista del Rio de La Plata. Poema histórico | Martín del Barco Centenera | `es` | 90,087 | Verified Untranslated | [PG #25317](https://www.gutenberg.org/ebooks/25317) | [translation.md](translations/pg-25317-la-argentina-o-la-conquista-del-ri/translation.md) |
 | 315 | 77.73 | DONE | `pg-13479-descripcion-geografica-historica-y` | Descripción Geografica, Histórica y Estadística de Bolivia, Tomo 1. | Alcide Dessalines d' Orbigny | `es` | 106,260 | Verified Untranslated | [PG #13479](https://www.gutenberg.org/ebooks/13479) | [translation.md](translations/pg-13479-descripcion-geografica-historica-y/translation.md) |
