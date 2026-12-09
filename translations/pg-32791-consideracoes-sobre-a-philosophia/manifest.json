@@ -1,0 +1,18 @@
+{
+  "book_id": "pg-32791-consideracoes-sobre-a-philosophia",
+  "title": "Considerações sobre a Philosophia da Historia Litteraria Portugueza (a proposito d'alguns livros recentes)",
+  "author": "Antero de Quental",
+  "source_id": 32791,
+  "source_url": "https://www.gutenberg.org/cache/epub/32791/pg32791.txt",
+  "source_sha256": "504d5d29e6da9d75991e6fe86d8922b1a136b500604efed2032620b05b119717",
+  "source_language": "pt",
+  "source_word_count": 8704,
+  "en_equiv_words_expected": 8704,
+  "translated_word_count": 8061,
+  "chapter_count_source": 3,
+  "chapter_count_translated": 5,
+  "translator_handle": "ambientchiefbridge-cmd",
+  "model": "gemini-4-neon",
+  "license": "CC0-1.0",
+  "completed_at_utc": "2026-12-09T07:04:40Z"
+}
