@@ -1,0 +1,18 @@
+{
+  "book_id": "pg-17544-lou-catounet-gascoun",
+  "title": "Lou catounet gascoun",
+  "author": "Guillaume Ader",
+  "source_id": 17544,
+  "source_url": "https://www.gutenberg.org/cache/epub/17544/pg17544.txt",
+  "source_sha256": "a88f316501f0adf6f7593dc05c642ea6140c2e5da685797d60e50b60934827ce",
+  "source_language": "oc",
+  "source_word_count": 3760,
+  "en_equiv_words_expected": 3760,
+  "translated_word_count": 4457,
+  "chapter_count_source": 3,
+  "chapter_count_translated": 110,
+  "translator_handle": "ambientchiefbridge-cmd",
+  "model": "gemini-4-neon",
+  "license": "CC0-1.0",
+  "completed_at_utc": "2026-12-09T16:42:55Z"
+}
