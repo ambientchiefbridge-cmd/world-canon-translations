@@ -1,6 +1,6 @@
 # World Canon Translation Catalog
 
-Updated: 2026-12-09 16:37 UTC | Total works: **12,576** (120 pre-verified Tier-1, 12,456 lazy-verified backlog) | Audited vs English catalogs: **270** (**210** verified untranslated, **58** with English editions found) | Languages: **43** | Open: **12,546** | Claimed/In Review: **1** | Completed: **29**
+Updated: 2026-12-09 16:41 UTC | Total works: **12,576** (120 pre-verified Tier-1, 12,456 lazy-verified backlog) | Audited vs English catalogs: **270** (**210** verified untranslated, **58** with English editions found) | Languages: **43** | Open: **12,546** | Claimed/In Review: **0** | Completed: **30**
 
 Scores combine six weighted factors (`0-100`): Translation Gap (`30%`), Cultural Significance (`25%`), Intellectual Value (`15%`), Language Diversity (`10%`), Text Quality (`10%`), and Tractability (`10%`). See [docs/RANKING_METHODOLOGY.md](docs/RANKING_METHODOLOGY.md).
 
@@ -56,7 +56,7 @@ python tools/desk.py list --verified-only --top 50
 | `et` | 1 | 1 | 0 | 0 |
 | `ilo` | 1 | 1 | 0 | 1 |
 | `myn` | 1 | 1 | 0 | 0 |
-| `nah` | 1 | 1 | 0 | 0 |
+| `nah` | 1 | 1 | 0 | 1 |
 | `oc` | 1 | 1 | 0 | 0 |
 | `sa` | 1 | 0 | 1 | 0 |
 
@@ -64,7 +64,6 @@ python tools/desk.py list --verified-only --top 50
 
 | Rank | Score | Status | Book ID | Title | Author | Lang | Est. Words | Gap | Source | Translation |
 |---:|---:|---|---|---|---|---|---:|---|---|---|
-| 1232 | 76.03 | [CLAIMED](https://github.com/ambientchiefbridge-cmd/world-canon-translations/issues/59) | `pg-21802-yntemoca-yntlacamecayo-yn-tlahtoqu` | Yntemoca yntlacamecayo, yn tlahtoque yn teteuhctin yn ompa tlaca ypan al | Domingo Francisco de San Antón Muñón | `nah` | tbd | Unverified | [PG #21802](https://www.gutenberg.org/ebooks/21802) | - |
 | 1 | 89.30 | DONE | `pg-13445-suomalaisia-kirjailijoita` | Suomalaisia kirjailijoita | Eino Leino | `fi` | 41,049 | Verified Untranslated | [PG #13445](https://www.gutenberg.org/ebooks/13445) | [translation.md](translations/pg-13445-suomalaisia-kirjailijoita/translation.md) |
 | 2 | 88.84 | DONE | `pg-32791-consideracoes-sobre-a-philosophia` | Considerações sobre a Philosophia da Historia Litteraria Portugueza (a p | Antero de Quental | `pt` | 8,704 | Verified Untranslated | [PG #32791](https://www.gutenberg.org/ebooks/32791) | [translation.md](translations/pg-32791-consideracoes-sobre-a-philosophia/translation.md) |
 | 3 | 88.12 | DONE | `pg-14267-heraamiseni` | Heräämiseni | Arvid Järnefelt | `fi` | 35,370 | Verified Untranslated | [PG #14267](https://www.gutenberg.org/ebooks/14267) | [translation.md](translations/pg-14267-heraamiseni/translation.md) |
@@ -87,6 +86,7 @@ python tools/desk.py list --verified-only --top 50
 | 257 | 78.13 | DONE | `pg-47092-historia-de-la-decadencia-de-espan` | Historia de la decadencia de España | Antonio Cánovas del Castillo | `es` | 229,759 | Verified Untranslated | [PG #47092](https://www.gutenberg.org/ebooks/47092) | [translation.md](translations/pg-47092-historia-de-la-decadencia-de-espan/translation.md) |
 | 315 | 77.73 | DONE | `pg-13479-descripcion-geografica-historica-y` | Descripción Geografica, Histórica y Estadística de Bolivia, Tomo 1. | Alcide Dessalines d' Orbigny | `es` | 106,260 | Verified Untranslated | [PG #13479](https://www.gutenberg.org/ebooks/13479) | [translation.md](translations/pg-13479-descripcion-geografica-historica-y/translation.md) |
 | 590 | 76.81 | DONE | `pg-10480-kauppa-lopo` | Kauppa-Lopo | Minna Canth | `fi` | 9,634 | Scarce/Partial | [PG #10480](https://www.gutenberg.org/ebooks/10480) | [translation.md](translations/pg-10480-kauppa-lopo/translation.md) |
+| 1232 | 76.03 | DONE | `pg-21802-yntemoca-yntlacamecayo-yn-tlahtoqu` | Yntemoca yntlacamecayo, yn tlahtoque yn teteuhctin yn ompa tlaca ypan al | Domingo Francisco de San Antón Muñón | `nah` | tbd | Unverified | [PG #21802](https://www.gutenberg.org/ebooks/21802) | [translation.md](translations/pg-21802-yntemoca-yntlacamecayo-yn-tlahtoqu/translation.md) |
 | 1757 | 75.50 | DONE | `pg-15624-trisagio-quen-carcararag` | Trisagio Quen Carcararag | Justo Claudio Fojas | `ilo` | tbd | Unverified | [PG #15624](https://www.gutenberg.org/ebooks/15624) | [translation.md](translations/pg-15624-trisagio-quen-carcararag/translation.md) |
 | 2126 | 75.06 | DONE | `pg-10492-agnes` | Agnes | Minna Canth | `fi` | 16,635 | Scarce/Partial | [PG #10492](https://www.gutenberg.org/ebooks/10492) | [translation.md](translations/pg-10492-agnes/translation.md) |
 | 3519 | 73.70 | DONE | `pg-43007-tribute-to-michael-hart` | Tribute to Michael Hart | Majid AlHydar | `ar` | tbd | Unverified | [PG #43007](https://www.gutenberg.org/ebooks/43007) | [translation.md](translations/pg-43007-tribute-to-michael-hart/translation.md) |
