@@ -1,0 +1,18 @@
+{
+  "book_id": "pg-44217-libahunt-draama-wiies-vaatuses",
+  "title": "Libahunt: Draama wiies vaatuses",
+  "author": "August Kitzberg",
+  "source_id": 44217,
+  "source_url": "https://www.gutenberg.org/cache/epub/44217/pg44217.txt",
+  "source_sha256": "eee101c878154682c853f2d6eadb1c8565a2e975a4976444baa73a40d60ae255",
+  "source_language": "et",
+  "source_word_count": 12293,
+  "en_equiv_words_expected": 12293,
+  "translated_word_count": 15889,
+  "chapter_count_source": 5,
+  "chapter_count_translated": 7,
+  "translator_handle": "ambientchiefbridge-cmd",
+  "model": "gemini-4-neon",
+  "license": "CC0-1.0",
+  "completed_at_utc": "2026-12-09T17:00:57Z"
+}
