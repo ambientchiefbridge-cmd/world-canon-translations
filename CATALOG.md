@@ -1,6 +1,6 @@
 # World Canon Translation Catalog
 
-Updated: 2026-12-09 17:02 UTC | Total works: **12,576** (120 pre-verified Tier-1, 12,456 lazy-verified backlog) | Audited vs English catalogs: **270** (**210** verified untranslated, **58** with English editions found) | Languages: **43** | Open: **12,543** | Claimed/In Review: **0** | Completed: **33**
+Updated: 2026-12-09 17:45 UTC | Total works: **12,576** (120 pre-verified Tier-1, 12,456 lazy-verified backlog) | Audited vs English catalogs: **270** (**210** verified untranslated, **58** with English editions found) | Languages: **43** | Open: **12,542** | Claimed/In Review: **0** | Completed: **34**
 
 Scores combine six weighted factors (`0-100`): Translation Gap (`30%`), Cultural Significance (`25%`), Intellectual Value (`15%`), Language Diversity (`10%`), Text Quality (`10%`), and Tractability (`10%`). See [docs/RANKING_METHODOLOGY.md](docs/RANKING_METHODOLOGY.md).
 
@@ -52,7 +52,7 @@ python tools/desk.py list --verified-only --top 50
 | `ceb` | 2 | 2 | 0 | 0 |
 | `gla` | 2 | 0 | 2 | 0 |
 | `ar` | 1 | 1 | 0 | 1 |
-| `br` | 1 | 1 | 0 | 0 |
+| `br` | 1 | 1 | 0 | 1 |
 | `et` | 1 | 1 | 0 | 1 |
 | `ilo` | 1 | 1 | 0 | 1 |
 | `myn` | 1 | 1 | 0 | 1 |
@@ -90,6 +90,7 @@ python tools/desk.py list --verified-only --top 50
 | 1757 | 75.50 | DONE | `pg-15624-trisagio-quen-carcararag` | Trisagio Quen Carcararag | Justo Claudio Fojas | `ilo` | tbd | Unverified | [PG #15624](https://www.gutenberg.org/ebooks/15624) | [translation.md](translations/pg-15624-trisagio-quen-carcararag/translation.md) |
 | 2126 | 75.06 | DONE | `pg-10492-agnes` | Agnes | Minna Canth | `fi` | 16,635 | Scarce/Partial | [PG #10492](https://www.gutenberg.org/ebooks/10492) | [translation.md](translations/pg-10492-agnes/translation.md) |
 | 2649 | 74.50 | DONE | `pg-15309-rabinal-achi-vepu-xahoh-tun-u-bi-x` | Rabinal-Achi vepu Xahoh-tun u bi xahoh rech vae tinamit Rabinal | abbé Brasseur de Bourbourg | `myn` | tbd | Unverified | [PG #15309](https://www.gutenberg.org/ebooks/15309) | [translation.md](translations/pg-15309-rabinal-achi-vepu-xahoh-tun-u-bi-x/translation.md) |
+| 2812 | 74.36 | DONE | `pg-23685-sarmoniou-an-aotrou-quere` | Sarmoniou an Aotrou Quere | Jean Quéré | `br` | tbd | Unverified | [PG #23685](https://www.gutenberg.org/ebooks/23685) | [translation.md](translations/pg-23685-sarmoniou-an-aotrou-quere/translation.md) |
 | 3334 | 73.88 | DONE | `pg-44217-libahunt-draama-wiies-vaatuses` | Libahunt: Draama wiies vaatuses | August Kitzberg | `et` | tbd | Unverified | [PG #44217](https://www.gutenberg.org/ebooks/44217) | [translation.md](translations/pg-44217-libahunt-draama-wiies-vaatuses/translation.md) |
 | 3519 | 73.70 | DONE | `pg-43007-tribute-to-michael-hart` | Tribute to Michael Hart | Majid AlHydar | `ar` | tbd | Unverified | [PG #43007](https://www.gutenberg.org/ebooks/43007) | [translation.md](translations/pg-43007-tribute-to-michael-hart/translation.md) |
 | 5447 | 72.08 | DONE | `pg-17544-lou-catounet-gascoun` | Lou catounet gascoun | Guillaume Ader | `oc` | tbd | Unverified | [PG #17544](https://www.gutenberg.org/ebooks/17544) | [translation.md](translations/pg-17544-lou-catounet-gascoun/translation.md) |
@@ -98,7 +99,7 @@ python tools/desk.py list --verified-only --top 50
 | 12381 | 60.81 | DONE | `pg-14816-la-mare-balena` | La Mare-Balena | Víctor Català | `ca` | 22,823 | Verified Untranslated (US-only PD) | [PG #14816](https://www.gutenberg.org/ebooks/14816) | [translation.md](translations/pg-14816-la-mare-balena/translation.md) |
 | 12571 | 34.70 | DONE | `pg-13264-zalacain-el-aventurero-historia-de` | Zalacaín El Aventurero (Historia de las buenas andanzas y fortunas de Ma | Pío Baroja | `es` | 44,493 | Modern exists (US-only PD) | [PG #13264](https://www.gutenberg.org/ebooks/13264) | [translation.md](translations/pg-13264-zalacain-el-aventurero-historia-de/translation.md) |
 
-## Top 250 Ranked Open Works (of 12,543 open)
+## Top 250 Ranked Open Works (of 12,542 open)
 
 | Rank | Score | Status | Book ID | Title | Author | Lang | Est. Words | Gap | Source | Translation |
 |---:|---:|---|---|---|---|---|---:|---|---|---|

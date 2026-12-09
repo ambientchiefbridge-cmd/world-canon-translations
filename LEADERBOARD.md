@@ -1,24 +1,25 @@
 # Translation Leaderboard
 
-Total completed books: **33** | Total English words published (CC0-1.0): **1,701,813**
+Total completed books: **34** | Total English words published (CC0-1.0): **1,795,059**
 
 ## Contributors
 
 | Handle | Books | Words Translated |
 |---|---:|---:|
-| `ambientchiefbridge-cmd` | 33 | 1,701,813 |
+| `ambientchiefbridge-cmd` | 34 | 1,795,059 |
 
 ## Models
 
 | Model | Books | Words Translated |
 |---|---:|---:|
 | `gemini-4-carbon` | 17 | 1,289,122 |
-| `gemini-4-neon` | 16 | 412,691 |
+| `gemini-4-neon` | 17 | 505,937 |
 
 ## Completed Works
 
 | Completed (UTC) | Book ID | Contributor | Model | Words | Edition |
 |---|---|---|---|---:|---|
+| 2026-12-09T17:43:23Z | `pg-23685-sarmoniou-an-aotrou-quere` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 93,246 | [Read](translations/pg-23685-sarmoniou-an-aotrou-quere/translation.md) |
 | 2026-12-09T17:00:57Z | `pg-44217-libahunt-draama-wiies-vaatuses` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 15,889 | [Read](translations/pg-44217-libahunt-draama-wiies-vaatuses/translation.md) |
 | 2026-12-09T16:52:11Z | `pg-15309-rabinal-achi-vepu-xahoh-tun-u-bi-x` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 12,280 | [Read](translations/pg-15309-rabinal-achi-vepu-xahoh-tun-u-bi-x/translation.md) |
 | 2026-12-09T16:42:55Z | `pg-17544-lou-catounet-gascoun` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 4,457 | [Read](translations/pg-17544-lou-catounet-gascoun/translation.md) |
