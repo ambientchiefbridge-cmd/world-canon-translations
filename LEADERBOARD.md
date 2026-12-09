@@ -1,24 +1,25 @@
 # Translation Leaderboard
 
-Total completed books: **26** | Total English words published (CC0-1.0): **1,643,859**
+Total completed books: **27** | Total English words published (CC0-1.0): **1,659,269**
 
 ## Contributors
 
 | Handle | Books | Words Translated |
 |---|---:|---:|
-| `ambientchiefbridge-cmd` | 26 | 1,643,859 |
+| `ambientchiefbridge-cmd` | 27 | 1,659,269 |
 
 ## Models
 
 | Model | Books | Words Translated |
 |---|---:|---:|
 | `gemini-4-carbon` | 17 | 1,289,122 |
-| `gemini-4-neon` | 9 | 354,737 |
+| `gemini-4-neon` | 10 | 370,147 |
 
 ## Completed Works
 
 | Completed (UTC) | Book ID | Contributor | Model | Words | Edition |
 |---|---|---|---|---:|---|
+| 2026-12-09T11:06:05Z | `pg-36095-o-aytokrator-irakleios` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 15,410 | [Read](translations/pg-36095-o-aytokrator-irakleios/translation.md) |
 | 2026-12-09T07:04:40Z | `pg-32791-consideracoes-sobre-a-philosophia` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 8,061 | [Read](translations/pg-32791-consideracoes-sobre-a-philosophia/translation.md) |
 | 2026-12-09T03:51:01Z | `pg-47092-historia-de-la-decadencia-de-espan` | `ambientchiefbridge-cmd` | `gemini-4-carbon` | 244,097 | [Read](translations/pg-47092-historia-de-la-decadencia-de-espan/translation.md) |
 | 2026-12-09T03:15:17Z | `pg-78200-vanhempieni-romaani` | `ambientchiefbridge-cmd` | `gemini-4-carbon` | 187,292 | [Read](translations/pg-78200-vanhempieni-romaani/translation.md) |

@@ -1,6 +1,6 @@
 # World Canon Translation Catalog
 
-Updated: 2026-12-09 07:05 UTC | Total works: **12,576** (120 pre-verified Tier-1, 12,456 lazy-verified backlog) | Audited vs English catalogs: **270** (**210** verified untranslated, **58** with English editions found) | Languages: **43** | Open: **12,550** | Claimed/In Review: **0** | Completed: **26**
+Updated: 2026-12-09 11:07 UTC | Total works: **12,576** (120 pre-verified Tier-1, 12,456 lazy-verified backlog) | Audited vs English catalogs: **270** (**210** verified untranslated, **58** with English editions found) | Languages: **43** | Open: **12,549** | Claimed/In Review: **0** | Completed: **27**
 
 Scores combine six weighted factors (`0-100`): Translation Gap (`30%`), Cultural Significance (`25%`), Intellectual Value (`15%`), Language Diversity (`10%`), Text Quality (`10%`), and Tractability (`10%`). See [docs/RANKING_METHODOLOGY.md](docs/RANKING_METHODOLOGY.md).
 
@@ -26,7 +26,7 @@ python tools/desk.py list --verified-only --top 50
 | `hu` | 566 | 362 | 200 | 4 |
 | `zh` | 398 | 325 | 69 | 0 |
 | `sv` | 219 | 156 | 63 | 0 |
-| `el` | 101 | 82 | 15 | 1 |
+| `el` | 101 | 82 | 15 | 2 |
 | `ca` | 86 | 84 | 2 | 1 |
 | `da` | 77 | 50 | 22 | 0 |
 | `la` | 70 | 16 | 44 | 1 |
@@ -71,6 +71,7 @@ python tools/desk.py list --verified-only --top 50
 | 5 | 87.72 | DONE | `pg-75035-az-elet-kapuja` | Az élet kapuja | Ferenc Herczeg | `hu` | 24,648 | Verified Untranslated | [PG #75035](https://www.gutenberg.org/ebooks/75035) | [translation.md](translations/pg-75035-az-elet-kapuja/translation.md) |
 | 6 | 87.33 | DONE | `pg-51045-ephemerides-barometricae-mutinense` | Ephemerides Barometricae Mutinenses (anni M.DC.XCIV) Cum Disquisitione C | Bernardino Ramazzini | `la` | 20,432 | Verified Untranslated | [PG #51045](https://www.gutenberg.org/ebooks/51045) | [translation.md](translations/pg-51045-ephemerides-barometricae-mutinense/translation.md) |
 | 7 | 87.14 | DONE | `pg-75894-amerikan-ensimaiset-suomalaiset` | Amerikan ensimäiset suomalaiset | S. (Salomon) Ilmonen | `fi` | 18,494 | Verified Untranslated | [PG #75894](https://www.gutenberg.org/ebooks/75894) | [translation.md](translations/pg-75894-amerikan-ensimaiset-suomalaiset/translation.md) |
+| 8 | 86.92 | DONE | `pg-36095-o-aytokrator-irakleios` | Ο Αυτοκράτωρ Ηράκλειος | Paulos Karolides | `el` | 17,594 | Verified Untranslated | [PG #36095](https://www.gutenberg.org/ebooks/36095) | [translation.md](translations/pg-36095-o-aytokrator-irakleios/translation.md) |
 | 10 | 86.20 | DONE | `pg-64099-kolttain-mailta-kansatieteellisia` | Kolttain mailta: Kansatieteellisiä kuvauksia Kuollan-Lapista | Samuli Paulaharju | `fi` | 44,336 | Verified Untranslated | [PG #64099](https://www.gutenberg.org/ebooks/64099) | [translation.md](translations/pg-64099-kolttain-mailta-kansatieteellisia/translation.md) |
 | 11 | 86.03 | DONE | `pg-31434-i-vavylonia-i-i-kata-topoys-diafth` | Η Βαβυλωνία ή η κατά τόπους διαφθορά της ελληνικής γλώσσης Κωμωδία εις π | D. K. (Demetrios Konstantinou) Vyzan | `el` | 16,111 | Verified Untranslated | [PG #31434](https://www.gutenberg.org/ebooks/31434) | [translation.md](translations/pg-31434-i-vavylonia-i-i-kata-topoys-diafth/translation.md) |
 | 12 | 85.80 | DONE | `pg-47482-puhtauden-ihanne` | Puhtauden ihanne | Arvid Järnefelt | `fi` | 19,428 | Verified Untranslated | [PG #47482](https://www.gutenberg.org/ebooks/47482) | [translation.md](translations/pg-47482-puhtauden-ihanne/translation.md) |
@@ -91,11 +92,10 @@ python tools/desk.py list --verified-only --top 50
 | 12381 | 60.81 | DONE | `pg-14816-la-mare-balena` | La Mare-Balena | Víctor Català | `ca` | 22,823 | Verified Untranslated (US-only PD) | [PG #14816](https://www.gutenberg.org/ebooks/14816) | [translation.md](translations/pg-14816-la-mare-balena/translation.md) |
 | 12571 | 34.70 | DONE | `pg-13264-zalacain-el-aventurero-historia-de` | Zalacaín El Aventurero (Historia de las buenas andanzas y fortunas de Ma | Pío Baroja | `es` | 44,493 | Modern exists (US-only PD) | [PG #13264](https://www.gutenberg.org/ebooks/13264) | [translation.md](translations/pg-13264-zalacain-el-aventurero-historia-de/translation.md) |
 
-## Top 250 Ranked Open Works (of 12,550 open)
+## Top 250 Ranked Open Works (of 12,549 open)
 
 | Rank | Score | Status | Book ID | Title | Author | Lang | Est. Words | Gap | Source | Translation |
 |---:|---:|---|---|---|---|---|---:|---|---|---|
-| 8 | 86.92 | OPEN | `pg-36095-o-aytokrator-irakleios` | Ο Αυτοκράτωρ Ηράκλειος | Paulos Karolides | `el` | 17,594 | Verified Untranslated | [PG #36095](https://www.gutenberg.org/ebooks/36095) | - |
 | 9 | 86.37 | OPEN | `pg-27546-kulonfele-magyarok-meg-egyeb-nepek` | Különféle magyarok meg egyéb népek | István Tömörkény | `hu` | 38,626 | Verified Untranslated | [PG #27546](https://www.gutenberg.org/ebooks/27546) | - |
 | 15 | 85.09 | OPEN | `pg-17583-els-herois` | Els Herois | Prudenci Bertrana | `ca` | 28,889 | Verified Untranslated | [PG #17583](https://www.gutenberg.org/ebooks/17583) | - |
 | 16 | 84.83 | OPEN | `pg-50951-kirkkopuheet` | Kirkkopuheet | Arvid Järnefelt | `fi` | tbd | Verified Untranslated | [PG #50951](https://www.gutenberg.org/ebooks/50951) | - |
@@ -345,3 +345,4 @@ python tools/desk.py list --verified-only --top 50
 | 267 | 78.02 | OPEN | `pg-49688-suomen-herannaisyyden-historia-xix` | Suomen herännäisyyden historia XIX:llä vuosisadalla I. 1796-1835 | Mauno Rosendal | `fi` | tbd | Unverified | [PG #49688](https://www.gutenberg.org/ebooks/49688) | - |
 | 268 | 78.02 | OPEN | `pg-49857-suomen-herannaisyyden-historia-xix` | Suomen herännäisyyden historia XIX:llä vuosisadalla IV. 1853-1900 | Mauno Rosendal | `fi` | tbd | Unverified | [PG #49857](https://www.gutenberg.org/ebooks/49857) | - |
 | 269 | 78.01 | OPEN | `pg-29996-manifesto-dos-estudantes-da-univer` | Manifesto dos Estudantes da Universidade de Coimbra á opinião illustrada | Antero de Quental | `pt` | tbd | Unverified | [PG #29996](https://www.gutenberg.org/ebooks/29996) | - |
+| 270 | 78.01 | OPEN | `pg-32872-liga-patriotica-do-norte` | Liga Patriotica do Norte | Antero de Quental | `pt` | tbd | Unverified | [PG #32872](https://www.gutenberg.org/ebooks/32872) | - |
