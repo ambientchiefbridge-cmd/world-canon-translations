@@ -1,24 +1,25 @@
 # Translation Leaderboard
 
-Total completed books: **27** | Total English words published (CC0-1.0): **1,659,269**
+Total completed books: **28** | Total English words published (CC0-1.0): **1,661,426**
 
 ## Contributors
 
 | Handle | Books | Words Translated |
 |---|---:|---:|
-| `ambientchiefbridge-cmd` | 27 | 1,659,269 |
+| `ambientchiefbridge-cmd` | 28 | 1,661,426 |
 
 ## Models
 
 | Model | Books | Words Translated |
 |---|---:|---:|
 | `gemini-4-carbon` | 17 | 1,289,122 |
-| `gemini-4-neon` | 10 | 370,147 |
+| `gemini-4-neon` | 11 | 372,304 |
 
 ## Completed Works
 
 | Completed (UTC) | Book ID | Contributor | Model | Words | Edition |
 |---|---|---|---|---:|---|
+| 2026-12-09T16:33:07Z | `pg-43007-tribute-to-michael-hart` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 2,157 | [Read](translations/pg-43007-tribute-to-michael-hart/translation.md) |
 | 2026-12-09T11:06:05Z | `pg-36095-o-aytokrator-irakleios` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 15,410 | [Read](translations/pg-36095-o-aytokrator-irakleios/translation.md) |
 | 2026-12-09T07:04:40Z | `pg-32791-consideracoes-sobre-a-philosophia` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 8,061 | [Read](translations/pg-32791-consideracoes-sobre-a-philosophia/translation.md) |
 | 2026-12-09T03:51:01Z | `pg-47092-historia-de-la-decadencia-de-espan` | `ambientchiefbridge-cmd` | `gemini-4-carbon` | 244,097 | [Read](translations/pg-47092-historia-de-la-decadencia-de-espan/translation.md) |

@@ -1,6 +1,6 @@
 # World Canon Translation Catalog
 
-Updated: 2026-12-09 11:07 UTC | Total works: **12,576** (120 pre-verified Tier-1, 12,456 lazy-verified backlog) | Audited vs English catalogs: **270** (**210** verified untranslated, **58** with English editions found) | Languages: **43** | Open: **12,549** | Claimed/In Review: **0** | Completed: **27**
+Updated: 2026-12-09 16:34 UTC | Total works: **12,576** (120 pre-verified Tier-1, 12,456 lazy-verified backlog) | Audited vs English catalogs: **270** (**210** verified untranslated, **58** with English editions found) | Languages: **43** | Open: **12,548** | Claimed/In Review: **0** | Completed: **28**
 
 Scores combine six weighted factors (`0-100`): Translation Gap (`30%`), Cultural Significance (`25%`), Intellectual Value (`15%`), Language Diversity (`10%`), Text Quality (`10%`), and Tractability (`10%`). See [docs/RANKING_METHODOLOGY.md](docs/RANKING_METHODOLOGY.md).
 
@@ -51,7 +51,7 @@ python tools/desk.py list --verified-only --top 50
 | `sr` | 3 | 3 | 0 | 0 |
 | `ceb` | 2 | 2 | 0 | 0 |
 | `gla` | 2 | 0 | 2 | 0 |
-| `ar` | 1 | 1 | 0 | 0 |
+| `ar` | 1 | 1 | 0 | 1 |
 | `br` | 1 | 1 | 0 | 0 |
 | `et` | 1 | 1 | 0 | 0 |
 | `ilo` | 1 | 1 | 0 | 0 |
@@ -87,12 +87,13 @@ python tools/desk.py list --verified-only --top 50
 | 315 | 77.73 | DONE | `pg-13479-descripcion-geografica-historica-y` | Descripción Geografica, Histórica y Estadística de Bolivia, Tomo 1. | Alcide Dessalines d' Orbigny | `es` | 106,260 | Verified Untranslated | [PG #13479](https://www.gutenberg.org/ebooks/13479) | [translation.md](translations/pg-13479-descripcion-geografica-historica-y/translation.md) |
 | 590 | 76.81 | DONE | `pg-10480-kauppa-lopo` | Kauppa-Lopo | Minna Canth | `fi` | 9,634 | Scarce/Partial | [PG #10480](https://www.gutenberg.org/ebooks/10480) | [translation.md](translations/pg-10480-kauppa-lopo/translation.md) |
 | 2126 | 75.06 | DONE | `pg-10492-agnes` | Agnes | Minna Canth | `fi` | 16,635 | Scarce/Partial | [PG #10492](https://www.gutenberg.org/ebooks/10492) | [translation.md](translations/pg-10492-agnes/translation.md) |
+| 3519 | 73.70 | DONE | `pg-43007-tribute-to-michael-hart` | Tribute to Michael Hart | Majid AlHydar | `ar` | tbd | Unverified | [PG #43007](https://www.gutenberg.org/ebooks/43007) | [translation.md](translations/pg-43007-tribute-to-michael-hart/translation.md) |
 | 11047 | 66.60 | DONE | `pg-23796-de-geschiedenis-van-woutertje-piet` | De Geschiedenis van Woutertje Pieterse, Deel 1 Uit de 'ideen' verzameld | Multatuli | `nl` | 105,646 | Archaic PD | [PG #23796](https://www.gutenberg.org/ebooks/23796) | [translation.md](translations/pg-23796-de-geschiedenis-van-woutertje-piet/translation.md) |
 | 12314 | 61.60 | DONE | `pg-45966-eurico-o-presbytero` | Eurico, o presbytero | Alexandre Herculano | `pt` | 57,745 | Modern exists | [PG #45966](https://www.gutenberg.org/ebooks/45966) | [translation.md](translations/pg-45966-eurico-o-presbytero/translation.md) |
 | 12381 | 60.81 | DONE | `pg-14816-la-mare-balena` | La Mare-Balena | Víctor Català | `ca` | 22,823 | Verified Untranslated (US-only PD) | [PG #14816](https://www.gutenberg.org/ebooks/14816) | [translation.md](translations/pg-14816-la-mare-balena/translation.md) |
 | 12571 | 34.70 | DONE | `pg-13264-zalacain-el-aventurero-historia-de` | Zalacaín El Aventurero (Historia de las buenas andanzas y fortunas de Ma | Pío Baroja | `es` | 44,493 | Modern exists (US-only PD) | [PG #13264](https://www.gutenberg.org/ebooks/13264) | [translation.md](translations/pg-13264-zalacain-el-aventurero-historia-de/translation.md) |
 
-## Top 250 Ranked Open Works (of 12,549 open)
+## Top 250 Ranked Open Works (of 12,548 open)
 
 | Rank | Score | Status | Book ID | Title | Author | Lang | Est. Words | Gap | Source | Translation |
 |---:|---:|---|---|---|---|---|---:|---|---|---|
