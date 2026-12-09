@@ -1,24 +1,25 @@
 # Translation Leaderboard
 
-Total completed books: **31** | Total English words published (CC0-1.0): **1,673,644**
+Total completed books: **32** | Total English words published (CC0-1.0): **1,685,924**
 
 ## Contributors
 
 | Handle | Books | Words Translated |
 |---|---:|---:|
-| `ambientchiefbridge-cmd` | 31 | 1,673,644 |
+| `ambientchiefbridge-cmd` | 32 | 1,685,924 |
 
 ## Models
 
 | Model | Books | Words Translated |
 |---|---:|---:|
 | `gemini-4-carbon` | 17 | 1,289,122 |
-| `gemini-4-neon` | 14 | 384,522 |
+| `gemini-4-neon` | 15 | 396,802 |
 
 ## Completed Works
 
 | Completed (UTC) | Book ID | Contributor | Model | Words | Edition |
 |---|---|---|---|---:|---|
+| 2026-12-09T16:52:11Z | `pg-15309-rabinal-achi-vepu-xahoh-tun-u-bi-x` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 12,280 | [Read](translations/pg-15309-rabinal-achi-vepu-xahoh-tun-u-bi-x/translation.md) |
 | 2026-12-09T16:42:55Z | `pg-17544-lou-catounet-gascoun` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 4,457 | [Read](translations/pg-17544-lou-catounet-gascoun/translation.md) |
 | 2026-12-09T16:39:47Z | `pg-21802-yntemoca-yntlacamecayo-yn-tlahtoqu` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 3,911 | [Read](translations/pg-21802-yntemoca-yntlacamecayo-yn-tlahtoqu/translation.md) |
 | 2026-12-09T16:36:08Z | `pg-15624-trisagio-quen-carcararag` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 3,850 | [Read](translations/pg-15624-trisagio-quen-carcararag/translation.md) |
