@@ -1,0 +1,18 @@
+{
+  "book_id": "pg-15309-rabinal-achi-vepu-xahoh-tun-u-bi-x",
+  "title": "Rabinal-Achi vepu Xahoh-tun u bi xahoh rech vae tinamit Rabinal",
+  "author": "abbé Brasseur de Bourbourg",
+  "source_id": 15309,
+  "source_url": "https://www.gutenberg.org/cache/epub/15309/pg15309.txt",
+  "source_sha256": "d2a4f5b0626d161f7226aa336df35cdd77e0aa6ba93ff42d5599c8fbd474984c",
+  "source_language": "myn",
+  "source_word_count": 9408,
+  "en_equiv_words_expected": 9408,
+  "translated_word_count": 12280,
+  "chapter_count_source": 1,
+  "chapter_count_translated": 51,
+  "translator_handle": "ambientchiefbridge-cmd",
+  "model": "gemini-4-neon",
+  "license": "CC0-1.0",
+  "completed_at_utc": "2026-12-09T16:52:11Z"
+}
