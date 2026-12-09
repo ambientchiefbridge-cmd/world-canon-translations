@@ -1,0 +1,18 @@
+{
+  "book_id": "pg-21802-yntemoca-yntlacamecayo-yn-tlahtoqu",
+  "title": "Yntemoca yntlacamecayo, yn tlahtoque yn teteuhctin yn ompa tlaca ypan altepetl culhuacan yhuan nican tlahtoque teteuhctin yn ipan in tlaca huey altepetl mexico tenochtitlan Oquitlallitiaque yn tlahtoque teteuhctin culhuacan",
+  "author": "Domingo Francisco de San Antón Muñón Chimalpahin Cuauhtlehuanitzin",
+  "source_id": 21802,
+  "source_url": "https://www.gutenberg.org/cache/epub/21802/pg21802.txt",
+  "source_sha256": "be052c6d053ea9ae0ec01a500866cf97a55de5f6340798f28d500b1df8ad4b47",
+  "source_language": "nah",
+  "source_word_count": 3301,
+  "en_equiv_words_expected": 3301,
+  "translated_word_count": 3911,
+  "chapter_count_source": 1,
+  "chapter_count_translated": 5,
+  "translator_handle": "ambientchiefbridge-cmd",
+  "model": "gemini-4-neon",
+  "license": "CC0-1.0",
+  "completed_at_utc": "2026-12-09T16:39:47Z"
+}
