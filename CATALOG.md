@@ -1,6 +1,6 @@
 # World Canon Translation Catalog
 
-Updated: 2026-12-09 16:41 UTC | Total works: **12,576** (120 pre-verified Tier-1, 12,456 lazy-verified backlog) | Audited vs English catalogs: **270** (**210** verified untranslated, **58** with English editions found) | Languages: **43** | Open: **12,546** | Claimed/In Review: **0** | Completed: **30**
+Updated: 2026-12-09 16:44 UTC | Total works: **12,576** (120 pre-verified Tier-1, 12,456 lazy-verified backlog) | Audited vs English catalogs: **270** (**210** verified untranslated, **58** with English editions found) | Languages: **43** | Open: **12,544** | Claimed/In Review: **1** | Completed: **31**
 
 Scores combine six weighted factors (`0-100`): Translation Gap (`30%`), Cultural Significance (`25%`), Intellectual Value (`15%`), Language Diversity (`10%`), Text Quality (`10%`), and Tractability (`10%`). See [docs/RANKING_METHODOLOGY.md](docs/RANKING_METHODOLOGY.md).
 
@@ -57,13 +57,14 @@ python tools/desk.py list --verified-only --top 50
 | `ilo` | 1 | 1 | 0 | 1 |
 | `myn` | 1 | 1 | 0 | 0 |
 | `nah` | 1 | 1 | 0 | 1 |
-| `oc` | 1 | 1 | 0 | 0 |
+| `oc` | 1 | 1 | 0 | 1 |
 | `sa` | 1 | 0 | 1 | 0 |
 
 ## Completed & Active Works
 
 | Rank | Score | Status | Book ID | Title | Author | Lang | Est. Words | Gap | Source | Translation |
 |---:|---:|---|---|---|---|---|---:|---|---|---|
+| 2649 | 74.50 | [CLAIMED](https://github.com/ambientchiefbridge-cmd/world-canon-translations/issues/63) | `pg-15309-rabinal-achi-vepu-xahoh-tun-u-bi-x` | Rabinal-Achi vepu Xahoh-tun u bi xahoh rech vae tinamit Rabinal | abbé Brasseur de Bourbourg | `myn` | tbd | Unverified | [PG #15309](https://www.gutenberg.org/ebooks/15309) | - |
 | 1 | 89.30 | DONE | `pg-13445-suomalaisia-kirjailijoita` | Suomalaisia kirjailijoita | Eino Leino | `fi` | 41,049 | Verified Untranslated | [PG #13445](https://www.gutenberg.org/ebooks/13445) | [translation.md](translations/pg-13445-suomalaisia-kirjailijoita/translation.md) |
 | 2 | 88.84 | DONE | `pg-32791-consideracoes-sobre-a-philosophia` | Considerações sobre a Philosophia da Historia Litteraria Portugueza (a p | Antero de Quental | `pt` | 8,704 | Verified Untranslated | [PG #32791](https://www.gutenberg.org/ebooks/32791) | [translation.md](translations/pg-32791-consideracoes-sobre-a-philosophia/translation.md) |
 | 3 | 88.12 | DONE | `pg-14267-heraamiseni` | Heräämiseni | Arvid Järnefelt | `fi` | 35,370 | Verified Untranslated | [PG #14267](https://www.gutenberg.org/ebooks/14267) | [translation.md](translations/pg-14267-heraamiseni/translation.md) |
@@ -90,12 +91,13 @@ python tools/desk.py list --verified-only --top 50
 | 1757 | 75.50 | DONE | `pg-15624-trisagio-quen-carcararag` | Trisagio Quen Carcararag | Justo Claudio Fojas | `ilo` | tbd | Unverified | [PG #15624](https://www.gutenberg.org/ebooks/15624) | [translation.md](translations/pg-15624-trisagio-quen-carcararag/translation.md) |
 | 2126 | 75.06 | DONE | `pg-10492-agnes` | Agnes | Minna Canth | `fi` | 16,635 | Scarce/Partial | [PG #10492](https://www.gutenberg.org/ebooks/10492) | [translation.md](translations/pg-10492-agnes/translation.md) |
 | 3519 | 73.70 | DONE | `pg-43007-tribute-to-michael-hart` | Tribute to Michael Hart | Majid AlHydar | `ar` | tbd | Unverified | [PG #43007](https://www.gutenberg.org/ebooks/43007) | [translation.md](translations/pg-43007-tribute-to-michael-hart/translation.md) |
+| 5447 | 72.08 | DONE | `pg-17544-lou-catounet-gascoun` | Lou catounet gascoun | Guillaume Ader | `oc` | tbd | Unverified | [PG #17544](https://www.gutenberg.org/ebooks/17544) | [translation.md](translations/pg-17544-lou-catounet-gascoun/translation.md) |
 | 11047 | 66.60 | DONE | `pg-23796-de-geschiedenis-van-woutertje-piet` | De Geschiedenis van Woutertje Pieterse, Deel 1 Uit de 'ideen' verzameld | Multatuli | `nl` | 105,646 | Archaic PD | [PG #23796](https://www.gutenberg.org/ebooks/23796) | [translation.md](translations/pg-23796-de-geschiedenis-van-woutertje-piet/translation.md) |
 | 12314 | 61.60 | DONE | `pg-45966-eurico-o-presbytero` | Eurico, o presbytero | Alexandre Herculano | `pt` | 57,745 | Modern exists | [PG #45966](https://www.gutenberg.org/ebooks/45966) | [translation.md](translations/pg-45966-eurico-o-presbytero/translation.md) |
 | 12381 | 60.81 | DONE | `pg-14816-la-mare-balena` | La Mare-Balena | Víctor Català | `ca` | 22,823 | Verified Untranslated (US-only PD) | [PG #14816](https://www.gutenberg.org/ebooks/14816) | [translation.md](translations/pg-14816-la-mare-balena/translation.md) |
 | 12571 | 34.70 | DONE | `pg-13264-zalacain-el-aventurero-historia-de` | Zalacaín El Aventurero (Historia de las buenas andanzas y fortunas de Ma | Pío Baroja | `es` | 44,493 | Modern exists (US-only PD) | [PG #13264](https://www.gutenberg.org/ebooks/13264) | [translation.md](translations/pg-13264-zalacain-el-aventurero-historia-de/translation.md) |
 
-## Top 250 Ranked Open Works (of 12,546 open)
+## Top 250 Ranked Open Works (of 12,544 open)
 
 | Rank | Score | Status | Book ID | Title | Author | Lang | Est. Words | Gap | Source | Translation |
 |---:|---:|---|---|---|---|---|---:|---|---|---|

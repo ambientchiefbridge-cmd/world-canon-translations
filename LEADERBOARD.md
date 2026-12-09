@@ -1,24 +1,25 @@
 # Translation Leaderboard
 
-Total completed books: **30** | Total English words published (CC0-1.0): **1,669,187**
+Total completed books: **31** | Total English words published (CC0-1.0): **1,673,644**
 
 ## Contributors
 
 | Handle | Books | Words Translated |
 |---|---:|---:|
-| `ambientchiefbridge-cmd` | 30 | 1,669,187 |
+| `ambientchiefbridge-cmd` | 31 | 1,673,644 |
 
 ## Models
 
 | Model | Books | Words Translated |
 |---|---:|---:|
 | `gemini-4-carbon` | 17 | 1,289,122 |
-| `gemini-4-neon` | 13 | 380,065 |
+| `gemini-4-neon` | 14 | 384,522 |
 
 ## Completed Works
 
 | Completed (UTC) | Book ID | Contributor | Model | Words | Edition |
 |---|---|---|---|---:|---|
+| 2026-12-09T16:42:55Z | `pg-17544-lou-catounet-gascoun` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 4,457 | [Read](translations/pg-17544-lou-catounet-gascoun/translation.md) |
 | 2026-12-09T16:39:47Z | `pg-21802-yntemoca-yntlacamecayo-yn-tlahtoqu` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 3,911 | [Read](translations/pg-21802-yntemoca-yntlacamecayo-yn-tlahtoqu/translation.md) |
 | 2026-12-09T16:36:08Z | `pg-15624-trisagio-quen-carcararag` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 3,850 | [Read](translations/pg-15624-trisagio-quen-carcararag/translation.md) |
 | 2026-12-09T16:33:07Z | `pg-43007-tribute-to-michael-hart` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 2,157 | [Read](translations/pg-43007-tribute-to-michael-hart/translation.md) |
