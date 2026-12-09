@@ -1,0 +1,18 @@
+{
+  "book_id": "pg-50365-los-raros-obras-completas-vol-vi",
+  "title": "Los Raros Obras Completas Vol. VI",
+  "author": "Rubén Darío",
+  "source_id": 50365,
+  "source_url": "https://www.gutenberg.org/cache/epub/50365/pg50365.txt",
+  "source_sha256": "2f342cf8572c28184ddfb406c6f6420437c7a641339fdbdc27cc70c9601a1da1",
+  "source_language": "es",
+  "source_word_count": 64317,
+  "en_equiv_words_expected": 64317,
+  "translated_word_count": 66621,
+  "chapter_count_source": 3,
+  "chapter_count_translated": 29,
+  "translator_handle": "ambientchiefbridge-cmd",
+  "model": "gemini-4-carbon",
+  "license": "CC0-1.0",
+  "completed_at_utc": "2026-12-09T01:15:58Z"
+}
