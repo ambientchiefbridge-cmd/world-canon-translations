@@ -1,0 +1,74 @@
+{
+  "entries": [
+    {
+      "source": "Ο Αυτοκράτωρ Ηράκλειος",
+      "translation": "The Emperor Heraclius",
+      "notes": "Main title of Paulos Karolides's 1904 biography; use classical English historical forms for Byzantine rulers."
+    },
+    {
+      "source": "Ελληνορωμαϊκόν / Χριστιανικόν Ελληνικόν κράτος του Βυζαντίου",
+      "translation": "Greco-Roman / Christian Greek Empire of Byzantium",
+      "notes": "Preserve Karolides's characteristic 1904 historiographical terminology rather than flattening into generic 'Byzantine'."
+    },
+    {
+      "source": "βασιλεύς και αυτοκράτωρ των Ρωμαίων",
+      "translation": "basileus and emperor of the Romans",
+      "notes": "Official Byzantine imperial title; render 'king and emperor' or italic 'basileus' where protocol is defined."
+    },
+    {
+      "source": "Σύγκλητος βουλή",
+      "translation": "Senate (Synkletos Boule)",
+      "notes": "Imperial advisory council in Constantinople composed of high civil and military dignitaries."
+    },
+    {
+      "source": "έξαρχος",
+      "translation": "exarch",
+      "notes": "Plenipotentiary civil and military governor of an outer Byzantine viceroyalty (such as Africa/Carthage)."
+    },
+    {
+      "source": "Χοσρόης / Σιρόης",
+      "translation": "Chosroes / Siroes",
+      "notes": "Sasanian Shah Khosrow II and his son Kavad II (Siroes); standard English classical spellings matching Greek forms."
+    },
+    {
+      "source": "Σαρβαραζός / Σαραβλαγάς / Σαήν / Ραζάτης",
+      "translation": "Sarbarazas (Shahrbaraz) / Sarablagas / Shahin / Rhazates",
+      "notes": "Persian commanders across 616-628; introduce 'Sarbarazas (Shahrbaraz)' once and maintain uniform spelling throughout."
+    },
+    {
+      "source": "Ατροπατηνή / Γαυζακός (Ταυρίς) / Δεσταγέρδ",
+      "translation": "Atropatene / Gauzakon (Tabriz) / Destagerd (Dastagerd)",
+      "notes": "Key Persian campaign sites in Azerbaijan and Assyria; preserve Karolides's identification of Ganzak with Tabriz."
+    },
+    {
+      "source": "τίμιον ξύλον του Σταυρού",
+      "translation": "Precious Wood of the True Cross",
+      "notes": "Relic seized by Persia from Jerusalem (614) and restored by Heraclius on September 14, 629."
+    },
+    {
+      "source": "καστελλωμένα / παλληκάρια / σκιραμάγγια",
+      "translation": "kastellomena / palikaria / skiramangia",
+      "notes": "Byzantine military realia retained in italic transliteration alongside Karolides's glosses (towered warships, soldier-orderlies, equestrian coats)."
+    },
+    {
+      "source": "Χαγάνος / Άβαροι / Σκλαβηνοί / Χάζαροι",
+      "translation": "Khagan / Avars / Sklavenoi (Slavs) / Khazars",
+      "notes": "Danubian, Balkan, and Steppe peoples participating in the 626 siege and Caucasus alliance."
+    },
+    {
+      "source": "Υπέρμαχος Στρατηγός / Ακάθιστος ύμνος",
+      "translation": "Champion General / Akathist Hymn",
+      "notes": "Liturgical invocation of the Theotokos and the standing thanksgiving office instituted after Constantinople's 626 deliverance."
+    },
+    {
+      "source": "Χίδζρα / Ισλάμ / Ρουμ",
+      "translation": "Hijra / Islam / Rum",
+      "notes": "Karolides's transliterations rendered into standard English historical spellings while flagging 'Rum' (= Romans/Greeks)."
+    },
+    {
+      "source": "πατρίκιος Ρωμαίων / αχειροποίητος εικών",
+      "translation": "Patrician of the Romans / icon not made with human hands",
+      "notes": "Byzantine court dignity conferred on Nicetas (son of Sarbarazas) and the imperial campaign palladium."
+    }
+  ]
+}

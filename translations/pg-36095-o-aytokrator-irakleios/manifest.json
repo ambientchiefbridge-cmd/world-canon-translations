@@ -1,0 +1,18 @@
+{
+  "book_id": "pg-36095-o-aytokrator-irakleios",
+  "title": "Ο Αυτοκράτωρ Ηράκλειος",
+  "author": "Paulos Karolides",
+  "source_id": 36095,
+  "source_url": "https://www.gutenberg.org/cache/epub/36095/pg36095.txt",
+  "source_sha256": "6c5803a9b7b79a5b5a4ac644b2d0065da6b28e28638645d3e3220abdfe4814ae",
+  "source_language": "el",
+  "source_word_count": 17594,
+  "en_equiv_words_expected": 17594,
+  "translated_word_count": 15410,
+  "chapter_count_source": 1,
+  "chapter_count_translated": 17,
+  "translator_handle": "ambientchiefbridge-cmd",
+  "model": "gemini-4-neon",
+  "license": "CC0-1.0",
+  "completed_at_utc": "2026-12-09T11:06:05Z"
+}
