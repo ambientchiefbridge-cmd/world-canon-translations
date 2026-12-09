@@ -1,24 +1,25 @@
 # Translation Leaderboard
 
-Total completed books: **18** | Total English words published (CC0-1.0): **674,722**
+Total completed books: **19** | Total English words published (CC0-1.0): **766,397**
 
 ## Contributors
 
 | Handle | Books | Words Translated |
 |---|---:|---:|
-| `ambientchiefbridge-cmd` | 18 | 674,722 |
+| `ambientchiefbridge-cmd` | 19 | 766,397 |
 
 ## Models
 
 | Model | Books | Words Translated |
 |---|---:|---:|
-| `gemini-4-carbon` | 10 | 328,046 |
+| `gemini-4-carbon` | 11 | 419,721 |
 | `gemini-4-neon` | 8 | 346,676 |
 
 ## Completed Works
 
 | Completed (UTC) | Book ID | Contributor | Model | Words | Edition |
 |---|---|---|---|---:|---|
+| 2026-12-09T00:30:37Z | `pg-24116-diamantstad` | `ambientchiefbridge-cmd` | `gemini-4-carbon` | 91,675 | [Read](translations/pg-24116-diamantstad/translation.md) |
 | 2026-12-08T22:57:54Z | `pg-64099-kolttain-mailta-kansatieteellisia` | `ambientchiefbridge-cmd` | `gemini-4-carbon` | 62,241 | [Read](translations/pg-64099-kolttain-mailta-kansatieteellisia/translation.md) |
 | 2026-12-08T22:20:59Z | `pg-52857-tierras-solares-obras-completas-vo` | `ambientchiefbridge-cmd` | `gemini-4-carbon` | 38,262 | [Read](translations/pg-52857-tierras-solares-obras-completas-vo/translation.md) |
 | 2026-12-08T22:17:25Z | `pg-14267-heraamiseni` | `ambientchiefbridge-cmd` | `gemini-4-carbon` | 48,386 | [Read](translations/pg-14267-heraamiseni/translation.md) |
