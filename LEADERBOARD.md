@@ -1,24 +1,25 @@
 # Translation Leaderboard
 
-Total completed books: **24** | Total English words published (CC0-1.0): **1,391,701**
+Total completed books: **25** | Total English words published (CC0-1.0): **1,635,798**
 
 ## Contributors
 
 | Handle | Books | Words Translated |
 |---|---:|---:|
-| `ambientchiefbridge-cmd` | 24 | 1,391,701 |
+| `ambientchiefbridge-cmd` | 25 | 1,635,798 |
 
 ## Models
 
 | Model | Books | Words Translated |
 |---|---:|---:|
-| `gemini-4-carbon` | 16 | 1,045,025 |
+| `gemini-4-carbon` | 17 | 1,289,122 |
 | `gemini-4-neon` | 8 | 346,676 |
 
 ## Completed Works
 
 | Completed (UTC) | Book ID | Contributor | Model | Words | Edition |
 |---|---|---|---|---:|---|
+| 2026-12-09T03:51:01Z | `pg-47092-historia-de-la-decadencia-de-espan` | `ambientchiefbridge-cmd` | `gemini-4-carbon` | 244,097 | [Read](translations/pg-47092-historia-de-la-decadencia-de-espan/translation.md) |
 | 2026-12-09T03:15:17Z | `pg-78200-vanhempieni-romaani` | `ambientchiefbridge-cmd` | `gemini-4-carbon` | 187,292 | [Read](translations/pg-78200-vanhempieni-romaani/translation.md) |
 | 2026-12-09T02:58:27Z | `pg-61757-tunderkert-szepasszonyok-hosszu-fa` | `ambientchiefbridge-cmd` | `gemini-4-carbon` | 157,876 | [Read](translations/pg-61757-tunderkert-szepasszonyok-hosszu-fa/translation.md) |
 | 2026-12-09T01:15:58Z | `pg-50365-los-raros-obras-completas-vol-vi` | `ambientchiefbridge-cmd` | `gemini-4-carbon` | 66,621 | [Read](translations/pg-50365-los-raros-obras-completas-vol-vi/translation.md) |
