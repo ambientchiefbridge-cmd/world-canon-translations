@@ -1,0 +1,74 @@
+{
+  "entries": [
+    {
+      "source": "tlahtohuani / tlahtoque",
+      "translation": "ruler / rulers (king / kings)",
+      "notes": "Classical Nahuatl royal title ('one who speaks'); glossed as 'Rey' in the Spanish marginalia."
+    },
+    {
+      "source": "teuhctli / teteuhctin",
+      "translation": "lord / lords",
+      "notes": "Nahuatl noble title of high rank, often paired with tlahtohuani."
+    },
+    {
+      "source": "altepetl / huey altepetl",
+      "translation": "city-state (town) / great city-state",
+      "notes": "Literally 'water-mountain', the fundamental Nahua political community."
+    },
+    {
+      "source": "tochtli / acatl / tecpatl / calli",
+      "translation": "Rabbit / Reed / Flint / House",
+      "notes": "The four Nahuatl year-bearer signs of the 52-year Mesoamerican calendar cycle."
+    },
+    {
+      "source": "toxiuhmolpilli",
+      "translation": "Binding of the Years",
+      "notes": "The New Fire ceremony marking the completion of a 52-year cycle (here in 2 Reed, 1299)."
+    },
+    {
+      "source": "quauhtlahtolli / quauhtlahto",
+      "translation": "military governance / military ruler",
+      "notes": "Literally 'eagle-rule' or interim leadership during a dynastic vacancy without an installed tlahtohuani."
+    },
+    {
+      "source": "huehue",
+      "translation": "the Elder",
+      "notes": "Nahuatl honorific prefix distinguishing earlier bearers of a dynastic name (e.g., Huehue Nauhyotzin, Huehue Huitzillihuitl)."
+    },
+    {
+      "source": "xocoyotl",
+      "translation": "the Younger",
+      "notes": "Nahuatl epithet for the youngest child or junior dynastic namesake (e.g., Moteuhczoma the Younger)."
+    },
+    {
+      "source": "tlaçopilli / tlahtocapilli",
+      "translation": "legitimate noble / royal prince",
+      "notes": "Highborn descendants of a ruling dynasty."
+    },
+    {
+      "source": "atlatl",
+      "translation": "atlatl (spear-thrower)",
+      "notes": "Traditional Mesoamerican dart-thrower; source of the place-name Atlacuihuayan."
+    },
+    {
+      "source": "chimaltlacuecuepaltica nahualpoliuhque",
+      "translation": "destroyed by treachery with their shields overturned",
+      "notes": "Idiomatic Nahuatl war-chronicle expression for a surprise ambush and total military defeat."
+    },
+    {
+      "source": "amoxtli",
+      "translation": "amoxtli (marsh-moss / water-plants)",
+      "notes": "Aquatic weeds or lake plants worn by the beleaguered Mexica at Acucolco."
+    },
+    {
+      "source": "tlacatecolotl",
+      "translation": "demon (owl-man)",
+      "notes": "Colonial Nahuatl Christian term for a pre-Hispanic deity or devil, paired here with Spanish 'diablo'."
+    },
+    {
+      "source": "bintula (pintura)",
+      "translation": "painted book (pictorial chronicle)",
+      "notes": "Nahuatlized Spanish 'pintura', referring to indigenous pictorial annals consulted by Chimalpahin."
+    }
+  ]
+}
