@@ -1,0 +1,18 @@
+{
+  "book_id": "pg-51283-maa-kuuluu-kaikille-matkoiltani-la",
+  "title": "Maa kuuluu kaikille! Matkoiltani Laukon laulumailla",
+  "author": "Arvid Järnefelt",
+  "source_id": 51283,
+  "source_url": "https://www.gutenberg.org/cache/epub/51283/pg51283.txt",
+  "source_sha256": "b0f7912361faa43d472b5c6ced59acd125c8e2d677ba6e85be89b8e5ae403a06",
+  "source_language": "fi",
+  "source_word_count": 12294,
+  "en_equiv_words_expected": 12294,
+  "translated_word_count": 16442,
+  "chapter_count_source": 1,
+  "chapter_count_translated": 9,
+  "translator_handle": "ambientchiefbridge-cmd",
+  "model": "gemini-4-neon",
+  "license": "CC0-1.0",
+  "completed_at_utc": "2026-12-10T19:06:11Z"
+}
