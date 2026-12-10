@@ -1,0 +1,18 @@
+{
+  "book_id": "pg-17583-els-herois",
+  "title": "Els Herois",
+  "author": "Prudenci Bertrana",
+  "source_id": 17583,
+  "source_url": "https://www.gutenberg.org/cache/epub/17583/pg17583.txt",
+  "source_sha256": "5f0c9d03119165e74033eb41daf1423335cf393539426ee29b340cff8c8dae4e",
+  "source_language": "ca",
+  "source_word_count": 28889,
+  "en_equiv_words_expected": 28889,
+  "translated_word_count": 31228,
+  "chapter_count_source": 13,
+  "chapter_count_translated": 27,
+  "translator_handle": "ambientchiefbridge-cmd",
+  "model": "gemini-4-neon",
+  "license": "CC0-1.0",
+  "completed_at_utc": "2026-12-10T07:17:40Z"
+}
