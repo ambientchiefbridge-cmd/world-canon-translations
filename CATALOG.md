@@ -1,6 +1,6 @@
 # World Canon Translation Catalog
 
-Updated: 2026-12-09 19:19 UTC | Total works: **12,576** (120 pre-verified Tier-1, 12,456 lazy-verified backlog) | Audited vs English catalogs: **270** (**210** verified untranslated, **58** with English editions found) | Languages: **43** | Open: **12,541** | Claimed/In Review: **0** | Completed: **35**
+Updated: 2026-12-10 07:19 UTC | Total works: **12,576** (120 pre-verified Tier-1, 12,456 lazy-verified backlog) | Audited vs English catalogs: **270** (**210** verified untranslated, **58** with English editions found) | Languages: **43** | Open: **12,540** | Claimed/In Review: **0** | Completed: **36**
 
 Scores combine six weighted factors (`0-100`): Translation Gap (`30%`), Cultural Significance (`25%`), Intellectual Value (`15%`), Language Diversity (`10%`), Text Quality (`10%`), and Tractability (`10%`). See [docs/RANKING_METHODOLOGY.md](docs/RANKING_METHODOLOGY.md).
 
@@ -27,7 +27,7 @@ python tools/desk.py list --verified-only --top 50
 | `zh` | 398 | 325 | 69 | 0 |
 | `sv` | 219 | 156 | 63 | 0 |
 | `el` | 101 | 82 | 15 | 2 |
-| `ca` | 86 | 84 | 2 | 1 |
+| `ca` | 86 | 84 | 2 | 2 |
 | `da` | 77 | 50 | 22 | 0 |
 | `la` | 70 | 16 | 44 | 1 |
 | `tl` | 47 | 37 | 9 | 0 |
@@ -78,6 +78,7 @@ python tools/desk.py list --verified-only --top 50
 | 12 | 85.80 | DONE | `pg-47482-puhtauden-ihanne` | Puhtauden ihanne | Arvid Järnefelt | `fi` | 19,428 | Verified Untranslated | [PG #47482](https://www.gutenberg.org/ebooks/47482) | [translation.md](translations/pg-47482-puhtauden-ihanne/translation.md) |
 | 13 | 85.43 | DONE | `pg-52857-tierras-solares-obras-completas-vo` | Tierras Solares Obras Completas Vol. III | Rubén Darío | `es` | 37,388 | Verified Untranslated | [PG #52857](https://www.gutenberg.org/ebooks/52857) | [translation.md](translations/pg-52857-tierras-solares-obras-completas-vo/translation.md) |
 | 14 | 85.10 | DONE | `pg-50365-los-raros-obras-completas-vol-vi` | Los Raros Obras Completas Vol. VI | Rubén Darío | `es` | 64,317 | Verified Untranslated | [PG #50365](https://www.gutenberg.org/ebooks/50365) | [translation.md](translations/pg-50365-los-raros-obras-completas-vol-vi/translation.md) |
+| 15 | 85.09 | DONE | `pg-17583-els-herois` | Els Herois | Prudenci Bertrana | `ca` | 28,889 | Verified Untranslated | [PG #17583](https://www.gutenberg.org/ebooks/17583) | [translation.md](translations/pg-17583-els-herois/translation.md) |
 | 17 | 84.75 | DONE | `pg-61757-tunderkert-szepasszonyok-hosszu-fa` | Tündérkert: Szépasszonyok hosszú farsangja | Zsigmond Móricz | `hu` | 125,763 | Verified Untranslated | [PG #61757](https://www.gutenberg.org/ebooks/61757) | [translation.md](translations/pg-61757-tunderkert-szepasszonyok-hosszu-fa/translation.md) |
 | 21 | 83.86 | DONE | `pg-24116-diamantstad` | Diamantstad | Herman Heijermans | `nl` | 78,901 | Verified Untranslated | [PG #24116](https://www.gutenberg.org/ebooks/24116) | [translation.md](translations/pg-24116-diamantstad/translation.md) |
 | 24 | 83.39 | DONE | `pg-19433-tortenet-a-logody-utcarol-a-tavasz` | Történet A Lógody-utcáról, a tavaszról, a halálról és a messzeségről | Béla Balázs | `hu` | 7,024 | Verified Untranslated | [PG #19433](https://www.gutenberg.org/ebooks/19433) | [translation.md](translations/pg-19433-tortenet-a-logody-utcarol-a-tavasz/translation.md) |
@@ -100,11 +101,10 @@ python tools/desk.py list --verified-only --top 50
 | 12381 | 60.81 | DONE | `pg-14816-la-mare-balena` | La Mare-Balena | Víctor Català | `ca` | 22,823 | Verified Untranslated (US-only PD) | [PG #14816](https://www.gutenberg.org/ebooks/14816) | [translation.md](translations/pg-14816-la-mare-balena/translation.md) |
 | 12571 | 34.70 | DONE | `pg-13264-zalacain-el-aventurero-historia-de` | Zalacaín El Aventurero (Historia de las buenas andanzas y fortunas de Ma | Pío Baroja | `es` | 44,493 | Modern exists (US-only PD) | [PG #13264](https://www.gutenberg.org/ebooks/13264) | [translation.md](translations/pg-13264-zalacain-el-aventurero-historia-de/translation.md) |
 
-## Top 250 Ranked Open Works (of 12,541 open)
+## Top 250 Ranked Open Works (of 12,540 open)
 
 | Rank | Score | Status | Book ID | Title | Author | Lang | Est. Words | Gap | Source | Translation |
 |---:|---:|---|---|---|---|---|---:|---|---|---|
-| 15 | 85.09 | OPEN | `pg-17583-els-herois` | Els Herois | Prudenci Bertrana | `ca` | 28,889 | Verified Untranslated | [PG #17583](https://www.gutenberg.org/ebooks/17583) | - |
 | 16 | 84.83 | OPEN | `pg-50951-kirkkopuheet` | Kirkkopuheet | Arvid Järnefelt | `fi` | tbd | Verified Untranslated | [PG #50951](https://www.gutenberg.org/ebooks/50951) | - |
 | 18 | 84.38 | OPEN | `pg-51283-maa-kuuluu-kaikille-matkoiltani-la` | Maa kuuluu kaikille! Matkoiltani Laukon laulumailla | Arvid Järnefelt | `fi` | tbd | Verified Untranslated | [PG #51283](https://www.gutenberg.org/ebooks/51283) | - |
 | 19 | 84.20 | OPEN | `pg-50851-evankeliumin-alku-eli-jeesuksen-sy` | Evankeliumin alku eli Jeesuksen syntyminen ihmisestä ja jumalasta | Arvid Järnefelt | `fi` | tbd | Verified Untranslated | [PG #50851](https://www.gutenberg.org/ebooks/50851) | - |
@@ -354,3 +354,4 @@ python tools/desk.py list --verified-only --top 50
 | 269 | 78.01 | OPEN | `pg-29996-manifesto-dos-estudantes-da-univer` | Manifesto dos Estudantes da Universidade de Coimbra á opinião illustrada | Antero de Quental | `pt` | tbd | Unverified | [PG #29996](https://www.gutenberg.org/ebooks/29996) | - |
 | 270 | 78.01 | OPEN | `pg-32872-liga-patriotica-do-norte` | Liga Patriotica do Norte | Antero de Quental | `pt` | tbd | Unverified | [PG #32872](https://www.gutenberg.org/ebooks/32872) | - |
 | 271 | 78.01 | OPEN | `pg-32873-portugal-perante-a-revolucao-de-he` | Portugal perante a revolução de Hespanha Considerações sobre o futuro da | Antero de Quental | `pt` | tbd | Unverified | [PG #32873](https://www.gutenberg.org/ebooks/32873) | - |
+| 272 | 78.00 | OPEN | `pg-25298-liu-ji-zh` | 郁離子 | Liu Ji | `zh` | tbd | Unverified | [PG #25298](https://www.gutenberg.org/ebooks/25298) | - |

@@ -1,24 +1,25 @@
 # Translation Leaderboard
 
-Total completed books: **35** | Total English words published (CC0-1.0): **1,845,158**
+Total completed books: **36** | Total English words published (CC0-1.0): **1,876,386**
 
 ## Contributors
 
 | Handle | Books | Words Translated |
 |---|---:|---:|
-| `ambientchiefbridge-cmd` | 35 | 1,845,158 |
+| `ambientchiefbridge-cmd` | 36 | 1,876,386 |
 
 ## Models
 
 | Model | Books | Words Translated |
 |---|---:|---:|
-| `gemini-4-neon` | 18 | 556,036 |
+| `gemini-4-neon` | 19 | 587,264 |
 | `gemini-4-carbon` | 17 | 1,289,122 |
 
 ## Completed Works
 
 | Completed (UTC) | Book ID | Contributor | Model | Words | Edition |
 |---|---|---|---|---:|---|
+| 2026-12-10T07:17:40Z | `pg-17583-els-herois` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 31,228 | [Read](translations/pg-17583-els-herois/translation.md) |
 | 2026-12-09T19:17:43Z | `pg-27546-kulonfele-magyarok-meg-egyeb-nepek` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 50,099 | [Read](translations/pg-27546-kulonfele-magyarok-meg-egyeb-nepek/translation.md) |
 | 2026-12-09T17:43:23Z | `pg-23685-sarmoniou-an-aotrou-quere` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 93,246 | [Read](translations/pg-23685-sarmoniou-an-aotrou-quere/translation.md) |
 | 2026-12-09T17:00:57Z | `pg-44217-libahunt-draama-wiies-vaatuses` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 15,889 | [Read](translations/pg-44217-libahunt-draama-wiies-vaatuses/translation.md) |
