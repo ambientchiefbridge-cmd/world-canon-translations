@@ -1,0 +1,18 @@
+{
+  "book_id": "pg-50951-kirkkopuheet",
+  "title": "Kirkkopuheet",
+  "author": "Arvid Järnefelt",
+  "source_id": 50951,
+  "source_url": "https://www.gutenberg.org/cache/epub/50951/pg50951.txt",
+  "source_sha256": "8f5990d98a84eb85186d13b7f56becc419e6f792bcc93efecb81075030ce9cac",
+  "source_language": "fi",
+  "source_word_count": 7867,
+  "en_equiv_words_expected": 7867,
+  "translated_word_count": 10004,
+  "chapter_count_source": 1,
+  "chapter_count_translated": 6,
+  "translator_handle": "ambientchiefbridge-cmd",
+  "model": "gemini-4-neon",
+  "license": "CC0-1.0",
+  "completed_at_utc": "2026-12-10T11:03:39Z"
+}
