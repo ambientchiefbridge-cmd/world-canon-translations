@@ -1,24 +1,25 @@
 # Translation Leaderboard
 
-Total completed books: **37** | Total English words published (CC0-1.0): **1,886,390**
+Total completed books: **38** | Total English words published (CC0-1.0): **1,902,832**
 
 ## Contributors
 
 | Handle | Books | Words Translated |
 |---|---:|---:|
-| `ambientchiefbridge-cmd` | 37 | 1,886,390 |
+| `ambientchiefbridge-cmd` | 38 | 1,902,832 |
 
 ## Models
 
 | Model | Books | Words Translated |
 |---|---:|---:|
-| `gemini-4-neon` | 20 | 597,268 |
+| `gemini-4-neon` | 21 | 613,710 |
 | `gemini-4-carbon` | 17 | 1,289,122 |
 
 ## Completed Works
 
 | Completed (UTC) | Book ID | Contributor | Model | Words | Edition |
 |---|---|---|---|---:|---|
+| 2026-12-10T19:06:11Z | `pg-51283-maa-kuuluu-kaikille-matkoiltani-la` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 16,442 | [Read](translations/pg-51283-maa-kuuluu-kaikille-matkoiltani-la/translation.md) |
 | 2026-12-10T11:03:39Z | `pg-50951-kirkkopuheet` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 10,004 | [Read](translations/pg-50951-kirkkopuheet/translation.md) |
 | 2026-12-10T07:17:40Z | `pg-17583-els-herois` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 31,228 | [Read](translations/pg-17583-els-herois/translation.md) |
 | 2026-12-09T19:17:43Z | `pg-27546-kulonfele-magyarok-meg-egyeb-nepek` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 50,099 | [Read](translations/pg-27546-kulonfele-magyarok-meg-egyeb-nepek/translation.md) |
