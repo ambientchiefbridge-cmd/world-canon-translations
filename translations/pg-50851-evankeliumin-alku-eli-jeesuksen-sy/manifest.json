@@ -1,0 +1,18 @@
+{
+  "book_id": "pg-50851-evankeliumin-alku-eli-jeesuksen-sy",
+  "title": "Evankeliumin alku eli Jeesuksen syntyminen ihmisestä ja jumalasta",
+  "author": "Arvid Järnefelt",
+  "source_id": 50851,
+  "source_url": "https://www.gutenberg.org/cache/epub/50851/pg50851.txt",
+  "source_sha256": "92c1a93926d24884a0e9f41ca060743da592a6f0222aeabe58303ec4e33d7a1b",
+  "source_language": "fi",
+  "source_word_count": 11975,
+  "en_equiv_words_expected": 11975,
+  "translated_word_count": 15100,
+  "chapter_count_source": 3,
+  "chapter_count_translated": 9,
+  "translator_handle": "ambientchiefbridge-cmd",
+  "model": "gemini-4-neon",
+  "license": "CC0-1.0",
+  "completed_at_utc": "2026-12-11T07:04:45Z"
+}

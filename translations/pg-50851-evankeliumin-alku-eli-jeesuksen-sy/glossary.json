@@ -1,0 +1,104 @@
+{
+  "entries": [
+    {
+      "source": "Evankeliumin alku",
+      "translation": "The Beginning of the Gospel",
+      "notes": "Main pamphlet title; Järnefelt examines the opening narratives of the four Gospels as spiritual awakening rather than miracle dogma."
+    },
+    {
+      "source": "elämänkysymys",
+      "translation": "the question of life",
+      "notes": "Järnefelt's central existential framing: 'What is this life of mine?'"
+    },
+    {
+      "source": "elämänymmärrys",
+      "translation": "understanding of life",
+      "notes": "Core Tolstoyan-Järnefelt term contrasted throughout as 'the old understanding of life' vs. 'the new understanding of life'."
+    },
+    {
+      "source": "elämänoppi / elämänsana",
+      "translation": "teaching on life / word of life",
+      "notes": "Jesus's practical doctrine of how to live, opposed to institutional church dogma about his person."
+    },
+    {
+      "source": "valtakunnan sana",
+      "translation": "word of the kingdom",
+      "notes": "Follows Järnefelt's deliberately lowercase rendering of 'sana' when analyzing 1 John 1:1 and John 1:1 as living command rather than abstract personified dogma."
+    },
+    {
+      "source": "jumala / jumalan henki",
+      "translation": "God / God's spirit",
+      "notes": "Standardized to 'God' in English theological prose while respecting Järnefelt's lowercase 'henki' except in direct Creed citations ('Pyhästä Hengestä' -> 'Holy Spirit')."
+    },
+    {
+      "source": "taivaan valtakunta / jumalan valtakunta",
+      "translation": "kingdom of heaven / kingdom of God",
+      "notes": "Interpreted by Järnefelt not as an afterlife realm above, but as God's direct sovereignty enacted on earth."
+    },
+    {
+      "source": "heräämys",
+      "translation": "awakening",
+      "notes": "Järnefelt's inward spiritual turning point linking John the Baptist's preaching with Jesus's wilderness clarity."
+    },
+    {
+      "source": "uudestisyntymys / syntyä uudesta",
+      "translation": "rebirth / being born anew",
+      "notes": "Inner spiritual birth 'of God' and 'from above' contrasted with physical or miraculous virgin-birth claims."
+    },
+    {
+      "source": "muuttaa mielensä / mielenmuutos",
+      "translation": "change one's mind / change of mind",
+      "notes": "Järnefelt renders metanoia literally as a decisive inner reversal of mind, contrasting it with ritualistic 'repentance' ('tehkää parannus')."
+    },
+    {
+      "source": "pestä vedellä / kastaa",
+      "translation": "wash with water / baptize",
+      "notes": "Preserves Järnefelt's deliberate distinction between the everyday washing by John ('pestä vedellä') and the church Bible's sacramental 'kastaa'."
+    },
+    {
+      "source": "omasyntyinen / yksisyntyinen",
+      "translation": "own-born / of like birth",
+      "notes": "Järnefelt's corrective renderings of John 1:14 against the Finnish church translation 'ainoa poika' ('only son') and Swedish 'enfödd' ('sole-begotten')."
+    },
+    {
+      "source": "uskontunnustus / uskonkappaleet",
+      "translation": "Creed / articles of faith",
+      "notes": "Refers to the Apostles' Creed and formal ecclesiastical dogmas obscuring Jesus's own words."
+    },
+    {
+      "source": "kiusaaja / perkele / saatana",
+      "translation": "tempter / devil / Satan",
+      "notes": "Interpreted psychologically by Järnefelt as the inner 'voice of the flesh' and the old understanding of life."
+    },
+    {
+      "source": "korpi / erämaa",
+      "translation": "wilderness / desert",
+      "notes": "Uses 'wilderness' for Judean solitude ('Judean korvessa') and 'desert' for Exodus wanderings ('erämaa')."
+    },
+    {
+      "source": "valkeus",
+      "translation": "light",
+      "notes": "Johannine light ('ihmisten valkeus' -> 'light of humankind') identified with awakened consciousness of God's will."
+    },
+    {
+      "source": "vuorisaarna / isämeidän rukous",
+      "translation": "Sermon on the Mount / the Lord's Prayer",
+      "notes": "Standard English scriptural designations preserved consistently across exegetical commentary."
+    },
+    {
+      "source": "raastupa",
+      "translation": "council hall",
+      "notes": "Finnish biblical/historical rendering (from Swedish rådstuga) for civic courts or synagogues in Matthew 10:19."
+    },
+    {
+      "source": "värssy",
+      "translation": "verse",
+      "notes": "Nineteenth-century Finnish term for a scriptural verse."
+    },
+    {
+      "source": "Päivälehden kirjapaino",
+      "translation": "Päivälehti Press",
+      "notes": "Helsinki printing house of the Young Finnish daily Päivälehti, publisher of the 1898 pamphlet."
+    }
+  ]
+}
