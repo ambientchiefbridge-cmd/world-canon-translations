@@ -1,6 +1,6 @@
 # World Canon Translation Catalog
 
-Updated: 2026-12-10 19:07 UTC | Total works: **12,576** (120 pre-verified Tier-1, 12,456 lazy-verified backlog) | Audited vs English catalogs: **270** (**210** verified untranslated, **58** with English editions found) | Languages: **43** | Open: **12,538** | Claimed/In Review: **0** | Completed: **38**
+Updated: 2026-12-11 07:05 UTC | Total works: **12,576** (120 pre-verified Tier-1, 12,456 lazy-verified backlog) | Audited vs English catalogs: **270** (**210** verified untranslated, **58** with English editions found) | Languages: **43** | Open: **12,537** | Claimed/In Review: **0** | Completed: **39**
 
 Scores combine six weighted factors (`0-100`): Translation Gap (`30%`), Cultural Significance (`25%`), Intellectual Value (`15%`), Language Diversity (`10%`), Text Quality (`10%`), and Tractability (`10%`). See [docs/RANKING_METHODOLOGY.md](docs/RANKING_METHODOLOGY.md).
 
@@ -17,7 +17,7 @@ python tools/desk.py list --verified-only --top 50
 | Language | Total Works | Open Untranslated / Unverified | Scarce/Partial | Completed |
 |---|---:|---:|---:|---:|
 | `fr` | 3,486 | 1,675 | 1,651 | 0 |
-| `fi` | 2,134 | 1,683 | 433 | 10 |
+| `fi` | 2,134 | 1,683 | 433 | 11 |
 | `de` | 2,099 | 1,048 | 1,018 | 0 |
 | `it` | 996 | 697 | 281 | 1 |
 | `nl` | 796 | 508 | 269 | 2 |
@@ -82,6 +82,7 @@ python tools/desk.py list --verified-only --top 50
 | 16 | 84.83 | DONE | `pg-50951-kirkkopuheet` | Kirkkopuheet | Arvid Järnefelt | `fi` | tbd | Verified Untranslated | [PG #50951](https://www.gutenberg.org/ebooks/50951) | [translation.md](translations/pg-50951-kirkkopuheet/translation.md) |
 | 17 | 84.75 | DONE | `pg-61757-tunderkert-szepasszonyok-hosszu-fa` | Tündérkert: Szépasszonyok hosszú farsangja | Zsigmond Móricz | `hu` | 125,763 | Verified Untranslated | [PG #61757](https://www.gutenberg.org/ebooks/61757) | [translation.md](translations/pg-61757-tunderkert-szepasszonyok-hosszu-fa/translation.md) |
 | 18 | 84.38 | DONE | `pg-51283-maa-kuuluu-kaikille-matkoiltani-la` | Maa kuuluu kaikille! Matkoiltani Laukon laulumailla | Arvid Järnefelt | `fi` | tbd | Verified Untranslated | [PG #51283](https://www.gutenberg.org/ebooks/51283) | [translation.md](translations/pg-51283-maa-kuuluu-kaikille-matkoiltani-la/translation.md) |
+| 19 | 84.20 | DONE | `pg-50851-evankeliumin-alku-eli-jeesuksen-sy` | Evankeliumin alku eli Jeesuksen syntyminen ihmisestä ja jumalasta | Arvid Järnefelt | `fi` | tbd | Verified Untranslated | [PG #50851](https://www.gutenberg.org/ebooks/50851) | [translation.md](translations/pg-50851-evankeliumin-alku-eli-jeesuksen-sy/translation.md) |
 | 21 | 83.86 | DONE | `pg-24116-diamantstad` | Diamantstad | Herman Heijermans | `nl` | 78,901 | Verified Untranslated | [PG #24116](https://www.gutenberg.org/ebooks/24116) | [translation.md](translations/pg-24116-diamantstad/translation.md) |
 | 24 | 83.39 | DONE | `pg-19433-tortenet-a-logody-utcarol-a-tavasz` | Történet A Lógody-utcáról, a tavaszról, a halálról és a messzeségről | Béla Balázs | `hu` | 7,024 | Verified Untranslated | [PG #19433](https://www.gutenberg.org/ebooks/19433) | [translation.md](translations/pg-19433-tortenet-a-logody-utcarol-a-tavasz/translation.md) |
 | 35 | 82.75 | DONE | `pg-78200-vanhempieni-romaani` | Vanhempieni romaani | Arvid Järnefelt | `fi` | 137,887 | Verified Untranslated | [PG #78200](https://www.gutenberg.org/ebooks/78200) | [translation.md](translations/pg-78200-vanhempieni-romaani/translation.md) |
@@ -103,11 +104,10 @@ python tools/desk.py list --verified-only --top 50
 | 12381 | 60.81 | DONE | `pg-14816-la-mare-balena` | La Mare-Balena | Víctor Català | `ca` | 22,823 | Verified Untranslated (US-only PD) | [PG #14816](https://www.gutenberg.org/ebooks/14816) | [translation.md](translations/pg-14816-la-mare-balena/translation.md) |
 | 12571 | 34.70 | DONE | `pg-13264-zalacain-el-aventurero-historia-de` | Zalacaín El Aventurero (Historia de las buenas andanzas y fortunas de Ma | Pío Baroja | `es` | 44,493 | Modern exists (US-only PD) | [PG #13264](https://www.gutenberg.org/ebooks/13264) | [translation.md](translations/pg-13264-zalacain-el-aventurero-historia-de/translation.md) |
 
-## Top 250 Ranked Open Works (of 12,538 open)
+## Top 250 Ranked Open Works (of 12,537 open)
 
 | Rank | Score | Status | Book ID | Title | Author | Lang | Est. Words | Gap | Source | Translation |
 |---:|---:|---|---|---|---|---|---:|---|---|---|
-| 19 | 84.20 | OPEN | `pg-50851-evankeliumin-alku-eli-jeesuksen-sy` | Evankeliumin alku eli Jeesuksen syntyminen ihmisestä ja jumalasta | Arvid Järnefelt | `fi` | tbd | Verified Untranslated | [PG #50851](https://www.gutenberg.org/ebooks/50851) | - |
 | 20 | 84.12 | OPEN | `pg-29417-d-antonio-alves-martins-bispo-de-v` | D. Antonio Alves Martins: bispo de Vizeu: esboço biographico | Camilo Castelo Branco | `pt` | tbd | Verified Untranslated | [PG #29417](https://www.gutenberg.org/ebooks/29417) | - |
 | 22 | 83.83 | OPEN | `pg-25557-lian-heng-zh` | 臺灣通史 唐山過海的故事 | Lian Heng | `zh` | 8,056 | Verified Untranslated | [PG #25557](https://www.gutenberg.org/ebooks/25557) | - |
 | 23 | 83.58 | OPEN | `pg-50867-mita-on-jumalanpalvelus` | Mitä on jumalanpalvelus? | Arvid Järnefelt | `fi` | tbd | Verified Untranslated | [PG #50867](https://www.gutenberg.org/ebooks/50867) | - |
@@ -357,3 +357,4 @@ python tools/desk.py list --verified-only --top 50
 | 272 | 78.00 | OPEN | `pg-25298-liu-ji-zh` | 郁離子 | Liu Ji | `zh` | tbd | Unverified | [PG #25298](https://www.gutenberg.org/ebooks/25298) | - |
 | 273 | 78.00 | OPEN | `pg-51159-turun-linna` | Turun linna | Adolf Waldemar Jahnsson | `fi` | tbd | Unverified | [PG #51159](https://www.gutenberg.org/ebooks/51159) | - |
 | 274 | 78.00 | OPEN | `pg-38641-edes-anyafoldem-egy-nep-s-egy-embe` | Édes anyaföldem! : Egy nép s egy ember története (1. kötet) | Elek Benedek | `hu` | tbd | Unverified | [PG #38641](https://www.gutenberg.org/ebooks/38641) | - |
+| 275 | 77.95 | OPEN | `pg-41841-aikojen-yosta-historiallisia-kerto` | Aikojen yöstä: Historiallisia kertomuksia IV | Kyösti Wilkuna | `fi` | tbd | Unverified | [PG #41841](https://www.gutenberg.org/ebooks/41841) | - |
