@@ -1,0 +1,18 @@
+{
+  "book_id": "pg-29417-d-antonio-alves-martins-bispo-de-v",
+  "title": "D. Antonio Alves Martins: bispo de Vizeu: esboço biographico",
+  "author": "Camilo Castelo Branco",
+  "source_id": 29417,
+  "source_url": "https://www.gutenberg.org/cache/epub/29417/pg29417.txt",
+  "source_sha256": "6f9b8e5af087dbf0222715fa644ccc9e622dc115a798a9455d0d09fe6dc8edd5",
+  "source_language": "pt",
+  "source_word_count": 6483,
+  "en_equiv_words_expected": 6483,
+  "translated_word_count": 6556,
+  "chapter_count_source": 2,
+  "chapter_count_translated": 3,
+  "translator_handle": "ambientchiefbridge-cmd",
+  "model": "gemini-4-neon",
+  "license": "CC0-1.0",
+  "completed_at_utc": "2026-12-11T11:04:02Z"
+}
