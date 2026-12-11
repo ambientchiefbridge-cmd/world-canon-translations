@@ -1,0 +1,124 @@
+{
+  "entries": [
+    {
+      "source": "D. Antonio Alves Martins, bispo de Vizeu",
+      "translation": "Dom António Alves Martins, Bishop of Viseu",
+      "notes": "Modernized Portuguese diacritics and city spelling (Viseu for 1889 Vizeu), preserving honorific Dom and title."
+    },
+    {
+      "source": "Camillo Castello Branco",
+      "translation": "Camilo Castelo Branco",
+      "notes": "Standard modern spelling of the author's name matching catalog metadata, noted as Camillo Castello Branco on the 1889 imprint."
+    },
+    {
+      "source": "snr. / S. Ex.ª",
+      "translation": "Senhor / His Excellency",
+      "notes": "Uses Senhor for gentlemen without peerages, omits redundant Portuguese title before noble titles (Duke, Count, Viscount, Marquis), and uses His Excellency for formal ministerial dignity."
+    },
+    {
+      "source": "par do reino",
+      "translation": "Peer of the Realm",
+      "notes": "Upper-house parliamentary dignity in the constitutional Portuguese monarchy."
+    },
+    {
+      "source": "ministro do reino",
+      "translation": "Minister of the Interior",
+      "notes": "Traditional Portuguese cabinet portfolio (literally Minister of the Kingdom / Home Affairs) held by Alves Martins."
+    },
+    {
+      "source": "Terceira Ordem de S. Francisco da Penitencia",
+      "translation": "Third Order of St. Francis of Penance",
+      "notes": "Franciscan conventual congregation in Lisbon (Our Lady of Jesus) famed for Oriental languages and library holdings."
+    },
+    {
+      "source": "eggresso",
+      "translation": "secularized friar",
+      "notes": "Cleric released from monastic cloister upon the 1834 suppression of religious orders in Portugal."
+    },
+    {
+      "source": "Conservatoria da Universidade",
+      "translation": "University Conservatória Court",
+      "notes": "Special judicial tribunal of the University of Coimbra exercising jurisdiction over academics during the Liberal Wars."
+    },
+    {
+      "source": "réis / conto",
+      "translation": "réis / conto",
+      "notes": "Historic Portuguese currency unit and its million-réis multiple ('contos') kept in original form."
+    },
+    {
+      "source": "Lyceu do Porto",
+      "translation": "Porto Lyceum",
+      "notes": "Secondary state grammar school in Porto where Alves Martins won his chair in history and geography."
+    },
+    {
+      "source": "revolta dos marechaes",
+      "translation": "Revolt of the Marshals",
+      "notes": "The 1837 Charterist military uprising led by Marshals Saldanha and Terceira."
+    },
+    {
+      "source": "miguelista",
+      "translation": "Miguelist",
+      "notes": "Absolutist partisan of Dom Miguel during the Portuguese Civil War (1828-1834)."
+    },
+    {
+      "source": "Junta do Porto",
+      "translation": "Junta of Porto",
+      "notes": "Provisional revolutionary government formed in Porto during the 1846-1847 Patuleia civil war."
+    },
+    {
+      "source": "convenção de Gramido",
+      "translation": "Convention of Gramido",
+      "notes": "The June 1847 peace settlement ending the Patuleia conflict."
+    },
+    {
+      "source": "Nove de Outubro",
+      "translation": "Nove de Outubro",
+      "notes": "Historical pamphlet ('October Ninth') published by Alves Martins chronicling the 1846-1847 counter-revolution."
+    },
+    {
+      "source": "O Nacional",
+      "translation": "O Nacional",
+      "notes": "Progressive Porto daily newspaper edited by Alves Martins where Camilo Castelo Branco contributed literary feuilletons."
+    },
+    {
+      "source": "folhetim",
+      "translation": "feuilleton",
+      "notes": "Literary and critical serial column published at the bottom of 19th-century Portuguese newspapers."
+    },
+    {
+      "source": "Regeneração",
+      "translation": "Regeneration",
+      "notes": "The 1851 political movement and constitutional era inaugurated by Marshal Saldanha and Rodrigo da Fonseca Magalhães."
+    },
+    {
+      "source": "quadrilheiros",
+      "translation": "armed bailiffs",
+      "notes": "Municipal watchmen and constabulary officers."
+    },
+    {
+      "source": "enfermeiro-mór do hospital de S. José",
+      "translation": "Chief Administrator of São José Hospital",
+      "notes": "Historic Portuguese royal hospital superintendency held by Alves Martins in 1861 under King Dom Pedro V."
+    },
+    {
+      "source": "placito regio",
+      "translation": "royal placet",
+      "notes": "Constitutional crown authorization required before papal briefs took legal effect within Portugal."
+    },
+    {
+      "source": "marquez de Sá",
+      "translation": "Marquis of Sá",
+      "notes": "Marquis of Sá da Bandeira, liberal statesman and Prime Minister of the 1868-1869 Sá-Viseu reform cabinet."
+    },
+    {
+      "source": "côrtes / camara alta",
+      "translation": "Cortes / upper chamber",
+      "notes": "Portuguese parliament and the Chamber of Peers."
+    },
+    {
+      "source": "Memorias historicas",
+      "translation": "Memórias Históricas",
+      "notes": "Archbishop Frei Manuel do Cenáculo's historical memoirs on the Third Order of St. Francis."
+    }
+  ]
+}
