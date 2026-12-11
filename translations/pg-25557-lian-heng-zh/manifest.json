@@ -1,0 +1,18 @@
+{
+  "book_id": "pg-25557-lian-heng-zh",
+  "title": "臺灣通史 唐山過海的故事",
+  "author": "Lian Heng",
+  "source_id": 25557,
+  "source_url": "https://www.gutenberg.org/cache/epub/25557/pg25557.txt",
+  "source_sha256": "5e30d4fd05a0e526cc2f5930ddd8b164dd96fa3d1252d368266c83258adcba5c",
+  "source_language": "zh",
+  "source_word_count": 37,
+  "en_equiv_words_expected": 8056,
+  "translated_word_count": 10518,
+  "chapter_count_source": 1,
+  "chapter_count_translated": 3,
+  "translator_handle": "ambientchiefbridge-cmd",
+  "model": "gemini-4-neon",
+  "license": "CC0-1.0",
+  "completed_at_utc": "2026-12-11T19:04:41Z"
+}
