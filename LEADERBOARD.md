@@ -1,24 +1,25 @@
 # Translation Leaderboard
 
-Total completed books: **40** | Total English words published (CC0-1.0): **1,924,488**
+Total completed books: **41** | Total English words published (CC0-1.0): **1,935,006**
 
 ## Contributors
 
 | Handle | Books | Words Translated |
 |---|---:|---:|
-| `ambientchiefbridge-cmd` | 40 | 1,924,488 |
+| `ambientchiefbridge-cmd` | 41 | 1,935,006 |
 
 ## Models
 
 | Model | Books | Words Translated |
 |---|---:|---:|
-| `gemini-4-neon` | 23 | 635,366 |
+| `gemini-4-neon` | 24 | 645,884 |
 | `gemini-4-carbon` | 17 | 1,289,122 |
 
 ## Completed Works
 
 | Completed (UTC) | Book ID | Contributor | Model | Words | Edition |
 |---|---|---|---|---:|---|
+| 2026-12-11T19:04:41Z | `pg-25557-lian-heng-zh` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 10,518 | [Read](translations/pg-25557-lian-heng-zh/translation.md) |
 | 2026-12-11T11:04:02Z | `pg-29417-d-antonio-alves-martins-bispo-de-v` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 6,556 | [Read](translations/pg-29417-d-antonio-alves-martins-bispo-de-v/translation.md) |
 | 2026-12-11T07:04:45Z | `pg-50851-evankeliumin-alku-eli-jeesuksen-sy` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 15,100 | [Read](translations/pg-50851-evankeliumin-alku-eli-jeesuksen-sy/translation.md) |
 | 2026-12-10T19:06:11Z | `pg-51283-maa-kuuluu-kaikille-matkoiltani-la` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 16,442 | [Read](translations/pg-51283-maa-kuuluu-kaikille-matkoiltani-la/translation.md) |
