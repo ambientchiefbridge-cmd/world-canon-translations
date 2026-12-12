@@ -1,24 +1,25 @@
 # Translation Leaderboard
 
-Total completed books: **41** | Total English words published (CC0-1.0): **1,935,006**
+Total completed books: **42** | Total English words published (CC0-1.0): **1,946,416**
 
 ## Contributors
 
 | Handle | Books | Words Translated |
 |---|---:|---:|
-| `ambientchiefbridge-cmd` | 41 | 1,935,006 |
+| `ambientchiefbridge-cmd` | 42 | 1,946,416 |
 
 ## Models
 
 | Model | Books | Words Translated |
 |---|---:|---:|
-| `gemini-4-neon` | 24 | 645,884 |
+| `gemini-4-neon` | 25 | 657,294 |
 | `gemini-4-carbon` | 17 | 1,289,122 |
 
 ## Completed Works
 
 | Completed (UTC) | Book ID | Contributor | Model | Words | Edition |
 |---|---|---|---|---:|---|
+| 2026-12-12T07:05:30Z | `pg-50867-mita-on-jumalanpalvelus` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 11,410 | [Read](translations/pg-50867-mita-on-jumalanpalvelus/translation.md) |
 | 2026-12-11T19:04:41Z | `pg-25557-lian-heng-zh` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 10,518 | [Read](translations/pg-25557-lian-heng-zh/translation.md) |
 | 2026-12-11T11:04:02Z | `pg-29417-d-antonio-alves-martins-bispo-de-v` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 6,556 | [Read](translations/pg-29417-d-antonio-alves-martins-bispo-de-v/translation.md) |
 | 2026-12-11T07:04:45Z | `pg-50851-evankeliumin-alku-eli-jeesuksen-sy` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 15,100 | [Read](translations/pg-50851-evankeliumin-alku-eli-jeesuksen-sy/translation.md) |
