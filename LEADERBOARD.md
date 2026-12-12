@@ -1,24 +1,25 @@
 # Translation Leaderboard
 
-Total completed books: **43** | Total English words published (CC0-1.0): **1,955,306**
+Total completed books: **44** | Total English words published (CC0-1.0): **1,970,825**
 
 ## Contributors
 
 | Handle | Books | Words Translated |
 |---|---:|---:|
-| `ambientchiefbridge-cmd` | 43 | 1,955,306 |
+| `ambientchiefbridge-cmd` | 44 | 1,970,825 |
 
 ## Models
 
 | Model | Books | Words Translated |
 |---|---:|---:|
-| `gemini-4-neon` | 26 | 666,184 |
+| `gemini-4-neon` | 27 | 681,703 |
 | `gemini-4-carbon` | 17 | 1,289,122 |
 
 ## Completed Works
 
 | Completed (UTC) | Book ID | Contributor | Model | Words | Edition |
 |---|---|---|---|---:|---|
+| 2026-12-12T19:04:15Z | `pg-14208-orjan-oppi` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 15,519 | [Read](translations/pg-14208-orjan-oppi/translation.md) |
 | 2026-12-12T11:05:10Z | `pg-24514-luiz-de-camoes-notas-biograficas-p` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 8,890 | [Read](translations/pg-24514-luiz-de-camoes-notas-biograficas-p/translation.md) |
 | 2026-12-12T07:05:30Z | `pg-50867-mita-on-jumalanpalvelus` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 11,410 | [Read](translations/pg-50867-mita-on-jumalanpalvelus/translation.md) |
 | 2026-12-11T19:04:41Z | `pg-25557-lian-heng-zh` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 10,518 | [Read](translations/pg-25557-lian-heng-zh/translation.md) |
