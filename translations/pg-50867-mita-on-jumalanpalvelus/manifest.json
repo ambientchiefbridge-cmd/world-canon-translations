@@ -1,0 +1,18 @@
+{
+  "book_id": "pg-50867-mita-on-jumalanpalvelus",
+  "title": "Mitä on jumalanpalvelus?",
+  "author": "Arvid Järnefelt",
+  "source_id": 50867,
+  "source_url": "https://www.gutenberg.org/cache/epub/50867/pg50867.txt",
+  "source_sha256": "1ca57db092ab00f3dd957056bf218ae9167d997b492c25e7a4465b0d7e57fae3",
+  "source_language": "fi",
+  "source_word_count": 8609,
+  "en_equiv_words_expected": 8609,
+  "translated_word_count": 11410,
+  "chapter_count_source": 1,
+  "chapter_count_translated": 3,
+  "translator_handle": "ambientchiefbridge-cmd",
+  "model": "gemini-4-neon",
+  "license": "CC0-1.0",
+  "completed_at_utc": "2026-12-12T07:05:30Z"
+}
