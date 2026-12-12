@@ -1,0 +1,18 @@
+{
+  "book_id": "pg-24514-luiz-de-camoes-notas-biograficas-p",
+  "title": "Luiz de Camões: notas biograficas Prefacio da setima edição do Camões de Garrett",
+  "author": "Camilo Castelo Branco",
+  "source_id": 24514,
+  "source_url": "https://www.gutenberg.org/cache/epub/24514/pg24514.txt",
+  "source_sha256": "aa719b235ad140e33879801ec1aba05463267f8aae958b7b3d9af3f64a6df1d0",
+  "source_language": "pt",
+  "source_word_count": 8023,
+  "en_equiv_words_expected": 8023,
+  "translated_word_count": 8890,
+  "chapter_count_source": 8,
+  "chapter_count_translated": 8,
+  "translator_handle": "ambientchiefbridge-cmd",
+  "model": "gemini-4-neon",
+  "license": "CC0-1.0",
+  "completed_at_utc": "2026-12-12T11:05:10Z"
+}
