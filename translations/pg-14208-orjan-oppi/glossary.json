@@ -1,0 +1,69 @@
+{
+  "entries": [
+    {
+      "source": "Orjan oppi",
+      "translation": "The Slave's Teaching",
+      "notes": "Main five-act play title; refers to Lysimachus's Christian-Tolstoyan gospel of renunciation brought from Judaea to imperial Rome."
+    },
+    {
+      "source": "Tiitus Flavius / Vespasianus / Domitianus",
+      "translation": "Titus Flavius / Vespasian / Domitian",
+      "notes": "Flavian imperial dynasty normalized from Finnish phonetic spellings to standard English classical names."
+    },
+    {
+      "source": "Lysimaakos",
+      "translation": "Lysimachus",
+      "notes": "Enslaved physician and bearer of the spiritual teaching; standard English classical spelling."
+    },
+    {
+      "source": "Berenice",
+      "translation": "Berenice",
+      "notes": "Jewish princess and lover of Titus, torn between Roman imperial ambition and Judaean ties."
+    },
+    {
+      "source": "Aulus Caecina / Cassiuksen veljekset",
+      "translation": "Aulus Caecina / Cassius brothers",
+      "notes": "Praetorian prefect and republican conspirators normalized consistently across acts."
+    },
+    {
+      "source": "senttuurio / pretoriaanit / kveestori",
+      "translation": "centurion / praetorians / quaestor",
+      "notes": "Roman military and civic offices in established English spelling."
+    },
+    {
+      "source": "imperaattori / caesar",
+      "translation": "emperor / Caesar",
+      "notes": "Imperial titles distinguishing military salutation as emperor from dynastic title Caesar."
+    },
+    {
+      "source": "majesteettirikos",
+      "translation": "treason",
+      "notes": "Roman crime of lese-majesty joked about by off-duty centurions."
+    },
+    {
+      "source": "Koomassa (typo for Roomassa)",
+      "translation": "Rome",
+      "notes": "OCR misprint in Act list ('Koomassa') corrected silently to 'Rome' in translation and noted."
+    },
+    {
+      "source": "amor ac diliciac generis humani",
+      "translation": "amor ac deliciae generis humani",
+      "notes": "Suetonius's famous Latin epitaph on Titus, corrected from minor source print typo while preserving Järnefelt's accompanying gloss."
+    },
+    {
+      "source": "yli-ihminen",
+      "translation": "overman",
+      "notes": "Nietzschean concept put in the mouth of Domitian's court poet in Act III as philosophical foil to Christian renunciation."
+    },
+    {
+      "source": "kristityt",
+      "translation": "Christians",
+      "notes": "Adherents of Jesus's teaching discussed in Act III and lived out unobtrusively by Lysimachus."
+    },
+    {
+      "source": "reskripti / manala",
+      "translation": "rescript / underworld",
+      "notes": "Imperial written decree confirming succession/amnesty, and Finnish mythic-classical term for the realm of the dead."
+    }
+  ]
+}

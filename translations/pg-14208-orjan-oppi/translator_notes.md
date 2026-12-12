@@ -1,0 +1,13 @@
+# Translator's notes
+
+## Voice contract
+
+Arvid Järnefelt published *Orjan oppi* (*The Slave's Teaching*) in 1902 as a five-act tragedy dramatizing the Flavian succession from 68 to 81 A.D. through his Tolstoyan critique of imperial power. Rather than stiffness or pseudo-Elizabethan archaism, the dialogue moves cleanly between hard-bitten military barracks banter, palace whisper networks, and rapid philosophical debate. Short interruptions, suspended ellipses, and whispered asides carry dramatic tempo in the conspiratorial scenes, while set speeches by Titus, Berenice, and the enslaved physician Lysimachus preserve rhetorical weight. Social distance stays audible through modes of address: centurions joke about Vespasian's donkey-dealer past, slaves whisper hopes of Titus's death behind palace columns, courtiers hedge behind *Caesar* and *Emperor*, and Lysimachus drops servile titles altogether once he speaks as a Christian rather than a house physician.
+
+## Proper names, textual slips, and dramatic ironies
+
+Classical names and offices are rendered in standard English historical spellings throughout (*Titus Flavius*, *Vespasian*, *Domitian*, *Lysimachus*, *quaestor*, *centurion*, *praetorians*, *patricians*) in place of nineteenth-century Finnish phonetic spellings (*Tiitus*, *Lysimaakos*, *Kveestori*). Three clear typographical errors in the 1902 source print are corrected cleanly: *Koomassa* in the setting note becomes *Rome*, the cast-list line *FlLOSOOFI* reads *PHILOSOPHER*, and the Latin choir tag and Senate quotation (*Amor ne deliciae* and *amor ac diliciac generis humani*) are restored to Suetonius's *amor ac deliciae generis humani* alongside Järnefelt's Finnish gloss ("you love and delight of humankind!"). Conversely, Titus's slight misquotation of Lysimachus in Act V--recalling "kingdom of God" from Act III as "new kingdom"--is preserved verbatim because it reflects his fevered inner compromise. Idiomatic sallies such as Domitia's *soitetaan säkkiin* ("put him in the bag") and the centurions' *oikein nuoria ja irstaita* keep their conversational edge. The cast list, five act headings, and title page produce seven structural headings matching the original play.
+
+## Revision pass
+
+An end-to-end reading across all five acts repaired a missing italic asterisk on a stage direction in Act III, tightened the centurions' slang in Act I (*thoroughly young and debauched*), clarified Titus's rebuke to the Quaestor in Act II (*begrudged me that post*), unified Callias's wording around feverish delirium in Act V, and standardized punctuation runs to straight ASCII.

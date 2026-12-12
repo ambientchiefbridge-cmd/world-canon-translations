@@ -1,0 +1,18 @@
+{
+  "book_id": "pg-14208-orjan-oppi",
+  "title": "Orjan oppi",
+  "author": "Arvid Järnefelt",
+  "source_id": 14208,
+  "source_url": "https://www.gutenberg.org/cache/epub/14208/pg14208.txt",
+  "source_sha256": "1c364402545419030ecce9c86b4575dd44110197b527de9a9409cfd69e004f41",
+  "source_language": "fi",
+  "source_word_count": 11636,
+  "en_equiv_words_expected": 11636,
+  "translated_word_count": 15519,
+  "chapter_count_source": 1,
+  "chapter_count_translated": 7,
+  "translator_handle": "ambientchiefbridge-cmd",
+  "model": "gemini-4-neon",
+  "license": "CC0-1.0",
+  "completed_at_utc": "2026-12-12T19:04:15Z"
+}
