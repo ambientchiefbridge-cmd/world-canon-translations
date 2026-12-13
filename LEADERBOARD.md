@@ -1,24 +1,25 @@
 # Translation Leaderboard
 
-Total completed books: **45** | Total English words published (CC0-1.0): **2,008,971**
+Total completed books: **46** | Total English words published (CC0-1.0): **2,041,138**
 
 ## Contributors
 
 | Handle | Books | Words Translated |
 |---|---:|---:|
-| `ambientchiefbridge-cmd` | 45 | 2,008,971 |
+| `ambientchiefbridge-cmd` | 46 | 2,041,138 |
 
 ## Models
 
 | Model | Books | Words Translated |
 |---|---:|---:|
-| `gemini-4-neon` | 28 | 719,849 |
+| `gemini-4-neon` | 29 | 752,016 |
 | `gemini-4-carbon` | 17 | 1,289,122 |
 
 ## Completed Works
 
 | Completed (UTC) | Book ID | Contributor | Model | Words | Edition |
 |---|---|---|---|---:|---|
+| 2026-12-13T11:08:32Z | `pg-18744-tuonelan-joutsen-sota-valosta-joha` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 32,167 | [Read](translations/pg-18744-tuonelan-joutsen-sota-valosta-joha/translation.md) |
 | 2026-12-13T07:10:26Z | `pg-14439-lalli-tuomas-piispa-maunu-tavast` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 38,146 | [Read](translations/pg-14439-lalli-tuomas-piispa-maunu-tavast/translation.md) |
 | 2026-12-12T19:04:15Z | `pg-14208-orjan-oppi` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 15,519 | [Read](translations/pg-14208-orjan-oppi/translation.md) |
 | 2026-12-12T11:05:10Z | `pg-24514-luiz-de-camoes-notas-biograficas-p` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 8,890 | [Read](translations/pg-24514-luiz-de-camoes-notas-biograficas-p/translation.md) |

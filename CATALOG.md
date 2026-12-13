@@ -1,6 +1,6 @@
 # World Canon Translation Catalog
 
-Updated: 2026-12-13 07:11 UTC | Total works: **12,576** (120 pre-verified Tier-1, 12,456 lazy-verified backlog) | Audited vs English catalogs: **270** (**210** verified untranslated, **58** with English editions found) | Languages: **43** | Open: **12,531** | Claimed/In Review: **0** | Completed: **45**
+Updated: 2026-12-13 11:09 UTC | Total works: **12,576** (120 pre-verified Tier-1, 12,456 lazy-verified backlog) | Audited vs English catalogs: **270** (**210** verified untranslated, **58** with English editions found) | Languages: **43** | Open: **12,530** | Claimed/In Review: **0** | Completed: **46**
 
 Scores combine six weighted factors (`0-100`): Translation Gap (`30%`), Cultural Significance (`25%`), Intellectual Value (`15%`), Language Diversity (`10%`), Text Quality (`10%`), and Tractability (`10%`). See [docs/RANKING_METHODOLOGY.md](docs/RANKING_METHODOLOGY.md).
 
@@ -17,7 +17,7 @@ python tools/desk.py list --verified-only --top 50
 | Language | Total Works | Open Untranslated / Unverified | Scarce/Partial | Completed |
 |---|---:|---:|---:|---:|
 | `fr` | 3,486 | 1,675 | 1,651 | 0 |
-| `fi` | 2,134 | 1,683 | 433 | 14 |
+| `fi` | 2,134 | 1,683 | 433 | 15 |
 | `de` | 2,099 | 1,048 | 1,018 | 0 |
 | `it` | 996 | 697 | 281 | 1 |
 | `nl` | 796 | 508 | 269 | 2 |
@@ -91,6 +91,7 @@ python tools/desk.py list --verified-only --top 50
 | 25 | 83.35 | DONE | `pg-24514-luiz-de-camoes-notas-biograficas-p` | Luiz de Camões: notas biograficas Prefacio da setima edição do Camões de | Camilo Castelo Branco | `pt` | tbd | Verified Untranslated | [PG #24514](https://www.gutenberg.org/ebooks/24514) | [translation.md](translations/pg-24514-luiz-de-camoes-notas-biograficas-p/translation.md) |
 | 26 | 83.17 | DONE | `pg-14208-orjan-oppi` | Orjan oppi | Arvid Järnefelt | `fi` | tbd | Verified Untranslated | [PG #14208](https://www.gutenberg.org/ebooks/14208) | [translation.md](translations/pg-14208-orjan-oppi/translation.md) |
 | 27 | 83.17 | DONE | `pg-14439-lalli-tuomas-piispa-maunu-tavast` | Lalli; Tuomas piispa; Maunu Tavast | Eino Leino | `fi` | tbd | Verified Untranslated | [PG #14439](https://www.gutenberg.org/ebooks/14439) | [translation.md](translations/pg-14439-lalli-tuomas-piispa-maunu-tavast/translation.md) |
+| 28 | 83.17 | DONE | `pg-18744-tuonelan-joutsen-sota-valosta-joha` | Tuonelan joutsen; Sota valosta; Johan Wilhelm | Eino Leino | `fi` | tbd | Verified Untranslated | [PG #18744](https://www.gutenberg.org/ebooks/18744) | [translation.md](translations/pg-18744-tuonelan-joutsen-sota-valosta-joha/translation.md) |
 | 35 | 82.75 | DONE | `pg-78200-vanhempieni-romaani` | Vanhempieni romaani | Arvid Järnefelt | `fi` | 137,887 | Verified Untranslated | [PG #78200](https://www.gutenberg.org/ebooks/78200) | [translation.md](translations/pg-78200-vanhempieni-romaani/translation.md) |
 | 55 | 82.28 | DONE | `pg-48682-i-mattoidi-al-primo-concorso-pel-m` | I mattoidi al primo concorso pel monumento in Roma a Vittorio Emanuele | Carlo Dossi | `it` | 13,343 | Verified Untranslated | [PG #48682](https://www.gutenberg.org/ebooks/48682) | [translation.md](translations/pg-48682-i-mattoidi-al-primo-concorso-pel-m/translation.md) |
 | 58 | 82.18 | DONE | `pg-25317-la-argentina-o-la-conquista-del-ri` | La Argentina, o La conquista del Rio de La Plata. Poema histórico | Martín del Barco Centenera | `es` | 90,087 | Verified Untranslated | [PG #25317](https://www.gutenberg.org/ebooks/25317) | [translation.md](translations/pg-25317-la-argentina-o-la-conquista-del-ri/translation.md) |
@@ -110,11 +111,10 @@ python tools/desk.py list --verified-only --top 50
 | 12381 | 60.81 | DONE | `pg-14816-la-mare-balena` | La Mare-Balena | Víctor Català | `ca` | 22,823 | Verified Untranslated (US-only PD) | [PG #14816](https://www.gutenberg.org/ebooks/14816) | [translation.md](translations/pg-14816-la-mare-balena/translation.md) |
 | 12571 | 34.70 | DONE | `pg-13264-zalacain-el-aventurero-historia-de` | Zalacaín El Aventurero (Historia de las buenas andanzas y fortunas de Ma | Pío Baroja | `es` | 44,493 | Modern exists (US-only PD) | [PG #13264](https://www.gutenberg.org/ebooks/13264) | [translation.md](translations/pg-13264-zalacain-el-aventurero-historia-de/translation.md) |
 
-## Top 250 Ranked Open Works (of 12,531 open)
+## Top 250 Ranked Open Works (of 12,530 open)
 
 | Rank | Score | Status | Book ID | Title | Author | Lang | Est. Words | Gap | Source | Translation |
 |---:|---:|---|---|---|---|---|---:|---|---|---|
-| 28 | 83.17 | OPEN | `pg-18744-tuonelan-joutsen-sota-valosta-joha` | Tuonelan joutsen; Sota valosta; Johan Wilhelm | Eino Leino | `fi` | tbd | Verified Untranslated | [PG #18744](https://www.gutenberg.org/ebooks/18744) | - |
 | 29 | 83.17 | OPEN | `pg-52526-kalevala-nayttamolla-ii-sarja-of-3` | Kalevala näyttämöllä: II sarja (of 3) | Eino Leino | `fi` | tbd | Verified Untranslated | [PG #52526](https://www.gutenberg.org/ebooks/52526) | - |
 | 30 | 83.12 | OPEN | `pg-15513-suomalaisen-kirjallisuuden-histori` | Suomalaisen kirjallisuuden historia | Eino Leino | `fi` | tbd | Verified Untranslated | [PG #15513](https://www.gutenberg.org/ebooks/15513) | - |
 | 31 | 83.05 | OPEN | `pg-19375-a-senhora-rattazzi` | A senhora Rattazzi | Camilo Castelo Branco | `pt` | tbd | Verified Untranslated | [PG #19375](https://www.gutenberg.org/ebooks/19375) | - |
@@ -364,3 +364,4 @@ python tools/desk.py list --verified-only --top 50
 | 279 | 77.92 | OPEN | `pg-23823-li-yuxiu-zh` | 弟子規 | Li Yuxiu | `zh` | tbd | Unverified | [PG #23823](https://www.gutenberg.org/ebooks/23823) | - |
 | 280 | 77.92 | OPEN | `pg-46459-ljocht-en-skaed-in-mennich-biskogi` | Ljocht en Skaed: In mennich biskôgings | Douwe Kalma | `fy` | tbd | Unverified | [PG #46459](https://www.gutenberg.org/ebooks/46459) | - |
 | 281 | 77.92 | OPEN | `pg-63447-vanhaa-lappia-ja-perapohjaa` | Vanhaa Lappia ja Peräpohjaa | Samuli Paulaharju | `fi` | tbd | Unverified | [PG #63447](https://www.gutenberg.org/ebooks/63447) | - |
+| 282 | 77.92 | OPEN | `pg-63595-syntyma-lapsuus-ja-kuolema-vienan` | Syntymä, lapsuus ja kuolema: Vienan Karjalan tapoja ja uskomuksia | Samuli Paulaharju | `fi` | tbd | Unverified | [PG #63595](https://www.gutenberg.org/ebooks/63595) | - |
