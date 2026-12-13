@@ -1,0 +1,18 @@
+{
+  "book_id": "pg-14439-lalli-tuomas-piispa-maunu-tavast",
+  "title": "Lalli; Tuomas piispa; Maunu Tavast",
+  "author": "Eino Leino",
+  "source_id": 14439,
+  "source_url": "https://www.gutenberg.org/cache/epub/14439/pg14439.txt",
+  "source_sha256": "d1729d271dfd1eb541ccf8e12de7af205b7a9c585ce05787c21564faf39c4b5c",
+  "source_language": "fi",
+  "source_word_count": 28466,
+  "en_equiv_words_expected": 28466,
+  "translated_word_count": 38146,
+  "chapter_count_source": 1,
+  "chapter_count_translated": 20,
+  "translator_handle": "ambientchiefbridge-cmd",
+  "model": "gemini-4-neon",
+  "license": "CC0-1.0",
+  "completed_at_utc": "2026-12-13T07:10:26Z"
+}
