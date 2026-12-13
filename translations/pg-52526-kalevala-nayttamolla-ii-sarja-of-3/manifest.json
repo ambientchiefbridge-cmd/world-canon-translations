@@ -1,0 +1,18 @@
+{
+  "book_id": "pg-52526-kalevala-nayttamolla-ii-sarja-of-3",
+  "title": "Kalevala näyttämöllä: II sarja (of 3)",
+  "author": "Eino Leino",
+  "source_id": 52526,
+  "source_url": "https://www.gutenberg.org/cache/epub/52526/pg52526.txt",
+  "source_sha256": "2e71e1a427b95b47489716c6530ca72cda891a923c2ffe16b765e10f1f6596b1",
+  "source_language": "fi",
+  "source_word_count": 5482,
+  "en_equiv_words_expected": 5482,
+  "translated_word_count": 7227,
+  "chapter_count_source": 1,
+  "chapter_count_translated": 8,
+  "translator_handle": "ambientchiefbridge-cmd",
+  "model": "gemini-4-neon",
+  "license": "CC0-1.0",
+  "completed_at_utc": "2026-12-13T19:06:41Z"
+}
