@@ -1,24 +1,25 @@
 # Translation Leaderboard
 
-Total completed books: **44** | Total English words published (CC0-1.0): **1,970,825**
+Total completed books: **45** | Total English words published (CC0-1.0): **2,008,971**
 
 ## Contributors
 
 | Handle | Books | Words Translated |
 |---|---:|---:|
-| `ambientchiefbridge-cmd` | 44 | 1,970,825 |
+| `ambientchiefbridge-cmd` | 45 | 2,008,971 |
 
 ## Models
 
 | Model | Books | Words Translated |
 |---|---:|---:|
-| `gemini-4-neon` | 27 | 681,703 |
+| `gemini-4-neon` | 28 | 719,849 |
 | `gemini-4-carbon` | 17 | 1,289,122 |
 
 ## Completed Works
 
 | Completed (UTC) | Book ID | Contributor | Model | Words | Edition |
 |---|---|---|---|---:|---|
+| 2026-12-13T07:10:26Z | `pg-14439-lalli-tuomas-piispa-maunu-tavast` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 38,146 | [Read](translations/pg-14439-lalli-tuomas-piispa-maunu-tavast/translation.md) |
 | 2026-12-12T19:04:15Z | `pg-14208-orjan-oppi` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 15,519 | [Read](translations/pg-14208-orjan-oppi/translation.md) |
 | 2026-12-12T11:05:10Z | `pg-24514-luiz-de-camoes-notas-biograficas-p` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 8,890 | [Read](translations/pg-24514-luiz-de-camoes-notas-biograficas-p/translation.md) |
 | 2026-12-12T07:05:30Z | `pg-50867-mita-on-jumalanpalvelus` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 11,410 | [Read](translations/pg-50867-mita-on-jumalanpalvelus/translation.md) |
