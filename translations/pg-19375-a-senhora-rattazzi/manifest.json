@@ -1,0 +1,18 @@
+{
+  "book_id": "pg-19375-a-senhora-rattazzi",
+  "title": "A senhora Rattazzi",
+  "author": "Camilo Castelo Branco",
+  "source_id": 19375,
+  "source_url": "https://www.gutenberg.org/cache/epub/19375/pg19375.txt",
+  "source_sha256": "3e230c04a0d2e57664103ffffaa30662c3eaf347b8391df83a27cf113a93875d",
+  "source_language": "pt",
+  "source_word_count": 6305,
+  "en_equiv_words_expected": 6305,
+  "translated_word_count": 6389,
+  "chapter_count_source": 1,
+  "chapter_count_translated": 4,
+  "translator_handle": "ambientchiefbridge-cmd",
+  "model": "gemini-4-neon",
+  "license": "CC0-1.0",
+  "completed_at_utc": "2026-12-14T11:03:28Z"
+}
