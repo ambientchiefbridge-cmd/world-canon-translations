@@ -1,0 +1,414 @@
+{
+  "entries": [
+    {
+      "source": "Klassiker / Dichter-Klassiker",
+      "translation": "our Classics / classical poets",
+      "notes": "Vorländer's Weimar/Enlightenment canon: Lessing, Herder, Schiller, Goethe."
+    },
+    {
+      "source": "Weltanschauung",
+      "translation": "worldview",
+      "notes": "Consistent English equivalent across all four philosophers."
+    },
+    {
+      "source": "Schulbegriff / Weltbegriff der Philosophie",
+      "translation": "scholastic concept / cosmopolitan concept of philosophy",
+      "notes": "Kant's distinction in Critique of Pure Reason (philosophy of the schools vs. philosophy concerning human ends)."
+    },
+    {
+      "source": "Kritizismus / kritische Philosophie",
+      "translation": "Critical philosophy",
+      "notes": "Capitalize Critical when referring specifically to Kant's system."
+    },
+    {
+      "source": "Sinnlichkeit / Verstand / Vernunft",
+      "translation": "sensibility / understanding / reason",
+      "notes": "Strict Kantian cognitive triad; never swap 'understanding' and 'reason'."
+    },
+    {
+      "source": "Zweckmäßigkeit ohne Zweck",
+      "translation": "purposiveness without a purpose",
+      "notes": "Canonical English rendering from Kant's Critique of Judgment."
+    },
+    {
+      "source": "Das Sittlich-Erhabene / das Sittlich-Schöne",
+      "translation": "the morally sublime / the morally beautiful",
+      "notes": "Schiller's ethical-aesthetic categories balancing Kantian duty and inclination."
+    },
+    {
+      "source": "Kritik der reinen Vernunft / der Urteilskraft / der praktischen Vernunft",
+      "translation": "Critique of Pure Reason / Critique of Judgment / Critique of Practical Reason",
+      "notes": "Standard English titles of Kant's three Critiques."
+    },
+    {
+      "source": "Erziehung des Menschengeschlechts",
+      "translation": "The Education of the Human Race",
+      "notes": "Lessing's 1780 philosophy-of-history treatise."
+    },
+    {
+      "source": "Ideen zur Philosophie der Geschichte der Menschheit",
+      "translation": "Ideas toward a Philosophy of the History of Mankind",
+      "notes": "Herder's four-part magnum opus."
+    },
+    {
+      "source": "Über Anmut und Würde / Über naive und sentimentalische Dichtung",
+      "translation": "On Grace and Dignity / On Naive and Sentimental Poetry",
+      "notes": "Schiller's major Kantian aesthetic essays."
+    },
+    {
+      "source": "Briefe über die ästhetische Erziehung des Menschen",
+      "translation": "Letters on the Aesthetic Education of Man",
+      "notes": "Schiller's 1795 aesthetic letters to the Duke of Augustenburg."
+    },
+    {
+      "source": "Hamburgische Dramaturgie / Laokoon",
+      "translation": "Hamburg Dramaturgy / Laocoön",
+      "notes": "Lessing's core dramatic and aesthetic treatises."
+    },
+    {
+      "source": "Fürstenschule / Karlsschule / Primaner",
+      "translation": "Princely School / Karlsschule / upper-form pupils",
+      "notes": "Eighteenth- and early twentieth-century German elite schooling institutions."
+    },
+    {
+      "source": "Dichtung und Wahrheit",
+      "translation": "Poetry and Truth",
+      "notes": "Goethe's autobiography; cite in English throughout."
+    },
+    {
+      "source": "ruhig / still",
+      "translation": "calm / composed / still / silent",
+      "notes": "Preserve serene academic tone without banned vocabulary."
+    },
+    {
+      "source": "Sturm und Drang / Stürmer und Dränger",
+      "translation": "Storm and Stress / Storm-and-Stress poets",
+      "notes": "1770s German pre-Romantic literary movement."
+    },
+    {
+      "source": "Freigeist / Pantheismus / Spinozismus",
+      "translation": "freethinker / pantheism / Spinozism",
+      "notes": "Core eighteenth-century philosophical and religious terms."
+    },
+    {
+      "source": "Rettungen",
+      "translation": "Vindications",
+      "notes": "Lessing's apologetic essays rehabilitating maligned thinkers and heretics."
+    },
+    {
+      "source": "Gedanken über die Herrnhuter",
+      "translation": "Thoughts on the Moravians (Herrnhuter)",
+      "notes": "Lessing's 1750 religious-philosophical fragment; refer to the Moravians thereafter."
+    },
+    {
+      "source": "Christentum der Vernunft",
+      "translation": "The Christianity of Reason",
+      "notes": "Lessing's 1753 Leibnizian fragment in 27 paragraphs."
+    },
+    {
+      "source": "Pope ein Metaphysiker!",
+      "translation": "Pope a Metaphysician!",
+      "notes": "1755 prize-question essay written by Lessing and Moses Mendelssohn."
+    },
+    {
+      "source": "Alleszermalmer",
+      "translation": "all-destroyer",
+      "notes": "Moses Mendelssohn's famous epithet for Immanuel Kant."
+    },
+    {
+      "source": "Wie die Alten den Tod gebildet",
+      "translation": "How the Ancients Represented Death",
+      "notes": "Lessing's 1769 art-historical and philosophical essay."
+    },
+    {
+      "source": "Minna von Barnhelm / Emilia Galotti",
+      "translation": "Minna von Barnhelm / Emilia Galotti",
+      "notes": "Lessing's major dramas; retain German titles."
+    },
+    {
+      "source": "Die Räuber",
+      "translation": "The Robbers",
+      "notes": "Schiller's 1781 Sturm und Drang tragedy."
+    },
+    {
+      "source": "Fragment eines Ungenannten / Wolfenbütteler Fragmente",
+      "translation": "Fragment of an Unknown Writer / Wolfenbüttel Fragments",
+      "notes": "Hermann Samuel Reimarus's deistic manuscript excerpts published by Lessing."
+    },
+    {
+      "source": "Beweis des Geistes und der Kraft",
+      "translation": "Proof of the Spirit and of Power",
+      "notes": "Lessing's 1777 essay distinguishing contingent historical truths from necessary truths of reason."
+    },
+    {
+      "source": "Anti-Goeze",
+      "translation": "Anti-Goeze",
+      "notes": "Lessing's 1778 polemical series against Hamburg Chief Pastor Johann Melchior Goeze."
+    },
+    {
+      "source": "Die Religion Christi",
+      "translation": "The Religion of Christ",
+      "notes": "Lessing's 1780 posthumous fragment in eight paragraphs."
+    },
+    {
+      "source": "Nathan der Weise",
+      "translation": "Nathan the Wise",
+      "notes": "Lessing's 1779 dramatic poem on religious tolerance."
+    },
+    {
+      "source": "Ernst und Falk",
+      "translation": "Ernst and Falk",
+      "notes": "Lessing's Masonic dialogues (Dialogues for Freemasons)."
+    },
+    {
+      "source": "Schwärmer",
+      "translation": "enthusiast",
+      "notes": "Eighteenth-century Enlightenment term for religious/political visionary zealots."
+    },
+    {
+      "source": "Lessing-Legende",
+      "translation": "Lessing Legend",
+      "notes": "Franz Mehring's 1893 historical-materialist study of Lessing."
+    },
+    {
+      "source": "Kabale und Liebe",
+      "translation": "Intrigue and Love",
+      "notes": "Schiller's 1784 bourgeois tragedy (originally titled Luise Millerin)."
+    },
+    {
+      "source": "Weltbürger",
+      "translation": "citizen of the world",
+      "notes": "Enlightenment cosmopolitan ideal balanced against narrow patriotism."
+    },
+    {
+      "source": "Kausalgesetz",
+      "translation": "law of causality",
+      "notes": "Universal principle of cause and effect; determinism."
+    },
+    {
+      "source": "Anschauung",
+      "translation": "intuition",
+      "notes": "Kantian and Classical technical sense: direct sensory or imaginative apprehension."
+    },
+    {
+      "source": "Über die Lehre des Spinoza, in Briefen an Moses Mendelssohn",
+      "translation": "On the Doctrine of Spinoza, in Letters to Moses Mendelssohn",
+      "notes": "F. H. Jacobi's 1785 publication sparking the Pantheism Controversy over Lessing."
+    },
+    {
+      "source": "Briefe zu Beförderung der Humanität / Humanitätsbriefe",
+      "translation": "Letters for the Advancement of Humanity",
+      "notes": "Herder's 1793-1797 collection of letters; Vorländer cites the 1792 draft title 'Briefen, die Humanität betreffend' as Letters Concerning Humanity."
+    },
+    {
+      "source": "Reisetagebuch",
+      "translation": "Journal of My Voyage",
+      "notes": "Herder's 1769 sea-voyage diary from Riga to France."
+    },
+    {
+      "source": "Über den Ursprung der Sprache",
+      "translation": "On the Origin of Language",
+      "notes": "Herder's 1772 Berlin Academy prize essay."
+    },
+    {
+      "source": "Älteste Urkunde des Menschengeschlechts",
+      "translation": "Oldest Document of the Human Race",
+      "notes": "Herder's 1774-1776 Bückeburg treatise on the opening chapters of Genesis."
+    },
+    {
+      "source": "Auch eine Philosophie der Geschichte zur Bildung der Menschheit",
+      "translation": "Yet Another Philosophy of History",
+      "notes": "Herder's 1774 historical essay; full title rendered Yet Another Philosophy of History for the Education of Mankind."
+    },
+    {
+      "source": "Vom Erkennen und Empfinden der menschlichen Seele",
+      "translation": "On Cognition and Sensation",
+      "notes": "Herder's 1778 psychological treatise; full title rendered On Cognition and Sensation of the Human Soul."
+    },
+    {
+      "source": "Gott. Einige Gespräche",
+      "translation": "God: Some Conversations",
+      "notes": "Herder's 1787 Spinoza dialogues; referred to by Vorländer also as Dialogues on God."
+    },
+    {
+      "source": "Metakritik / Kalligone",
+      "translation": "Metacritique / Calligone",
+      "notes": "Herder's 1799 and 1800 polemical treatises against Kant's first and third Critiques."
+    },
+    {
+      "source": "Religion innerhalb der Grenzen der bloßen Vernunft",
+      "translation": "Religion within the Limits of Mere Reason",
+      "notes": "Kant's 1793 philosophy-of-religion treatise."
+    },
+    {
+      "source": "Idee zu einer allgemeinen Geschichte in weltbürgerlicher Absicht",
+      "translation": "Idea for a Universal History with a Cosmopolitan Purpose",
+      "notes": "Kant's 1784 essay in the Berlinische Monatsschrift."
+    },
+    {
+      "source": "Eleve",
+      "translation": "pupil-cadet (Eleve)",
+      "notes": "Cadet student at Duke Karl Eugen's military academy, the Karlsschule."
+    },
+    {
+      "source": "Philosophie der Physiologie / Über den Zusammenhang der tierischen Natur des Menschen mit seiner geistigen",
+      "translation": "Philosophy of Physiology / On the Connection of the Animal Nature of Man with His Spiritual Nature",
+      "notes": "Schiller's 1779 and 1780 Karlsschule medical dissertations."
+    },
+    {
+      "source": "Philosophische Briefe",
+      "translation": "Philosophical Letters",
+      "notes": "Schiller's 1786 epistolary exchange between Julius (Schiller) and Raphael (Körner)."
+    },
+    {
+      "source": "Die Götter Griechenlands / Die Künstler",
+      "translation": "The Gods of Greece / The Artists",
+      "notes": "Schiller's 1788 and 1789 philosophical poems."
+    },
+    {
+      "source": "Was heißt und zu welchem Ende studiert man Universalgeschichte?",
+      "translation": "What Is, and to What End Do We Study, Universal History?",
+      "notes": "Schiller's 1789 Jena inaugural historical lecture."
+    },
+    {
+      "source": "Mutmaßlicher Anfang der Menschengeschichte",
+      "translation": "Conjectural Beginning of Human History",
+      "notes": "Kant's 1786 essay in the Berlinische Monatsschrift."
+    },
+    {
+      "source": "Über den Grund des Vergnügens an tragischen Gegenständen / Über die tragische Kunst",
+      "translation": "On the Ground of Pleasure in Tragic Subjects / On Tragic Art",
+      "notes": "Schiller's 1792 Kantian aesthetic essays in Thalia."
+    },
+    {
+      "source": "Vom Erhabenen / Über das Erhabene / Über das Pathetische",
+      "translation": "Of the Sublime / On the Sublime / On the Pathetic",
+      "notes": "Schiller's 1793-1801 essays on the sublime and tragic pathos."
+    },
+    {
+      "source": "Die Horen",
+      "translation": "Horen",
+      "notes": "Schiller's 1795-1797 Weimar literary and philosophical periodical."
+    },
+    {
+      "source": "Wallenstein / Wallensteins Lager",
+      "translation": "Wallenstein / Wallenstein's Camp",
+      "notes": "Schiller's dramatic trilogy and its opening play."
+    },
+    {
+      "source": "Rigorismus",
+      "translation": "rigorism",
+      "notes": "Kant's strict separation of moral duty from inclination and pleasure."
+    },
+    {
+      "source": "Kant -- Schiller -- Goethe",
+      "translation": "Kant -- Schiller -- Goethe",
+      "notes": "Karl Vorländer's own 1907 (2nd ed. 1923) monograph."
+    },
+    {
+      "source": "Über die notwendigen Grenzen beim Gebrauch schöner Formen / Über den moralischen Nutzen ästhetischer Sitten",
+      "translation": "On the Necessary Limits in the Use of Beautiful Forms / On the Moral Utility of Aesthetic Manners",
+      "notes": "Schiller's 1795-1796 Horen essays on aesthetic cultivation and morality."
+    },
+    {
+      "source": "Das Ideal und das Leben",
+      "translation": "The Ideal and the Life",
+      "notes": "Schiller's 1795 philosophical poem (originally titled Das Reich der Schatten)."
+    },
+    {
+      "source": "schöne Seele",
+      "translation": "beautiful soul",
+      "notes": "Schiller's ideal in On Grace and Dignity in which duty and inclination coincide."
+    },
+    {
+      "source": "Wilhelm Meister / Tasso",
+      "translation": "Wilhelm Meister / Tasso",
+      "notes": "Goethe's novel (Wilhelm Meisters Lehrjahre) and drama (Torquato Tasso)."
+    },
+    {
+      "source": "Die Jungfrau von Orleans / Maria Stuart",
+      "translation": "The Maid of Orleans / Mary Stuart",
+      "notes": "Schiller's tragedies (1801, 1800)."
+    },
+    {
+      "source": "Schein / Spiel / Spieltrieb",
+      "translation": "semblance / play / play-drive",
+      "notes": "Core concepts of Schiller's Letters on the Aesthetic Education of Man."
+    },
+    {
+      "source": "Fiesko / Don Carlos",
+      "translation": "Fiesco / Don Carlos",
+      "notes": "Schiller's 1783 and 1787 political tragedies."
+    },
+    {
+      "source": "Die Glocke (Das Lied von der Glocke)",
+      "translation": "The Song of the Bell",
+      "notes": "Schiller's 1799 poem."
+    },
+    {
+      "source": "Notstaat / Vernunftstaat",
+      "translation": "state of necessity / state of reason",
+      "notes": "Schiller's political-philosophical contrast in the Aesthetic Letters."
+    },
+    {
+      "source": "Wilhelm Tell / Tell",
+      "translation": "Wilhelm Tell / Tell",
+      "notes": "Schiller's 1804 drama."
+    },
+    {
+      "source": "Faust",
+      "translation": "Faust",
+      "notes": "Goethe's dramatic masterpiece (Urfaust, Part One, Part Two)."
+    },
+    {
+      "source": "Collegium Logicum / Système de la nature / Ethica",
+      "translation": "Collegium Logicum / Système de la nature / Ethica",
+      "notes": "Foreign academic/philosophical titles retained in italics in Vorländer's Goethe chapters."
+    },
+    {
+      "source": "Metamorphose der Pflanze(n)",
+      "translation": "Metamorphosis of Plants",
+      "notes": "Goethe's 1790 botanical treatise and doctrine; canonical English title."
+    },
+    {
+      "source": "Wilhelm Meisters Wanderjahre",
+      "translation": "Wilhelm Meister's Journeyman Years",
+      "notes": "Goethe's late novel containing the Pedagogical Province and social utopia; canonical English title."
+    },
+    {
+      "source": "Maximen und Reflexionen / Sprüche in Prosa",
+      "translation": "Maxims and Reflections / Maxims in Prose",
+      "notes": "Goethe's aphoristic prose collections cited throughout Vorländer's Goethe chapters."
+    },
+    {
+      "source": "Italienische Reise / Annalen",
+      "translation": "Italian Journey / Annals",
+      "notes": "Goethe's 1786-1788 Italian travelogue and his Tag- und Jahreshefte (Annals)."
+    },
+    {
+      "source": "Grundlegung zur Metaphysik der Sitten / Metaphysische Anfangsgründe der Naturwissenschaft",
+      "translation": "Groundwork of the Metaphysics of Morals / Metaphysical Foundations of Natural Science",
+      "notes": "Kant's 1785 ethical and 1786 natural-philosophical treatises studied by Goethe."
+    },
+    {
+      "source": "Weltfrömmigkeit / gegenständliches Denken",
+      "translation": "worldly piety / objective thinking",
+      "notes": "Key Goethean religious and philosophical concepts (the latter coined by Heinroth in 1823)."
+    },
+    {
+      "source": "Volkstümliche Geschichte der Philosophie",
+      "translation": "Popular History of Philosophy",
+      "notes": "Karl Vorländer's 1922 popular philosophy survey cited in footnotes and Dietz publisher catalog."
+    },
+    {
+      "source": "Philosophische Bibliothek / Kantstudien / Preußische Jahrbücher / Neue Zeit / Internationale Bibliothek",
+      "translation": "Philosophische Bibliothek / Kantstudien / Preußische Jahrbücher / Neue Zeit / Internationale Bibliothek",
+      "notes": "German philosophical series, scholarly journals, and Dietz socialist series preserved in German."
+    },
+    {
+      "source": "Zur Literatur / Namenverzeichnis / Fußnoten",
+      "translation": "Bibliographical Note / Index of Names / Footnotes",
+      "notes": "Back-matter headings; index renders Anm. as n., keeps f./ff., anglicizes ancient/classic names, and keeps modern European surnames intact."
+    }
+  ]
+}

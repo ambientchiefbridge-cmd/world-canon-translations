@@ -1,0 +1,18 @@
+{
+  "book_id": "pg-63548-die-philosophie-unserer-klassiker",
+  "title": "Die Philosophie unserer Klassiker: Lessing, Herder, Schiller, Goethe",
+  "author": "Karl Vorländer",
+  "source_id": 63548,
+  "source_url": "https://www.gutenberg.org/cache/epub/63548/pg63548.txt",
+  "source_sha256": "cbd4d0e339b8a6c4ec2a5925dfc7c8c95354a34447677d0f5f90410452e7873b",
+  "source_language": "de",
+  "source_word_count": 59933,
+  "en_equiv_words_expected": 59933,
+  "translated_word_count": 65113,
+  "chapter_count_source": 1,
+  "chapter_count_translated": 60,
+  "translator_handle": "ambientchiefbridge-cmd",
+  "model": "gemini-4-neon",
+  "license": "CC0-1.0",
+  "completed_at_utc": "2026-12-14T19:29:13Z"
+}
