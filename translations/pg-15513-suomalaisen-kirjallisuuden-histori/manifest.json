@@ -1,0 +1,18 @@
+{
+  "book_id": "pg-15513-suomalaisen-kirjallisuuden-histori",
+  "title": "Suomalaisen kirjallisuuden historia",
+  "author": "Eino Leino",
+  "source_id": 15513,
+  "source_url": "https://www.gutenberg.org/cache/epub/15513/pg15513.txt",
+  "source_sha256": "f5dadf680cff781be3ba2ceaf4a33de326e3ab1991a8a95a2261da326d336c43",
+  "source_language": "fi",
+  "source_word_count": 12546,
+  "en_equiv_words_expected": 12546,
+  "translated_word_count": 15608,
+  "chapter_count_source": 4,
+  "chapter_count_translated": 36,
+  "translator_handle": "ambientchiefbridge-cmd",
+  "model": "gemini-4-neon",
+  "license": "CC0-1.0",
+  "completed_at_utc": "2026-12-14T07:05:59Z"
+}

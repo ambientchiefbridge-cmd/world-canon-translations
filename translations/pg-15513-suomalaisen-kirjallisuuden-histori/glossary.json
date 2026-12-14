@@ -1,0 +1,84 @@
+{
+  "entries": [
+    {
+      "source": "Suomalaisen Kirjallisuuden Seura",
+      "translation": "Finnish Literature Society",
+      "notes": "Founded in 1831; keep official English name throughout."
+    },
+    {
+      "source": "Kirjallinen Kuukauslehti",
+      "translation": "Literary Monthly",
+      "notes": "Key 1860s-1880s Fennoman cultural journal; cite Finnish title in parentheses on first key mention."
+    },
+    {
+      "source": "Suomen Kuvalehti",
+      "translation": "Finnish Pictorial",
+      "notes": "Julius Krohn's illustrated family magazine (1873-1880)."
+    },
+    {
+      "source": "Uusi Suometar / Päivälehti",
+      "translation": "Uusi Suometar / Päivälehti",
+      "notes": "Flagship Conservative and Young Finn newspapers kept in original italicized titles."
+    },
+    {
+      "source": "suomalaisuus / nuorsuomalaisuus",
+      "translation": "Fennomania (the Finnish national movement) / Young Fennoman movement",
+      "notes": "Respect historical distinction between older cultural Fennomans and 1880s-1890s liberal-progressive Young Finns."
+    },
+    {
+      "source": "valmistava aika / romantinen aika / realistinen aika / uusromanttinen aika",
+      "translation": "Preparatory Period / Romantic Period / Realist Period / Neo-Romantic Period",
+      "notes": "Leino's four-part historical periodization of Finnish literature."
+    },
+    {
+      "source": "kansanrunous / kansanrunoilijat",
+      "translation": "folk poetry / folk poets",
+      "notes": "Distinguish anonymous oral Kalevala-meter tradition from self-taught peasant poets ('folk poets')."
+    },
+    {
+      "source": "kansankuvaus / kansankirjailijat",
+      "translation": "folk-life depiction / peasant writers",
+      "notes": "1870s-1890s realist and naturalist portraits of rural common folk."
+    },
+    {
+      "source": "suorasanainen kirjallisuus",
+      "translation": "prose literature",
+      "notes": "Leino's regular term contrasting prose fiction/essays against verse ('runous')."
+    },
+    {
+      "source": "sivistyselämä / sivistystyö",
+      "translation": "cultural life / cultural labor",
+      "notes": "Carry nineteenth-century Finnish enlightenment connotations of education and national cultivation."
+    },
+    {
+      "source": "kansanhenki / ajanhenki",
+      "translation": "national spirit / spirit of the age",
+      "notes": "Romantic-Hegelian historiographical terms central to Leino's framing."
+    },
+    {
+      "source": "routavuodet / suurlakko",
+      "translation": "the Frost Years / the General Strike",
+      "notes": "Periods of Russification oppression (1899-1905) and the autumn 1905 uprising."
+    },
+    {
+      "source": "Aapinen (Abc-kiria)",
+      "translation": "ABC Book (Abc-kiria)",
+      "notes": "Mikael Agricola's 1542 primer, the earliest printed Finnish book."
+    },
+    {
+      "source": "Seitsemän veljestä / Nummisuutarit / Kihlaus",
+      "translation": "Seven Brothers / The Heath Cobblers / The Betrothal",
+      "notes": "Established English titles for Aleksis Kivi's major works."
+    },
+    {
+      "source": "Laulu tulipunaisesta kukasta / Pakolaiset / Panu",
+      "translation": "The Song of the Blood-Red Flower / The Fugitives / Panu",
+      "notes": "Major neo-Romantic prose works by Johannes Linnankoski and Juhani Aho."
+    },
+    {
+      "source": "julaissut / mainittakoot / y.m. / n.s.",
+      "translation": "published / let us note / etc. / so-called",
+      "notes": "Expand telegraphic 1910 abbreviations ('m.m.', 'v.', 'synt.', 'k.') cleanly into idiomatic English."
+    }
+  ]
+}
