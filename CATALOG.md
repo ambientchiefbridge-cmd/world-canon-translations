@@ -1,6 +1,6 @@
 # World Canon Translation Catalog
 
-Updated: 2026-12-14 07:07 UTC | Total works: **12,576** (120 pre-verified Tier-1, 12,456 lazy-verified backlog) | Audited vs English catalogs: **270** (**210** verified untranslated, **58** with English editions found) | Languages: **43** | Open: **12,528** | Claimed/In Review: **0** | Completed: **48**
+Updated: 2026-12-14 11:05 UTC | Total works: **12,576** (120 pre-verified Tier-1, 12,456 lazy-verified backlog) | Audited vs English catalogs: **270** (**210** verified untranslated, **58** with English editions found) | Languages: **43** | Open: **12,527** | Claimed/In Review: **0** | Completed: **49**
 
 Scores combine six weighted factors (`0-100`): Translation Gap (`30%`), Cultural Significance (`25%`), Intellectual Value (`15%`), Language Diversity (`10%`), Text Quality (`10%`), and Tractability (`10%`). See [docs/RANKING_METHODOLOGY.md](docs/RANKING_METHODOLOGY.md).
 
@@ -22,7 +22,7 @@ python tools/desk.py list --verified-only --top 50
 | `it` | 996 | 697 | 281 | 1 |
 | `nl` | 796 | 508 | 269 | 2 |
 | `es` | 727 | 366 | 346 | 6 |
-| `pt` | 585 | 485 | 90 | 4 |
+| `pt` | 585 | 485 | 90 | 5 |
 | `hu` | 566 | 362 | 200 | 5 |
 | `zh` | 398 | 325 | 69 | 1 |
 | `sv` | 219 | 156 | 63 | 0 |
@@ -94,6 +94,7 @@ python tools/desk.py list --verified-only --top 50
 | 28 | 83.17 | DONE | `pg-18744-tuonelan-joutsen-sota-valosta-joha` | Tuonelan joutsen; Sota valosta; Johan Wilhelm | Eino Leino | `fi` | tbd | Verified Untranslated | [PG #18744](https://www.gutenberg.org/ebooks/18744) | [translation.md](translations/pg-18744-tuonelan-joutsen-sota-valosta-joha/translation.md) |
 | 29 | 83.17 | DONE | `pg-52526-kalevala-nayttamolla-ii-sarja-of-3` | Kalevala näyttämöllä: II sarja (of 3) | Eino Leino | `fi` | tbd | Verified Untranslated | [PG #52526](https://www.gutenberg.org/ebooks/52526) | [translation.md](translations/pg-52526-kalevala-nayttamolla-ii-sarja-of-3/translation.md) |
 | 30 | 83.12 | DONE | `pg-15513-suomalaisen-kirjallisuuden-histori` | Suomalaisen kirjallisuuden historia | Eino Leino | `fi` | tbd | Verified Untranslated | [PG #15513](https://www.gutenberg.org/ebooks/15513) | [translation.md](translations/pg-15513-suomalaisen-kirjallisuuden-histori/translation.md) |
+| 31 | 83.05 | DONE | `pg-19375-a-senhora-rattazzi` | A senhora Rattazzi | Camilo Castelo Branco | `pt` | tbd | Verified Untranslated | [PG #19375](https://www.gutenberg.org/ebooks/19375) | [translation.md](translations/pg-19375-a-senhora-rattazzi/translation.md) |
 | 35 | 82.75 | DONE | `pg-78200-vanhempieni-romaani` | Vanhempieni romaani | Arvid Järnefelt | `fi` | 137,887 | Verified Untranslated | [PG #78200](https://www.gutenberg.org/ebooks/78200) | [translation.md](translations/pg-78200-vanhempieni-romaani/translation.md) |
 | 55 | 82.28 | DONE | `pg-48682-i-mattoidi-al-primo-concorso-pel-m` | I mattoidi al primo concorso pel monumento in Roma a Vittorio Emanuele | Carlo Dossi | `it` | 13,343 | Verified Untranslated | [PG #48682](https://www.gutenberg.org/ebooks/48682) | [translation.md](translations/pg-48682-i-mattoidi-al-primo-concorso-pel-m/translation.md) |
 | 58 | 82.18 | DONE | `pg-25317-la-argentina-o-la-conquista-del-ri` | La Argentina, o La conquista del Rio de La Plata. Poema histórico | Martín del Barco Centenera | `es` | 90,087 | Verified Untranslated | [PG #25317](https://www.gutenberg.org/ebooks/25317) | [translation.md](translations/pg-25317-la-argentina-o-la-conquista-del-ri/translation.md) |
@@ -113,11 +114,10 @@ python tools/desk.py list --verified-only --top 50
 | 12381 | 60.81 | DONE | `pg-14816-la-mare-balena` | La Mare-Balena | Víctor Català | `ca` | 22,823 | Verified Untranslated (US-only PD) | [PG #14816](https://www.gutenberg.org/ebooks/14816) | [translation.md](translations/pg-14816-la-mare-balena/translation.md) |
 | 12571 | 34.70 | DONE | `pg-13264-zalacain-el-aventurero-historia-de` | Zalacaín El Aventurero (Historia de las buenas andanzas y fortunas de Ma | Pío Baroja | `es` | 44,493 | Modern exists (US-only PD) | [PG #13264](https://www.gutenberg.org/ebooks/13264) | [translation.md](translations/pg-13264-zalacain-el-aventurero-historia-de/translation.md) |
 
-## Top 250 Ranked Open Works (of 12,528 open)
+## Top 250 Ranked Open Works (of 12,527 open)
 
 | Rank | Score | Status | Book ID | Title | Author | Lang | Est. Words | Gap | Source | Translation |
 |---:|---:|---|---|---|---|---|---:|---|---|---|
-| 31 | 83.05 | OPEN | `pg-19375-a-senhora-rattazzi` | A senhora Rattazzi | Camilo Castelo Branco | `pt` | tbd | Verified Untranslated | [PG #19375](https://www.gutenberg.org/ebooks/19375) | - |
 | 32 | 82.88 | OPEN | `pg-63548-die-philosophie-unserer-klassiker` | Die Philosophie unserer Klassiker: Lessing, Herder, Schiller, Goethe | Karl Vorländer | `de` | 59,933 | Verified Untranslated | [PG #63548](https://www.gutenberg.org/ebooks/63548) | - |
 | 33 | 82.85 | OPEN | `pg-15806-hiljaisuudessa-kokoelma-kertomuksi` | Hiljaisuudessa: Kokoelma kertomuksia ja näytelmiä | Arvid Järnefelt | `fi` | tbd | Verified Untranslated | [PG #15806](https://www.gutenberg.org/ebooks/15806) | - |
 | 34 | 82.80 | OPEN | `pg-74073-verben-vasban` | Vérben, vasban | Zsigmond Móricz | `hu` | tbd | Verified Untranslated | [PG #74073](https://www.gutenberg.org/ebooks/74073) | - |
@@ -367,3 +367,4 @@ python tools/desk.py list --verified-only --top 50
 | 282 | 77.92 | OPEN | `pg-63595-syntyma-lapsuus-ja-kuolema-vienan` | Syntymä, lapsuus ja kuolema: Vienan Karjalan tapoja ja uskomuksia | Samuli Paulaharju | `fi` | tbd | Unverified | [PG #63595](https://www.gutenberg.org/ebooks/63595) | - |
 | 283 | 77.92 | OPEN | `pg-73494-40-kuukautta-neuvosto-venajalla` | 40 kuukautta Neuvosto-Venäjällä | Heikki Välisalmi | `fi` | tbd | Unverified | [PG #73494](https://www.gutenberg.org/ebooks/73494) | - |
 | 284 | 77.90 | OPEN | `pg-54817-auskultantin-paivakirja-poytalaati` | Auskultantin päiväkirja: Pöytälaatikon salaisuuksia | Ilmari Kianto | `fi` | tbd | Unverified | [PG #54817](https://www.gutenberg.org/ebooks/54817) | - |
+| 285 | 77.90 | OPEN | `pg-65602-kuvauksia-hailuodosta` | Kuvauksia Hailuodosta | Samuli Paulaharju | `fi` | tbd | Unverified | [PG #65602](https://www.gutenberg.org/ebooks/65602) | - |
