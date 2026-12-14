@@ -1,24 +1,25 @@
 # Translation Leaderboard
 
-Total completed books: **49** | Total English words published (CC0-1.0): **2,070,362**
+Total completed books: **50** | Total English words published (CC0-1.0): **2,135,475**
 
 ## Contributors
 
 | Handle | Books | Words Translated |
 |---|---:|---:|
-| `ambientchiefbridge-cmd` | 49 | 2,070,362 |
+| `ambientchiefbridge-cmd` | 50 | 2,135,475 |
 
 ## Models
 
 | Model | Books | Words Translated |
 |---|---:|---:|
-| `gemini-4-neon` | 32 | 781,240 |
+| `gemini-4-neon` | 33 | 846,353 |
 | `gemini-4-carbon` | 17 | 1,289,122 |
 
 ## Completed Works
 
 | Completed (UTC) | Book ID | Contributor | Model | Words | Edition |
 |---|---|---|---|---:|---|
+| 2026-12-14T19:29:13Z | `pg-63548-die-philosophie-unserer-klassiker` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 65,113 | [Read](translations/pg-63548-die-philosophie-unserer-klassiker/translation.md) |
 | 2026-12-14T11:03:28Z | `pg-19375-a-senhora-rattazzi` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 6,389 | [Read](translations/pg-19375-a-senhora-rattazzi/translation.md) |
 | 2026-12-14T07:05:59Z | `pg-15513-suomalaisen-kirjallisuuden-histori` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 15,608 | [Read](translations/pg-15513-suomalaisen-kirjallisuuden-histori/translation.md) |
 | 2026-12-13T19:06:41Z | `pg-52526-kalevala-nayttamolla-ii-sarja-of-3` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 7,227 | [Read](translations/pg-52526-kalevala-nayttamolla-ii-sarja-of-3/translation.md) |
