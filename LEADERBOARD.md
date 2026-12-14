@@ -1,24 +1,25 @@
 # Translation Leaderboard
 
-Total completed books: **47** | Total English words published (CC0-1.0): **2,048,365**
+Total completed books: **48** | Total English words published (CC0-1.0): **2,063,973**
 
 ## Contributors
 
 | Handle | Books | Words Translated |
 |---|---:|---:|
-| `ambientchiefbridge-cmd` | 47 | 2,048,365 |
+| `ambientchiefbridge-cmd` | 48 | 2,063,973 |
 
 ## Models
 
 | Model | Books | Words Translated |
 |---|---:|---:|
-| `gemini-4-neon` | 30 | 759,243 |
+| `gemini-4-neon` | 31 | 774,851 |
 | `gemini-4-carbon` | 17 | 1,289,122 |
 
 ## Completed Works
 
 | Completed (UTC) | Book ID | Contributor | Model | Words | Edition |
 |---|---|---|---|---:|---|
+| 2026-12-14T07:05:59Z | `pg-15513-suomalaisen-kirjallisuuden-histori` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 15,608 | [Read](translations/pg-15513-suomalaisen-kirjallisuuden-histori/translation.md) |
 | 2026-12-13T19:06:41Z | `pg-52526-kalevala-nayttamolla-ii-sarja-of-3` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 7,227 | [Read](translations/pg-52526-kalevala-nayttamolla-ii-sarja-of-3/translation.md) |
 | 2026-12-13T11:08:32Z | `pg-18744-tuonelan-joutsen-sota-valosta-joha` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 32,167 | [Read](translations/pg-18744-tuonelan-joutsen-sota-valosta-joha/translation.md) |
 | 2026-12-13T07:10:26Z | `pg-14439-lalli-tuomas-piispa-maunu-tavast` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 38,146 | [Read](translations/pg-14439-lalli-tuomas-piispa-maunu-tavast/translation.md) |
