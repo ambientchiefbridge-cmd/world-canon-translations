@@ -1,6 +1,6 @@
 # World Canon Translation Catalog
 
-Updated: 2026-12-15 11:44 UTC | Total works: **12,576** (120 pre-verified Tier-1, 12,456 lazy-verified backlog) | Audited vs English catalogs: **270** (**210** verified untranslated, **58** with English editions found) | Languages: **43** | Open: **12,524** | Claimed/In Review: **0** | Completed: **52**
+Updated: 2026-12-15 19:30 UTC | Total works: **12,576** (120 pre-verified Tier-1, 12,456 lazy-verified backlog) | Audited vs English catalogs: **270** (**210** verified untranslated, **58** with English editions found) | Languages: **43** | Open: **12,523** | Claimed/In Review: **0** | Completed: **53**
 
 Scores combine six weighted factors (`0-100`): Translation Gap (`30%`), Cultural Significance (`25%`), Intellectual Value (`15%`), Language Diversity (`10%`), Text Quality (`10%`), and Tractability (`10%`). See [docs/RANKING_METHODOLOGY.md](docs/RANKING_METHODOLOGY.md).
 
@@ -17,7 +17,7 @@ python tools/desk.py list --verified-only --top 50
 | Language | Total Works | Open Untranslated / Unverified | Scarce/Partial | Completed |
 |---|---:|---:|---:|---:|
 | `fr` | 3,486 | 1,675 | 1,651 | 0 |
-| `fi` | 2,134 | 1,683 | 433 | 18 |
+| `fi` | 2,134 | 1,683 | 433 | 19 |
 | `de` | 2,099 | 1,048 | 1,018 | 1 |
 | `it` | 996 | 697 | 281 | 1 |
 | `nl` | 796 | 508 | 269 | 2 |
@@ -99,6 +99,7 @@ python tools/desk.py list --verified-only --top 50
 | 33 | 82.85 | DONE | `pg-15806-hiljaisuudessa-kokoelma-kertomuksi` | Hiljaisuudessa: Kokoelma kertomuksia ja näytelmiä | Arvid Järnefelt | `fi` | tbd | Verified Untranslated | [PG #15806](https://www.gutenberg.org/ebooks/15806) | [translation.md](translations/pg-15806-hiljaisuudessa-kokoelma-kertomuksi/translation.md) |
 | 34 | 82.80 | DONE | `pg-74073-verben-vasban` | Vérben, vasban | Zsigmond Móricz | `hu` | tbd | Verified Untranslated | [PG #74073](https://www.gutenberg.org/ebooks/74073) | [translation.md](translations/pg-74073-verben-vasban/translation.md) |
 | 35 | 82.75 | DONE | `pg-78200-vanhempieni-romaani` | Vanhempieni romaani | Arvid Järnefelt | `fi` | 137,887 | Verified Untranslated | [PG #78200](https://www.gutenberg.org/ebooks/78200) | [translation.md](translations/pg-78200-vanhempieni-romaani/translation.md) |
+| 36 | 82.70 | DONE | `pg-14438-mesikammen-musti-ahven-ja-kultakal` | Mesikämmen; Musti; Ahven ja kultakalat | Eino Leino | `fi` | tbd | Verified Untranslated | [PG #14438](https://www.gutenberg.org/ebooks/14438) | [translation.md](translations/pg-14438-mesikammen-musti-ahven-ja-kultakal/translation.md) |
 | 55 | 82.28 | DONE | `pg-48682-i-mattoidi-al-primo-concorso-pel-m` | I mattoidi al primo concorso pel monumento in Roma a Vittorio Emanuele | Carlo Dossi | `it` | 13,343 | Verified Untranslated | [PG #48682](https://www.gutenberg.org/ebooks/48682) | [translation.md](translations/pg-48682-i-mattoidi-al-primo-concorso-pel-m/translation.md) |
 | 58 | 82.18 | DONE | `pg-25317-la-argentina-o-la-conquista-del-ri` | La Argentina, o La conquista del Rio de La Plata. Poema histórico | Martín del Barco Centenera | `es` | 90,087 | Verified Untranslated | [PG #25317](https://www.gutenberg.org/ebooks/25317) | [translation.md](translations/pg-25317-la-argentina-o-la-conquista-del-ri/translation.md) |
 | 257 | 78.13 | DONE | `pg-47092-historia-de-la-decadencia-de-espan` | Historia de la decadencia de España | Antonio Cánovas del Castillo | `es` | 229,759 | Verified Untranslated | [PG #47092](https://www.gutenberg.org/ebooks/47092) | [translation.md](translations/pg-47092-historia-de-la-decadencia-de-espan/translation.md) |
@@ -117,11 +118,10 @@ python tools/desk.py list --verified-only --top 50
 | 12381 | 60.81 | DONE | `pg-14816-la-mare-balena` | La Mare-Balena | Víctor Català | `ca` | 22,823 | Verified Untranslated (US-only PD) | [PG #14816](https://www.gutenberg.org/ebooks/14816) | [translation.md](translations/pg-14816-la-mare-balena/translation.md) |
 | 12571 | 34.70 | DONE | `pg-13264-zalacain-el-aventurero-historia-de` | Zalacaín El Aventurero (Historia de las buenas andanzas y fortunas de Ma | Pío Baroja | `es` | 44,493 | Modern exists (US-only PD) | [PG #13264](https://www.gutenberg.org/ebooks/13264) | [translation.md](translations/pg-13264-zalacain-el-aventurero-historia-de/translation.md) |
 
-## Top 250 Ranked Open Works (of 12,524 open)
+## Top 250 Ranked Open Works (of 12,523 open)
 
 | Rank | Score | Status | Book ID | Title | Author | Lang | Est. Words | Gap | Source | Translation |
 |---:|---:|---|---|---|---|---|---:|---|---|---|
-| 36 | 82.70 | OPEN | `pg-14438-mesikammen-musti-ahven-ja-kultakal` | Mesikämmen; Musti; Ahven ja kultakalat | Eino Leino | `fi` | tbd | Verified Untranslated | [PG #14438](https://www.gutenberg.org/ebooks/14438) | - |
 | 37 | 82.70 | OPEN | `pg-14440-alla-kasvon-kaikkivallan-mystillin` | Alla kasvon kaikkivallan: Mystillinen trilogia | Eino Leino | `fi` | tbd | Verified Untranslated | [PG #14440](https://www.gutenberg.org/ebooks/14440) | - |
 | 38 | 82.66 | OPEN | `pg-66963-a-molitor-haz-detektivregeny` | A Molitor-ház: Detektivregény | Lajos Biró | `hu` | tbd | Verified Untranslated | [PG #66963](https://www.gutenberg.org/ebooks/66963) | - |
 | 39 | 82.62 | OPEN | `pg-26017-o-regicida` | O Regicida | Camilo Castelo Branco | `pt` | tbd | Verified Untranslated | [PG #26017](https://www.gutenberg.org/ebooks/26017) | - |
@@ -371,3 +371,4 @@ python tools/desk.py list --verified-only --top 50
 | 286 | 77.90 | OPEN | `pg-74451-siperiaan-karkoitettuna` | Siperiaan karkoitettuna | Heikki Välisalmi | `fi` | tbd | Unverified | [PG #74451](https://www.gutenberg.org/ebooks/74451) | - |
 | 287 | 77.90 | OPEN | `pg-76543-tuhatvuotinen-valtakunta` | Tuhatvuotinen valtakunta | Heikki Välisalmi | `fi` | tbd | Unverified | [PG #76543](https://www.gutenberg.org/ebooks/76543) | - |
 | 288 | 77.89 | OPEN | `pg-68770-francia-kastely-regeny` | Francia kastély: Regény | Gyula Krúdy | `hu` | tbd | Unverified | [PG #68770](https://www.gutenberg.org/ebooks/68770) | - |
+| 289 | 77.87 | OPEN | `pg-23822-liu-xie-zh` | 文心雕龍 | Liu Xie | `zh` | tbd | Unverified | [PG #23822](https://www.gutenberg.org/ebooks/23822) | - |
