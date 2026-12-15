@@ -1,0 +1,18 @@
+{
+  "book_id": "pg-14438-mesikammen-musti-ahven-ja-kultakal",
+  "title": "Mesikämmen; Musti; Ahven ja kultakalat",
+  "author": "Eino Leino",
+  "source_id": 14438,
+  "source_url": "https://www.gutenberg.org/cache/epub/14438/pg14438.txt",
+  "source_sha256": "8489aad37c50486989585d7ed85909ca9be1e01340025a4b76b33d0f87881d81",
+  "source_language": "fi",
+  "source_word_count": 37428,
+  "en_equiv_words_expected": 37428,
+  "translated_word_count": 51029,
+  "chapter_count_source": 12,
+  "chapter_count_translated": 37,
+  "translator_handle": "ambientchiefbridge-cmd",
+  "model": "gemini-4-neon",
+  "license": "CC0-1.0",
+  "completed_at_utc": "2026-12-15T19:28:41Z"
+}
