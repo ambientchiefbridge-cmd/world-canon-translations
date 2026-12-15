@@ -1,24 +1,25 @@
 # Translation Leaderboard
 
-Total completed books: **51** | Total English words published (CC0-1.0): **2,160,884**
+Total completed books: **52** | Total English words published (CC0-1.0): **2,228,140**
 
 ## Contributors
 
 | Handle | Books | Words Translated |
 |---|---:|---:|
-| `ambientchiefbridge-cmd` | 51 | 2,160,884 |
+| `ambientchiefbridge-cmd` | 52 | 2,228,140 |
 
 ## Models
 
 | Model | Books | Words Translated |
 |---|---:|---:|
-| `gemini-4-neon` | 34 | 871,762 |
+| `gemini-4-neon` | 35 | 939,018 |
 | `gemini-4-carbon` | 17 | 1,289,122 |
 
 ## Completed Works
 
 | Completed (UTC) | Book ID | Contributor | Model | Words | Edition |
 |---|---|---|---|---:|---|
+| 2026-12-15T11:42:43Z | `pg-74073-verben-vasban` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 67,256 | [Read](translations/pg-74073-verben-vasban/translation.md) |
 | 2026-12-15T07:19:11Z | `pg-15806-hiljaisuudessa-kokoelma-kertomuksi` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 25,409 | [Read](translations/pg-15806-hiljaisuudessa-kokoelma-kertomuksi/translation.md) |
 | 2026-12-14T19:29:13Z | `pg-63548-die-philosophie-unserer-klassiker` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 65,113 | [Read](translations/pg-63548-die-philosophie-unserer-klassiker/translation.md) |
 | 2026-12-14T11:03:28Z | `pg-19375-a-senhora-rattazzi` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 6,389 | [Read](translations/pg-19375-a-senhora-rattazzi/translation.md) |
