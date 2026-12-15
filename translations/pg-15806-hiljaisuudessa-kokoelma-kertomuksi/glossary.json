@@ -1,0 +1,189 @@
+{
+  "entries": [
+    {
+      "source": "Hiljaisuudessa",
+      "translation": "In Stillness",
+      "notes": "Collection title and central autobiographical memoir; conveys meditative inner stillness and silence without banned vocabulary."
+    },
+    {
+      "source": "Pelastettu / Pelastetut",
+      "translation": "Saved / The Saved",
+      "notes": "Preserve source difference between Table of Contents ('Saved') and opening story heading ('The Saved')."
+    },
+    {
+      "source": "»Kuolema, missä on sinun okaas?»",
+      "translation": "O Death, Where Is Thy Sting?",
+      "notes": "1 Corinthians 15:55 biblical title rendered in standard English scriptural wording."
+    },
+    {
+      "source": "Leipäkannikka",
+      "translation": "A Crust of Bread",
+      "notes": "Literally a heel or end-crust of a loaf."
+    },
+    {
+      "source": "Kuninkaitten seurassa",
+      "translation": "In the Company of Kings",
+      "notes": "Schoolboy memoir title in Contents and story heading."
+    },
+    {
+      "source": "Kehrääjä / kehruuhuone",
+      "translation": "The Spinner / the spinning-house prison",
+      "notes": "Historical Finnish women's penitentiary and forced spinning workhouse."
+    },
+    {
+      "source": "»Velvollisuus»",
+      "translation": "\"Duty\"",
+      "notes": "Title of the one-act chamber drama in Contents and play heading."
+    },
+    {
+      "source": "Mustan varsan kuolema",
+      "translation": "The Death of the Black Foal",
+      "notes": "Story title in Contents; uses gender-neutral 'foal' for Finnish 'varsa'."
+    },
+    {
+      "source": "vallesmanni",
+      "translation": "rural bailiff",
+      "notes": "Finnish-Swedish rural police magistrate and prosecutor."
+    },
+    {
+      "source": "nimismies / harjoitteleva nimismies",
+      "translation": "rural bailiff / acting rural bailiff",
+      "notes": "Formal Finnish title corresponding to vallesmanni, used in \"Duty\" for Anton Leander's office."
+    },
+    {
+      "source": "eläkeukko",
+      "translation": "retired old pensioner",
+      "notes": "Former smallholder living on farmstead retirement support in the household."
+    },
+    {
+      "source": "Hän loi heidät omaksi kuvaksensa",
+      "translation": "He Created Them in His Own Image",
+      "notes": "Genesis 1:27 echo used as ironic title."
+    },
+    {
+      "source": "Hankoniemi",
+      "translation": "Hankoniemi",
+      "notes": "Southern Finnish spa resort town (Hanko Peninsula) frequented by Russian nobility."
+    },
+    {
+      "source": "Sasha / Masha",
+      "translation": "Sasha / Masha",
+      "notes": "Russian husband and wife (the gray lady) in The Saved; keep standard transliterations."
+    },
+    {
+      "source": "Majefski",
+      "translation": "Majefski's",
+      "notes": "Tavern/drinking parlor in In the Company of Kings; preserve source spelling."
+    },
+    {
+      "source": "korteikko",
+      "translation": "horsetail brake / horsetails",
+      "notes": "Marshy thicket of horsetail plants recurring in The Saved and \"O Death, Where Is Thy Sting?\"."
+    },
+    {
+      "source": "rovasti / kappalainen",
+      "translation": "dean / curate",
+      "notes": "Parish clergy ranks in \"In Stillness\"."
+    },
+    {
+      "source": "Z. Topelius / »Lehtisiä mietekirjastani»",
+      "translation": "Z. Topelius / *Leaves from My Book of Meditations*",
+      "notes": "Zachris Topelius's Blad ur min tänkebok cited by Järnefelt in \"In Stillness\"."
+    },
+    {
+      "source": "ANTON LEANDER",
+      "translation": "ANTON LEANDER",
+      "notes": "Former lieutenant and acting rural bailiff, Finland-Swede protagonist in \"Duty\"; ALL CAPS in cast list, speaker labels (LEANDER: / ANTON LEANDER:), and stage cues."
+    },
+    {
+      "source": "Auttaja-Matami",
+      "translation": "OLD HELPER",
+      "notes": "Household charwoman character in Death (Act I); kept warm, grounded, and deferential."
+    },
+    {
+      "source": "Väliverho",
+      "translation": "*(Curtain.)*",
+      "notes": "Drop curtain stage direction at end of acts."
+    },
+    {
+      "source": "hiljaa / rauhallinen",
+      "translation": "softly / gently / silently / calm",
+      "notes": "Strictly avoid banned filler while keeping sensory and emotional precision."
+    },
+    {
+      "source": "TYYNI LEANDER",
+      "translation": "TYYNI LEANDER",
+      "notes": "Anton Leander's Finnish wife in \"Duty\"; ALL CAPS in cast list, speaker labels (TYYNI LEANDER: / TYYNI:), and stage cues."
+    },
+    {
+      "source": "LEONTJEV / Vasilj Vasiljevitsh",
+      "translation": "LEONTJEV / Vasily Vasilyevich",
+      "notes": "Mutual Russian acquaintance in \"Duty\"; lively, warm speech rendered in idiomatic English with clipped syntax and brief italicized exclamations."
+    },
+    {
+      "source": "MARIA MARTOLA",
+      "translation": "MARIA MARTOLA",
+      "notes": "Peasant woman aged twenty-six in \"Duty\", whose recurring dream echoes the cottage and hazel groves from \"The Spinner\"."
+    },
+    {
+      "source": "KUULA / POLIISI",
+      "translation": "KUULA / CONSTABLE",
+      "notes": "Former sergeant serving as rural constable in \"Duty\"; speaker label CONSTABLE:, addressing Anton as Herr Lieutenant / Herr Bailiff."
+    },
+    {
+      "source": "VANHA-LIISA",
+      "translation": "OLD LIISA",
+      "notes": "Devout household servant in \"Duty\"; speaker label OLD LIISA:."
+    },
+    {
+      "source": "jäävi",
+      "translation": "disqualified",
+      "notes": "Legal conflict of interest barring Anton Leander from prosecuting Maria Martola's case in \"Duty\"."
+    },
+    {
+      "source": "teekyökki",
+      "translation": "samovar",
+      "notes": "Russian-style heated tea urn in \"Duty\"."
+    },
+    {
+      "source": "sylkyreki",
+      "translation": "light cutter",
+      "notes": "Light one-person pleasure sleigh in \"The Death of the Black Foal\"."
+    },
+    {
+      "source": "Iso selkä / Isonveden selkä",
+      "translation": "Great Reach / Reach of the Greatwater",
+      "notes": "Broad open stretch of frozen lake crossed at night in \"The Death of the Black Foal\"."
+    },
+    {
+      "source": "luokka / rahkeet / rinnus",
+      "translation": "shaft-bow / tugs / breast-strap",
+      "notes": "Traditional Finnish horse-harness fittings in \"The Death of the Black Foal\"."
+    },
+    {
+      "source": "KUOLEMA",
+      "translation": "Death",
+      "notes": "Title of the drama (Act I) closing the collection."
+    },
+    {
+      "source": "PAAVALI",
+      "translation": "PAAVALI",
+      "notes": "Young son in \"Death\" (Act I); shares his given name with his late father."
+    },
+    {
+      "source": "PAAVALIN ÄITI / ÄITI (Katariina)",
+      "translation": "PAAVALI'S MOTHER / MOTHER (Katariina)",
+      "notes": "Dying mother in \"Death\" (Act I); cast list PAAVALI'S MOTHER, speaker label MOTHER:."
+    },
+    {
+      "source": "LÄÄKÄRI",
+      "translation": "DOCTOR",
+      "notes": "Attending physician in \"Death\" (Act I); speaker label DOCTOR:."
+    },
+    {
+      "source": "TUNTEMATON",
+      "translation": "THE STRANGER",
+      "notes": "White-clad figure of Death in \"Death\" (Act I); speaker label THE STRANGER:."
+    }
+  ]
+}

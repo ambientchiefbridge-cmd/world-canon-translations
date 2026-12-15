@@ -1,0 +1,18 @@
+{
+  "book_id": "pg-15806-hiljaisuudessa-kokoelma-kertomuksi",
+  "title": "Hiljaisuudessa: Kokoelma kertomuksia ja näytelmiä",
+  "author": "Arvid Järnefelt",
+  "source_id": 15806,
+  "source_url": "https://www.gutenberg.org/cache/epub/15806/pg15806.txt",
+  "source_sha256": "032bc77622d5020a72a856de5a64f9eaf2ff591b03fd550ccf1026a6f0e6112f",
+  "source_language": "fi",
+  "source_word_count": 20482,
+  "en_equiv_words_expected": 20482,
+  "translated_word_count": 25409,
+  "chapter_count_source": 1,
+  "chapter_count_translated": 15,
+  "translator_handle": "ambientchiefbridge-cmd",
+  "model": "gemini-4-neon",
+  "license": "CC0-1.0",
+  "completed_at_utc": "2026-12-15T07:19:11Z"
+}
