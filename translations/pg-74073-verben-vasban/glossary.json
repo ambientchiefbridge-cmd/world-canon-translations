@@ -1,0 +1,624 @@
+{
+  "entries": [
+    {
+      "source": "Vérben, vasban / Kis képek a nagy háboruból (Inter arma)",
+      "translation": "In Blood and Iron / Small Pictures from the Great War *(Inter arma)*",
+      "notes": "Book title and subtitle; preserves Móricz's blunt front-line pairing of blood and iron and keeps the Latin parenthetical tag."
+    },
+    {
+      "source": "Pillanatképek, rajzok, esetek",
+      "translation": "Snapshots, Sketches, Incidents",
+      "notes": "Part I section heading opening the twenty-five numbered wartime vignettes."
+    },
+    {
+      "source": "Hadi kis tükör",
+      "translation": "A Little Mirror of War",
+      "notes": "Part II section heading grouping the fifteen Roman-numeral stories (I-XV)."
+    },
+    {
+      "source": "A kárpáti vihar",
+      "translation": "The Carpathian Storm",
+      "notes": "Part III novella-length narrative centered on Lieutenant Bandi Dóry and nurse Iluska."
+    },
+    {
+      "source": "Zsoltár",
+      "translation": "Psalm",
+      "notes": "Closing thirty-nine-verse wartime prose poem (Nov. 1914)."
+    },
+    {
+      "source": "Morzsa káplár / Nikita",
+      "translation": "Corporal Morzsa / Nikita",
+      "notes": "Hungarian hussar corporal and his Ruthenian groom in Sketch 2 ('Hey, Nikita!')."
+    },
+    {
+      "source": "főhadnagy úr / hadnagy úr",
+      "translation": "First Lieutenant / Lieutenant (sir)",
+      "notes": "Austro-Hungarian officer ranks and subordinate forms of address; preserve rank deference in dialogue."
+    },
+    {
+      "source": "Pánczél József / Pánczél Károlyné (Eszter néném)",
+      "translation": "József Pánczél / Mrs. Károly Pánczél (Aunt Eszter)",
+      "notes": "Wounded peasant soldier from Vác and his older kinswoman in Story V ('A Child Crying')."
+    },
+    {
+      "source": "Dóry Bandi / Iluska",
+      "translation": "Bandi Dóry / Iluska",
+      "notes": "Protagonist lieutenant and hospital nurse in 'The Carpathian Storm'."
+    },
+    {
+      "source": "népfölkelő",
+      "translation": "home-guard militiaman (Landsturm)",
+      "notes": "Older mobilized Austro-Hungarian reserve infantryman."
+    },
+    {
+      "source": "csajka / menázsi",
+      "translation": "mess tin / field rations",
+      "notes": "Everyday Austro-Hungarian enlisted-soldier slang for issued food and tin bowl."
+    },
+    {
+      "source": "forspont",
+      "translation": "requisitioned supply wagon",
+      "notes": "Peasant-impressed transport cart pressed into military haulage."
+    },
+    {
+      "source": "lángos",
+      "translation": "fried dough / lángos",
+      "notes": "Traditional Hungarian flatbread in Story VI; preserve culinary specificity."
+    },
+    {
+      "source": "csönd / csöndesen / nyugodt",
+      "translation": "stillness / silently / calm",
+      "notes": "Strict house rule forbids the 'q-' synonym; render sensory silence and calm concretely."
+    },
+    {
+      "source": "1. Koporsók a pályaudvaron",
+      "translation": "### 1. Coffins at the Railway Station",
+      "notes": "Sketch 1 title; also used in the back Table of Contents."
+    },
+    {
+      "source": "2. Hé, Nikita!",
+      "translation": "### 2. Hey, Nikita!",
+      "notes": "Sketch 2 title."
+    },
+    {
+      "source": "3. Aki úr, az úr!",
+      "translation": "### 3. A Gentleman Is a Gentleman!",
+      "notes": "Sketch 3 title; captures Móricz's biting class irony toward the manicured First Lieutenant."
+    },
+    {
+      "source": "4. Két kis magyarok",
+      "translation": "### 4. Two Little Hungarians",
+      "notes": "Sketch 4 title; keeps the endearing folk-plural warmth."
+    },
+    {
+      "source": "5. A fiakereső / 5. A fiakercső",
+      "translation": "### 5. The Son-Seeker",
+      "notes": "002.txt prints '5. A FIAKERESŐ.' (fia 'his son' + kereső 'seeker'), matching Professor Bencze's search for his fallen son's grave; the back Table of Contents in 029.txt misprints it as '5. A fiakercső'. Render both as '5. The Son-Seeker' so Batch 5 matches cleanly."
+    },
+    {
+      "source": "6. Postások a háborúban",
+      "translation": "### 6. Postal Men in the War",
+      "notes": "Sketch 6 title; covers field-post officers and switchboard clerks alike."
+    },
+    {
+      "source": "7. Két tűz között",
+      "translation": "### 7. Between Two Fires",
+      "notes": "Sketch 7 title."
+    },
+    {
+      "source": "8. Katonadolog",
+      "translation": "### 8. A Soldier's Lot",
+      "notes": "Sketch 8 title; matches József Boldog's deadpan report ('A soldier's lot, sir')."
+    },
+    {
+      "source": "9. Lázban",
+      "translation": "### 9. In a Fever",
+      "notes": "Sketch 9 title."
+    },
+    {
+      "source": "10. Csirke a drót közt",
+      "translation": "### 10. Chicken in the Wire",
+      "notes": "Sketch 10 title."
+    },
+    {
+      "source": "11. Hazaitta magát",
+      "translation": "### 11. Drank Himself Home",
+      "notes": "Sketch 11 title; echoes Uncle János's punchline."
+    },
+    {
+      "source": "12. Dáska",
+      "translation": "### 12. Dáska",
+      "notes": "Sketch 12 title; fourteen-year-old Russian peasant girl."
+    },
+    {
+      "source": "13. Kinek, hogy szolgál a szerencse",
+      "translation": "### 13. How Luck Serves Each Man",
+      "notes": "Sketch 13 title (TOC omits comma)."
+    },
+    {
+      "source": "14. Egy elsőrendű dolog",
+      "translation": "### 14. A First-Rate Affair",
+      "notes": "Sketch 14 title."
+    },
+    {
+      "source": "Légrády Testvérek",
+      "translation": "Légrády Brothers",
+      "notes": "1918 Budapest publisher on title page."
+    },
+    {
+      "source": "Garay Ákos",
+      "translation": "Ákos Garay",
+      "notes": "War illustrator credited on title page."
+    },
+    {
+      "source": "Cserepes",
+      "translation": "Cserepes",
+      "notes": "Faithful Hungarian peasant orderly in Sketch 3."
+    },
+    {
+      "source": "Szabó János / Angyal András",
+      "translation": "János Szabó / András Angyal",
+      "notes": "Two labor-corps men from Zubogy in Gömör County (Sketches 4 and 7); Western given-surname order."
+    },
+    {
+      "source": "Bencze tanár / Rezső / Kuba főhadnagy",
+      "translation": "Professor Bencze / Rezső / First Lieutenant Kuba",
+      "notes": "Retired schoolmaster from Hódmezővásárhely searching for his fallen lieutenant son Rezső in Sketch 5."
+    },
+    {
+      "source": "Jaroslav kapitány / Mária",
+      "translation": "Captain Jaroslav / Mária",
+      "notes": "Polish captain and his missing wife near Kolomea in Sketch 6."
+    },
+    {
+      "source": "Keresztes / Barát Jóska / Komáromi / Veres István",
+      "translation": "Keresztes / Jóska Barát / Komáromi / István Veres",
+      "notes": "Hungarian labor-corps men under shellfire in Sketch 7."
+    },
+    {
+      "source": "Boldog József / Kesely / Sárga",
+      "translation": "József Boldog / Kesely / Sorrel",
+      "notes": "Wagon teamster hit by a train and his horses in Sketch 8; preserve the 'Boldog' ('Happy') surname pun in the officer's reply."
+    },
+    {
+      "source": "Tóni / Pici",
+      "translation": "Tóni / Pici",
+      "notes": "Regimental comrades during the night raid in Sketch 9."
+    },
+    {
+      "source": "János bácsi",
+      "translation": "Uncle János",
+      "notes": "Older Hungarian wagon escort stranded in Brody in Sketch 11."
+    },
+    {
+      "source": "Busa János / Hideg István",
+      "translation": "János Busa / István Hideg",
+      "notes": "Unlucky infantryman and his father-in-law in Sketch 13."
+    },
+    {
+      "source": "Sznistyák százados / Zsifkovics hadbíró / Ajkay ezredorvos / Kláner",
+      "translation": "Captain Sznistyák / Judge-Advocate Zsifkovics / Regimental Surgeon Ajkay / Kláner",
+      "notes": "Officers swapping anecdotes in Sketch 14."
+    },
+    {
+      "source": "Gácsország / Galicia",
+      "translation": "Galicia",
+      "notes": "Keep 'Galicia' consistently across datelines and prose."
+    },
+    {
+      "source": "Przemysl / Semiszli",
+      "translation": "Przemysl / Semisli",
+      "notes": "Keep 'Przemysl' in datelines and peasant phonetic 'Semisli' in Sketch 4 narration."
+    },
+    {
+      "source": "Lemberg / Brody / Stryj / Drohobic / Kolomea / Zoltánce / Kalniatice / Muravica / Ikva",
+      "translation": "Lemberg / Brody / Stryj / Drohobycz / Kolomea / Zoltánce / Kalniatice / Muravica / Ikva",
+      "notes": "Consistent Galician/Volhynian place and river spellings across sketches."
+    },
+    {
+      "source": "Szurmay-csoport / Szurmay-sereg",
+      "translation": "Szurmay Group / Szurmay Army",
+      "notes": "Austro-Hungarian force under General Sándor Szurmay; keep peasant 'Surmai' in Sketch 11 quote."
+    },
+    {
+      "source": "honvéd / baka",
+      "translation": "Honvéd / infantryman",
+      "notes": "Royal Hungarian Home Defense soldier vs. regular rank-and-file foot soldier."
+    },
+    {
+      "source": "arbájter / arbájtermunkás",
+      "translation": "labor-corps man / military laborer",
+      "notes": "Unarmed military labor-gang worker (German Arbeiter)."
+    },
+    {
+      "source": "zászlós / százados / ezredes / ezredorvos / hadbíró",
+      "translation": "ensign / Captain / Colonel / regimental surgeon / judge-advocate",
+      "notes": "Consistent Austro-Hungarian ranks and staff roles."
+    },
+    {
+      "source": "svarmlénia / áncelmars / ángriff / hirsplacc / krigszfrájvilliger / fuccs",
+      "translation": "skirmish line / single-file march / assault / dressing station / *Kriegsfreiwilliger* (war volunteers) / *futsch* (kaput)",
+      "notes": "Hungarian phonetic borrowings of German military jargon in soldier speech."
+    },
+    {
+      "source": "muszka / muszi / polyák / tót",
+      "translation": "Muscovite / Russki / Pole (Polish) / Slovak",
+      "notes": "Unsoftened period ethnonyms in soldier speech."
+    },
+    {
+      "source": "szolgabíró",
+      "translation": "district magistrate",
+      "notes": "Rural Hungarian county chief constable/magistrate."
+    },
+    {
+      "source": "lenung / korona / fillér / krajcár / pengő",
+      "translation": "soldier's pay / crown / fillér / kreuzer / florin",
+      "notes": "Austro-Hungarian military pay (Löhnung) and coinage."
+    },
+    {
+      "source": "15. A macska",
+      "translation": "### 15. The Cat",
+      "notes": "Sketch 15 title."
+    },
+    {
+      "source": "16. Tisztességes magyarok",
+      "translation": "### 16. Decent Hungarians",
+      "notes": "Sketch 16 title; echoes old Sámuel's closing definition ('Decent folk, sir')."
+    },
+    {
+      "source": "17. Csujes",
+      "translation": "### 17. Csujes",
+      "notes": "Sketch 17 title; preserves the front-line camp slang word defined in-text."
+    },
+    {
+      "source": "18. Kukoricakása",
+      "translation": "### 18. Cornmeal Mush",
+      "notes": "Sketch 18 title."
+    },
+    {
+      "source": "19. A bécsi ütközet",
+      "translation": "### 19. The Battle of Vienna",
+      "notes": "Sketch 19 title."
+    },
+    {
+      "source": "20. Orosz cigaretta",
+      "translation": "### 20. Russian Cigarettes",
+      "notes": "Sketch 20 title."
+    },
+    {
+      "source": "21. Fedezékből",
+      "translation": "### 21. Out of Cover",
+      "notes": "Sketch 21 title."
+    },
+    {
+      "source": "22. Késik a posta",
+      "translation": "### 22. The Mail Is Late",
+      "notes": "Sketch 22 title."
+    },
+    {
+      "source": "23. Kárpáti emlék",
+      "translation": "### 23. A Carpathian Souvenir",
+      "notes": "Sketch 23 title; ironic medical reference to the captain's Carpathian lung disease."
+    },
+    {
+      "source": "24. Negyven huszár",
+      "translation": "### 24. Forty Hussars",
+      "notes": "Sketch 24 title."
+    },
+    {
+      "source": "25. Óévi levél",
+      "translation": "### 25. Old Year's Letter",
+      "notes": "Sketch 25 title."
+    },
+    {
+      "source": "csujes",
+      "translation": "*csujes*",
+      "notes": "Camp slang from South Slav 'cujes' ('you hear?!'), applied to local Slavs, stubborn horses, and mired cannon in Sketch 17."
+    },
+    {
+      "source": "hadapródjelölt őrmester / hadapródőrmester / kadetaspirant",
+      "translation": "officer-cadet sergeant / cadet sergeant / officer-cadet",
+      "notes": "Austro-Hungarian cadet NCO and officer-candidate ranks in Sketches 15 and 23."
+    },
+    {
+      "source": "Barcza Ambrus / Erzsi / Sámuel",
+      "translation": "Ambrus Barcza / Erzsi / Sámuel",
+      "notes": "Peasant soldier, his wife, and the elder of the platoon in Sketch 16."
+    },
+    {
+      "source": "Aladár / Somogyi / Major / Keresztes / Weisz / Lám",
+      "translation": "Aladár / Somogyi / Major / Keresztes / Weisz / Lám",
+      "notes": "Artillerymen of the Second Battery in Sketch 19."
+    },
+    {
+      "source": "tüzmester / főtörzsorvos / batrikommandáns",
+      "translation": "master-gunner / senior staff surgeon / battery commander",
+      "notes": "Artillery NCO (Feuerwerker), senior medical officer (Oberstabsarzt), and battery commander in Sketch 19."
+    },
+    {
+      "source": "berájcsaft / formájszter / Legitimationskarte / Stambilia",
+      "translation": "*Bereitschaft* guard patrol / *Vormeister* / ID pass / office stamp",
+      "notes": "Vienna garrison patrol and paperwork slang in Sketch 19."
+    },
+    {
+      "source": "Bencze közhonvéd / Zolkiew",
+      "translation": "Private Bencze / Zolkiew",
+      "notes": "Jaw-wounded Upper-Tisza Honvéd private and Russian military hospital town in Sketch 20."
+    },
+    {
+      "source": "Tormay őrnagy / Lola",
+      "translation": "Major Tormay / Lola",
+      "notes": "Battalion commander and the lieutenant's correspondent in Sketch 22."
+    },
+    {
+      "source": "Guth / Váry / Láng / Tertsek / Szkorka / Ladány hadnagy",
+      "translation": "Guth / Váry / Láng / Tertsek / Szkorka / Lieutenant Ladány",
+      "notes": "Captain's orderly and fellow officers in Sketch 23."
+    },
+    {
+      "source": "Uzsok / Száva / Újvidék / Olmüc / Ikvapart",
+      "translation": "Uzsok / Sava / Újvidék / Olmütz / Ikva Bank",
+      "notes": "Front-line locations, river, and hospital town across Sketches 16 and 23-25."
+    },
+    {
+      "source": "Agocs Mária / Farkas / Mariska / Agocs Lojzi / Kis Andrásné / Ferenc",
+      "translation": "Mária Agocs / Farkas / Mariska / Lojzi Agocs / Mrs. András Kis / Ferenc",
+      "notes": "Family members and village neighbors named in Sketch 25 ('Old Year's Letter')."
+    },
+    {
+      "source": "svarom-kályha / svaromkályha / dekung / mars / kolon / Feld / Stellung",
+      "translation": "trench stove / dugout / marching draft / supply column / *Feld* (the front) / *Stellung* line",
+      "notes": "Trench and garrison Germanisms used by Hungarian soldiers across Sketches 16-25."
+    },
+    {
+      "source": "kukoricakása / kukuruz / pogácsa / görhe / sósborszesz",
+      "translation": "cornmeal mush / *kukuruz* / *pogácsa* scones / cornmeal *görhe* / rubbing spirit",
+      "notes": "Hospital fare and home parcel items in Sketches 18 and 25."
+    },
+    {
+      "source": "forint",
+      "translation": "florin",
+      "notes": "Pre-1892 gulden/forint monetary reckoning retained in peasant speech in Sketches 16 and 25."
+    },
+    {
+      "source": "I. Játék a sáncárokban",
+      "translation": "### I. A Game in the Trench",
+      "notes": "Part II Story I title."
+    },
+    {
+      "source": "II. Sárika",
+      "translation": "### II. Sárika",
+      "notes": "Part II Story II title."
+    },
+    {
+      "source": "III. Huj, huj",
+      "translation": "### III. Huj, Huj",
+      "notes": "Part II Story III title; medieval Conquest-era Hungarian war cry."
+    },
+    {
+      "source": "IV. A jó Isten bánata",
+      "translation": "### IV. The Good Lord's Sorrow",
+      "notes": "Part II Story IV title."
+    },
+    {
+      "source": "V. Gyereksírás",
+      "translation": "### V. A Child Crying",
+      "notes": "Part II Story V title."
+    },
+    {
+      "source": "VI. Kétszázötven lángos",
+      "translation": "### VI. Two Hundred and Fifty Lángos",
+      "notes": "Part II Story VI title."
+    },
+    {
+      "source": "VII. Pár szó",
+      "translation": "### VII. A Few Words",
+      "notes": "Part II Story VII title."
+    },
+    {
+      "source": "rác / rácok",
+      "translation": "Serb / the Serbs",
+      "notes": "Period colloquial Hungarian ethnonym for Serbs in Story I alongside 'szerb'."
+    },
+    {
+      "source": "Nieder! / niderözés",
+      "translation": "*Nieder!* / *Nieder*-ing",
+      "notes": "German drill command ('Down!') and peasant-soldier verbification in Story I."
+    },
+    {
+      "source": "Sárika / Török tizedes / cibil",
+      "translation": "Sárika / Corporal Török / civvy",
+      "notes": "Lieutenant's sweetheart (used as the night-raid password, distorted by Cossacks as 'Scharrikka'), scouting corporal, and playful slang for 'civilian' in Story II."
+    },
+    {
+      "source": "bozsemoj",
+      "translation": "*bozhe moi*",
+      "notes": "Russian/Ruthenian exclamation ('my God') spoken by Galician peasants in Story II."
+    },
+    {
+      "source": "huj, huj / Juj magyarszki!",
+      "translation": "*huj, huj* / Juj magyarszki!",
+      "notes": "Ancient Magyar war cry and panicked Russian-pidgin outcry of fleeing Cossacks in Story III."
+    },
+    {
+      "source": "kun / somogyi",
+      "translation": "Cuman / from Somogy",
+      "notes": "Regional Hungarian identities (Great Plain Cuman and Transdanubian Somogy) among wounded soldiers in Story IV."
+    },
+    {
+      "source": "kuruc világ",
+      "translation": "wild Kuruc times",
+      "notes": "Proverbial Hungarian idiom invoking 17th-18th c. Kuruc insurgent skirmishing to describe fierce combat in Story V."
+    },
+    {
+      "source": "Vác / tamási domb",
+      "translation": "Vác / Tamási hill",
+      "notes": "Danube Bend town north of Budapest and local hill landmark in Story V."
+    },
+    {
+      "source": "Homonna / Dobai Pali",
+      "translation": "Homonna / Pali Dobai",
+      "notes": "Upper Hungary town (Humenne) and heavy-artillery battery comrade in Story VI."
+    },
+    {
+      "source": "pesti macher / komiszkenyér / mántli / véka",
+      "translation": "Pest *macher* / army bread / greatcoat / measure",
+      "notes": "Urban Pest operator slang, ration bread (Kommissbrot), greatcoat (Mantel), and traditional flour measure in Story VI."
+    },
+    {
+      "source": "Mária Terézia-laktanya",
+      "translation": "Maria Theresa Barracks",
+      "notes": "Budapest Honvéd barracks tram stop in Story VII."
+    },
+    {
+      "source": "VIII. Az igazi bosszúság!",
+      "translation": "### VIII. The Real Vexation!",
+      "notes": "Part II Story VIII title (029.txt back TOC omits '!')."
+    },
+    {
+      "source": "IX. Finnyásság",
+      "translation": "### IX. Finickiness",
+      "notes": "Part II Story IX title."
+    },
+    {
+      "source": "X. Szervusz Rozikám, csak Moszkvába megyek / X. Szervusz Rozikám",
+      "translation": "### X. So Long, Rozikám, I'm Only Off to Moscow",
+      "notes": "Part II Story X title; 029.txt back TOC shortens to 'X. Szervusz Rozikám'--render identically so Batch 5 matches TARTALOM."
+    },
+    {
+      "source": "XI. Szőlő, kenyér, miegymás",
+      "translation": "### XI. Grapes, Bread, and Whatnot",
+      "notes": "Part II Story XI title."
+    },
+    {
+      "source": "XII. Kis Samu Jóska",
+      "translation": "### XII. Kis Samu Jóska",
+      "notes": "Part II Story XII title; telescopes the names of two Székely comrades (Kis Samu and Samu Jóska) kept in Hungarian roll-call surname-first order."
+    },
+    {
+      "source": "XIII. Az orosz invázió után",
+      "translation": "### XIII. After the Russian Invasion",
+      "notes": "Part II Story XIII title."
+    },
+    {
+      "source": "XIV. Mikor a katonák pihennek",
+      "translation": "### XIV. When Soldiers Rest",
+      "notes": "Part II Story XIV title."
+    },
+    {
+      "source": "keleti pályaudvar",
+      "translation": "Eastern Railway Station",
+      "notes": "Budapest terminal where wounded troops arrived from the Serbian front in Story VIII."
+    },
+    {
+      "source": "Rozikám / Ferenc Jóska",
+      "translation": "Rozikám / Ferenc Jóska",
+      "notes": "Soldier's sweetheart kept with intimate Hungarian diminutive and folk nickname for Emperor Franz Joseph in Story X folk song."
+    },
+    {
+      "source": "untóglik / reglama / stráf",
+      "translation": "*untauglich* (unfit) / regulations / *Straf*",
+      "notes": "Hungarian-German military borrowings (untauglich, Reglement, Strafe) in soldier and garrison speech in Stories X-XI."
+    },
+    {
+      "source": "Kis Samu / Samu Jóska / Bözsi",
+      "translation": "Kis Samu / Samu Jóska / Bözsi",
+      "notes": "Two Székely comrades kept in Hungarian surname-first roll-call order so their names overlap into 'Kis Samu Jóska', plus Samu Jóska's little daughter Bözsi in Story XII."
+    },
+    {
+      "source": "paréj / édeslapu",
+      "translation": "wild spinach / sweet-dock",
+      "notes": "Foraged wild field greens sought by Kis Samu in Story XII."
+    },
+    {
+      "source": "kend",
+      "translation": "you / friend (respectful rural address)",
+      "notes": "Traditional Székely formal peasant pronoun marking the sudden shift from comrade banter to solemn fatherly dignity in Story XII."
+    },
+    {
+      "source": "Munkács / Lavocne / Volóc / Verhovina / Kőrösmező / Skole / Almamező / Szolyva / Szinevucskó",
+      "translation": "Munkács / Lavocne / Volóc / Verhovina / Kőrösmező / Skole / Almamező / Szolyva / Szinevucskó",
+      "notes": "Carpathian, Subcarpathian, and Galician railway stations, regions, and towns in Stories XIII-XIV."
+    },
+    {
+      "source": "werndli-flinta / Blockhaus",
+      "translation": "Werndl musket / *Blockhaus*",
+      "notes": "Outdated single-shot 1867 Werndl reserve rifle and railway signal-box machinery in Story XIII."
+    },
+    {
+      "source": "pelzmellény / tisztiszolga / puccer / prófunt / táphadnagy",
+      "translation": "fur waistcoat / orderly / batman / ration bread / grub-lieutenant",
+      "notes": "Officer slang, winter kit, and rations in Story XIV."
+    },
+    {
+      "source": "XV. Levél",
+      "translation": "### XV. A Letter",
+      "notes": "Part II Story XV title closing 'A Little Mirror of War' (Oct. 30, 1914)."
+    },
+    {
+      "source": "Tartalom",
+      "translation": "## Contents",
+      "notes": "Back-of-book Table of Contents heading in 029.txt."
+    },
+    {
+      "source": "Kis Kovács / Kovács Imre",
+      "translation": "Kis Kovács / Imre Kovács",
+      "notes": "Two peasant soldiers nicknamed Kis Kovács: the prankster killed in Story XV and the Porcsalma volunteer Imre Kovács killed in 'The Carpathian Storm'."
+    },
+    {
+      "source": "Erzsi / Erzsu / Jani sógor",
+      "translation": "Erzsi / little Erzsu / brother-in-law Jani",
+      "notes": "The peasant soldier's wife, little daughter, and brother-in-law back home in Story XV ('A Letter')."
+    },
+    {
+      "source": "Mara / Végh Ilus (Iluska)",
+      "translation": "Mara / Ilus Végh (Iluska)",
+      "notes": "Bandi Dóry's calculating Pest acquaintance and the courageous Verhovina schoolmistress whose name becomes the night-raid password."
+    },
+    {
+      "source": "János / Schulz szakaszvezető",
+      "translation": "János / Lance-Sergeant Schulz",
+      "notes": "Bandi Dóry's Nyírség orderly and the railway-security detachment's veteran NCO in 'The Carpathian Storm'."
+    },
+    {
+      "source": "Szijgyártó / Morvai / Pap / Csürös / Botka",
+      "translation": "Szijgyártó / Morvai / Pap / Csürös / Botka",
+      "notes": "Hungarian platoon soldiers chosen for the night assault in 'The Carpathian Storm'."
+    },
+    {
+      "source": "népkefélők",
+      "translation": "*home-screwers*",
+      "notes": "Ribald barracks pun on népfölkelő ('home-guard militiaman') spoken by the Munkács lawyer in 'The Carpathian Storm'."
+    },
+    {
+      "source": "vasútbiztosító osztag / tábori őrség",
+      "translation": "railway-security detachment / field picket duty",
+      "notes": "Carpathian rail-guard unit and outpost assignment in 'The Carpathian Storm'."
+    },
+    {
+      "source": "Nyugati pályaudvar / Szolnok / Debrecen / Hajdúhadház / Latorca / Verecke / Brassó / Marosvásárhely",
+      "translation": "Western Railway Station / Szolnok / Debrecen / Hajdúhadház / Latorca / Verecke / Brassó / Marosvásárhely",
+      "notes": "Budapest terminal, Great Plain and Transylvanian towns, river, and Carpathian pass in 'The Carpathian Storm'."
+    },
+    {
+      "source": "rusznyákok / oláh",
+      "translation": "Rusnyaks / Romanian",
+      "notes": "Blunt soldier ethnonym for local Carpathian Ruthenians alongside 'Ruthenian', and period ethnonym for Romanian."
+    },
+    {
+      "source": "instállom",
+      "translation": "begging your pardon, sir",
+      "notes": "Traditional peasant deferential tag spoken by János and Imre Kovács when addressing Bandi Dóry."
+    },
+    {
+      "source": "ekrazit-bomba / dum-dum löveg / földrengésíró tű",
+      "translation": "ekrazit-bomb / dum-dum bullets / seismograph needle",
+      "notes": "1914 industrial-warfare imagery welded into biblical verse diction in 'Psalm'."
+    },
+    {
+      "source": "Uram / Kezdetben vala az Ige",
+      "translation": "O Lord / In the beginning was the Word",
+      "notes": "Károli-Bible and King James liturgical register framing 'Psalm'."
+    }
+  ]
+}

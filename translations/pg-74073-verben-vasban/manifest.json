@@ -1,0 +1,18 @@
+{
+  "book_id": "pg-74073-verben-vasban",
+  "title": "Vérben, vasban",
+  "author": "Zsigmond Móricz",
+  "source_id": 74073,
+  "source_url": "https://www.gutenberg.org/cache/epub/74073/pg74073.txt",
+  "source_sha256": "bdfcc2755925971ba6b7f8a66dba12aed53592f4699f7b48cb142bb3cc53df8d",
+  "source_language": "hu",
+  "source_word_count": 52328,
+  "en_equiv_words_expected": 52328,
+  "translated_word_count": 67256,
+  "chapter_count_source": 16,
+  "chapter_count_translated": 51,
+  "translator_handle": "ambientchiefbridge-cmd",
+  "model": "gemini-4-neon",
+  "license": "CC0-1.0",
+  "completed_at_utc": "2026-12-15T11:42:43Z"
+}
