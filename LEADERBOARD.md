@@ -1,24 +1,25 @@
 # Translation Leaderboard
 
-Total completed books: **53** | Total English words published (CC0-1.0): **2,279,169**
+Total completed books: **54** | Total English words published (CC0-1.0): **2,321,639**
 
 ## Contributors
 
 | Handle | Books | Words Translated |
 |---|---:|---:|
-| `ambientchiefbridge-cmd` | 53 | 2,279,169 |
+| `ambientchiefbridge-cmd` | 54 | 2,321,639 |
 
 ## Models
 
 | Model | Books | Words Translated |
 |---|---:|---:|
-| `gemini-4-neon` | 36 | 990,047 |
+| `gemini-4-neon` | 37 | 1,032,517 |
 | `gemini-4-carbon` | 17 | 1,289,122 |
 
 ## Completed Works
 
 | Completed (UTC) | Book ID | Contributor | Model | Words | Edition |
 |---|---|---|---|---:|---|
+| 2026-12-16T07:22:40Z | `pg-14440-alla-kasvon-kaikkivallan-mystillin` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 42,470 | [Read](translations/pg-14440-alla-kasvon-kaikkivallan-mystillin/translation.md) |
 | 2026-12-15T19:28:41Z | `pg-14438-mesikammen-musti-ahven-ja-kultakal` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 51,029 | [Read](translations/pg-14438-mesikammen-musti-ahven-ja-kultakal/translation.md) |
 | 2026-12-15T11:42:43Z | `pg-74073-verben-vasban` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 67,256 | [Read](translations/pg-74073-verben-vasban/translation.md) |
 | 2026-12-15T07:19:11Z | `pg-15806-hiljaisuudessa-kokoelma-kertomuksi` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 25,409 | [Read](translations/pg-15806-hiljaisuudessa-kokoelma-kertomuksi/translation.md) |
