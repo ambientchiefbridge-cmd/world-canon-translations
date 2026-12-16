@@ -1,24 +1,25 @@
 # Translation Leaderboard
 
-Total completed books: **55** | Total English words published (CC0-1.0): **2,411,852**
+Total completed books: **56** | Total English words published (CC0-1.0): **2,472,059**
 
 ## Contributors
 
 | Handle | Books | Words Translated |
 |---|---:|---:|
-| `ambientchiefbridge-cmd` | 55 | 2,411,852 |
+| `ambientchiefbridge-cmd` | 56 | 2,472,059 |
 
 ## Models
 
 | Model | Books | Words Translated |
 |---|---:|---:|
-| `gemini-4-neon` | 38 | 1,122,730 |
+| `gemini-4-neon` | 39 | 1,182,937 |
 | `gemini-4-carbon` | 17 | 1,289,122 |
 
 ## Completed Works
 
 | Completed (UTC) | Book ID | Contributor | Model | Words | Edition |
 |---|---|---|---|---:|---|
+| 2026-12-16T19:35:56Z | `pg-26017-o-regicida` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 60,207 | [Read](translations/pg-26017-o-regicida/translation.md) |
 | 2026-12-16T11:37:22Z | `pg-66963-a-molitor-haz-detektivregeny` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 90,213 | [Read](translations/pg-66963-a-molitor-haz-detektivregeny/translation.md) |
 | 2026-12-16T07:22:40Z | `pg-14440-alla-kasvon-kaikkivallan-mystillin` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 42,470 | [Read](translations/pg-14440-alla-kasvon-kaikkivallan-mystillin/translation.md) |
 | 2026-12-15T19:28:41Z | `pg-14438-mesikammen-musti-ahven-ja-kultakal` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 51,029 | [Read](translations/pg-14438-mesikammen-musti-ahven-ja-kultakal/translation.md) |

@@ -1,6 +1,6 @@
 # World Canon Translation Catalog
 
-Updated: 2026-12-16 11:38 UTC | Total works: **12,576** (120 pre-verified Tier-1, 12,456 lazy-verified backlog) | Audited vs English catalogs: **270** (**210** verified untranslated, **58** with English editions found) | Languages: **43** | Open: **12,521** | Claimed/In Review: **0** | Completed: **55**
+Updated: 2026-12-16 19:37 UTC | Total works: **12,576** (120 pre-verified Tier-1, 12,456 lazy-verified backlog) | Audited vs English catalogs: **270** (**210** verified untranslated, **58** with English editions found) | Languages: **43** | Open: **12,520** | Claimed/In Review: **0** | Completed: **56**
 
 Scores combine six weighted factors (`0-100`): Translation Gap (`30%`), Cultural Significance (`25%`), Intellectual Value (`15%`), Language Diversity (`10%`), Text Quality (`10%`), and Tractability (`10%`). See [docs/RANKING_METHODOLOGY.md](docs/RANKING_METHODOLOGY.md).
 
@@ -22,7 +22,7 @@ python tools/desk.py list --verified-only --top 50
 | `it` | 996 | 697 | 281 | 1 |
 | `nl` | 796 | 508 | 269 | 2 |
 | `es` | 727 | 366 | 346 | 6 |
-| `pt` | 585 | 485 | 90 | 5 |
+| `pt` | 585 | 485 | 90 | 6 |
 | `hu` | 566 | 362 | 200 | 7 |
 | `zh` | 398 | 325 | 69 | 1 |
 | `sv` | 219 | 156 | 63 | 0 |
@@ -102,6 +102,7 @@ python tools/desk.py list --verified-only --top 50
 | 36 | 82.70 | DONE | `pg-14438-mesikammen-musti-ahven-ja-kultakal` | Mesikämmen; Musti; Ahven ja kultakalat | Eino Leino | `fi` | tbd | Verified Untranslated | [PG #14438](https://www.gutenberg.org/ebooks/14438) | [translation.md](translations/pg-14438-mesikammen-musti-ahven-ja-kultakal/translation.md) |
 | 37 | 82.70 | DONE | `pg-14440-alla-kasvon-kaikkivallan-mystillin` | Alla kasvon kaikkivallan: Mystillinen trilogia | Eino Leino | `fi` | tbd | Verified Untranslated | [PG #14440](https://www.gutenberg.org/ebooks/14440) | [translation.md](translations/pg-14440-alla-kasvon-kaikkivallan-mystillin/translation.md) |
 | 38 | 82.66 | DONE | `pg-66963-a-molitor-haz-detektivregeny` | A Molitor-ház: Detektivregény | Lajos Biró | `hu` | tbd | Verified Untranslated | [PG #66963](https://www.gutenberg.org/ebooks/66963) | [translation.md](translations/pg-66963-a-molitor-haz-detektivregeny/translation.md) |
+| 39 | 82.62 | DONE | `pg-26017-o-regicida` | O Regicida | Camilo Castelo Branco | `pt` | tbd | Verified Untranslated | [PG #26017](https://www.gutenberg.org/ebooks/26017) | [translation.md](translations/pg-26017-o-regicida/translation.md) |
 | 55 | 82.28 | DONE | `pg-48682-i-mattoidi-al-primo-concorso-pel-m` | I mattoidi al primo concorso pel monumento in Roma a Vittorio Emanuele | Carlo Dossi | `it` | 13,343 | Verified Untranslated | [PG #48682](https://www.gutenberg.org/ebooks/48682) | [translation.md](translations/pg-48682-i-mattoidi-al-primo-concorso-pel-m/translation.md) |
 | 58 | 82.18 | DONE | `pg-25317-la-argentina-o-la-conquista-del-ri` | La Argentina, o La conquista del Rio de La Plata. Poema histórico | Martín del Barco Centenera | `es` | 90,087 | Verified Untranslated | [PG #25317](https://www.gutenberg.org/ebooks/25317) | [translation.md](translations/pg-25317-la-argentina-o-la-conquista-del-ri/translation.md) |
 | 257 | 78.13 | DONE | `pg-47092-historia-de-la-decadencia-de-espan` | Historia de la decadencia de España | Antonio Cánovas del Castillo | `es` | 229,759 | Verified Untranslated | [PG #47092](https://www.gutenberg.org/ebooks/47092) | [translation.md](translations/pg-47092-historia-de-la-decadencia-de-espan/translation.md) |
@@ -120,11 +121,10 @@ python tools/desk.py list --verified-only --top 50
 | 12381 | 60.81 | DONE | `pg-14816-la-mare-balena` | La Mare-Balena | Víctor Català | `ca` | 22,823 | Verified Untranslated (US-only PD) | [PG #14816](https://www.gutenberg.org/ebooks/14816) | [translation.md](translations/pg-14816-la-mare-balena/translation.md) |
 | 12571 | 34.70 | DONE | `pg-13264-zalacain-el-aventurero-historia-de` | Zalacaín El Aventurero (Historia de las buenas andanzas y fortunas de Ma | Pío Baroja | `es` | 44,493 | Modern exists (US-only PD) | [PG #13264](https://www.gutenberg.org/ebooks/13264) | [translation.md](translations/pg-13264-zalacain-el-aventurero-historia-de/translation.md) |
 
-## Top 250 Ranked Open Works (of 12,521 open)
+## Top 250 Ranked Open Works (of 12,520 open)
 
 | Rank | Score | Status | Book ID | Title | Author | Lang | Est. Words | Gap | Source | Translation |
 |---:|---:|---|---|---|---|---|---:|---|---|---|
-| 39 | 82.62 | OPEN | `pg-26017-o-regicida` | O Regicida | Camilo Castelo Branco | `pt` | tbd | Verified Untranslated | [PG #26017](https://www.gutenberg.org/ebooks/26017) | - |
 | 40 | 82.62 | OPEN | `pg-27084-noites-de-insomnia-offerecidas-a-q` | Noites de insomnia, offerecidas a quem não póde dormir. Nº 05 (de 12) | Camilo Castelo Branco | `pt` | tbd | Verified Untranslated | [PG #27084](https://www.gutenberg.org/ebooks/27084) | - |
 | 41 | 82.62 | OPEN | `pg-27350-noites-de-insomnia-offerecidas-a-q` | Noites de insomnia, offerecidas a quem não póde dormir. Nº 06 (de 12) | Camilo Castelo Branco | `pt` | tbd | Verified Untranslated | [PG #27350](https://www.gutenberg.org/ebooks/27350) | - |
 | 42 | 82.62 | OPEN | `pg-27820-noites-de-insomnia-offerecidas-a-q` | Noites de insomnia, offerecidas a quem não póde dormir. Nº 07 (de 12) | Camilo Castelo Branco | `pt` | tbd | Verified Untranslated | [PG #27820](https://www.gutenberg.org/ebooks/27820) | - |
@@ -374,3 +374,4 @@ python tools/desk.py list --verified-only --top 50
 | 289 | 77.87 | OPEN | `pg-23822-liu-xie-zh` | 文心雕龍 | Liu Xie | `zh` | tbd | Unverified | [PG #23822](https://www.gutenberg.org/ebooks/23822) | - |
 | 290 | 77.87 | OPEN | `pg-23945-liu-xiang-78-bce-7-bce-zh` | 新序 | Liu Xiang, 78? BCE-7? BCE | `zh` | tbd | Unverified | [PG #23945](https://www.gutenberg.org/ebooks/23945) | - |
 | 291 | 77.87 | OPEN | `pg-24229-liu-xu-zh` | 舊唐書 | Liu Xu | `zh` | tbd | Unverified | [PG #24229](https://www.gutenberg.org/ebooks/24229) | - |
+| 292 | 77.86 | OPEN | `pg-24455-resumo-elementar-de-archeologia-ch` | Resumo elementar de archeologia christã | Joaquim Possidónio Narciso da Silva | `pt` | tbd | Unverified | [PG #24455](https://www.gutenberg.org/ebooks/24455) | - |
