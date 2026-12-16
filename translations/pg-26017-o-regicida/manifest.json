@@ -1,0 +1,18 @@
+{
+  "book_id": "pg-26017-o-regicida",
+  "title": "O Regicida",
+  "author": "Camilo Castelo Branco",
+  "source_id": 26017,
+  "source_url": "https://www.gutenberg.org/cache/epub/26017/pg26017.txt",
+  "source_sha256": "212962fb3b76426788ee65d11c7fa266ca25e1a4c3189e37fc9ec29706821340",
+  "source_language": "pt",
+  "source_word_count": 52404,
+  "en_equiv_words_expected": 52404,
+  "translated_word_count": 60207,
+  "chapter_count_source": 22,
+  "chapter_count_translated": 46,
+  "translator_handle": "ambientchiefbridge-cmd",
+  "model": "gemini-4-neon",
+  "license": "CC0-1.0",
+  "completed_at_utc": "2026-12-16T19:35:56Z"
+}

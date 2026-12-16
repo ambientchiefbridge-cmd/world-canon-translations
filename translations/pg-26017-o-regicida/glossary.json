@@ -1,0 +1,559 @@
+{
+  "entries": [
+    {
+      "source": "Domingos Leite Pereira",
+      "translation": "Domingos Leite Pereira",
+      "notes": "Main protagonist, apothecary turned customs clerk, royal chapel boy, civil scrivener, and would-be regicide; also referred to as Domingos Leite."
+    },
+    {
+      "source": "Maria Isabel Traga-malhas",
+      "translation": "Maria Isabel Traga-malhas",
+      "notes": "Daughter of João Bernardes Traga-malhas and wife of Domingos Leite; known for striking beauty and sheltered upbringing."
+    },
+    {
+      "source": "Roque da Cunha",
+      "translation": "Roque da Cunha",
+      "notes": "Cutthroat, confidant, and eventual betrayer of Domingos Leite; uses blunt, intimate 'tu' forms with him."
+    },
+    {
+      "source": "Angela",
+      "translation": "Ângela",
+      "notes": "Young daughter of Domingos Leite and Maria Isabel."
+    },
+    {
+      "source": "Antonio Leite",
+      "translation": "António Leite",
+      "notes": "Father of Domingos Leite, master cutler of Guimarães; married to Maria Pereira."
+    },
+    {
+      "source": "Maria Pereira",
+      "translation": "Maria Pereira",
+      "notes": "Mother of Domingos Leite, sister of Frei Gaspar de Santa Teresa."
+    },
+    {
+      "source": "Fr. Gaspar de Sancta Thereza",
+      "translation": "Frei Gaspar de Santa Teresa",
+      "notes": "Uncle of Domingos Leite, Franciscan apostolic lecturer in moral theology in Lisbon."
+    },
+    {
+      "source": "Estevão de Lima",
+      "translation": "Estêvão de Lima",
+      "notes": "Chief apothecary at the Royal Hospital in Lisbon and Domingos Leite's pharmacy master."
+    },
+    {
+      "source": "Luiz das Povoas",
+      "translation": "Luís das Póvoas",
+      "notes": "Inspector of the Lisbon Customhouse and literary patron who secured Domingos Leite his clerkship and chapel post."
+    },
+    {
+      "source": "D. João IV",
+      "translation": "King João IV",
+      "notes": "Formerly Duke of Braganza, acclaimed King of Portugal in 1640; treated with biting irony by Camilo Castelo Branco. Use 'Dom João' before accession or when styled informally."
+    },
+    {
+      "source": "D. Filippe IV",
+      "translation": "King Philip IV",
+      "notes": "King of Spain during the Restoration wars; English regnal form 'Philip' used for Spanish monarchs."
+    },
+    {
+      "source": "Antonio Cavide",
+      "translation": "António Cavide",
+      "notes": "Secretary of State and confidant of King João IV (preserve 'Antonio Cabide' inside 17th-century manuscript quotes)."
+    },
+    {
+      "source": "Miguel de Vasconcellos",
+      "translation": "Miguel de Vasconcelos",
+      "notes": "Chief minister under the Duchess of Mantua, defenestrated in the December 1640 uprising."
+    },
+    {
+      "source": "Padre Luiz da Silveira",
+      "translation": "Father Luís da Silveira",
+      "notes": "Preacher from Alhandra and treasurer of São Miguel de Alfama; illicit admirer of Maria Isabel."
+    },
+    {
+      "source": "Marquez de Gouvêa (mordomo-mór)",
+      "translation": "Marquis of Gouveia (Lord High Steward)",
+      "notes": "Mordomo-mór rendered consistently as Lord High Steward."
+    },
+    {
+      "source": "Paço da Ribeira",
+      "translation": "Ribeira Palace",
+      "notes": "Royal palace on the Tagus waterfront in Lisbon; paired with Terreiro do Paço (Palace Square)."
+    },
+    {
+      "source": "Limoeiro",
+      "translation": "Limoeiro Prison",
+      "notes": "Main royal prison in Lisbon; retain Portuguese name with contextual cue."
+    },
+    {
+      "source": "Bêco dos Namorados",
+      "translation": "Beco dos Namorados (Lovers' Alley)",
+      "notes": "Dark Lisbon alley near São Mamede; glossed on first appearance and kept consistently in Portuguese afterwards."
+    },
+    {
+      "source": "Terreirinho do Ximenes",
+      "translation": "Terreirinho do Ximenes",
+      "notes": "Small square adjoining Beco dos Namorados in pre-1755 Lisbon."
+    },
+    {
+      "source": "Rua dos Torneiros / Tanoaria",
+      "translation": "Rua dos Torneiros / Tanoaria (Coopers' Street)",
+      "notes": "Preserve historic Lisbon street names lost in the 1755 earthquake, glossing Tanoaria as Coopers' Street where explained."
+    },
+    {
+      "source": "vossa mercê / V. S.ª / V. Ex.ª",
+      "translation": "Your Worship / Your Lordship / Your Excellency",
+      "notes": "Calibrate 17th-century Portuguese address hierarchy cleanly in dialogue; retain 'Dom' / 'Dona' for Portuguese nobility where natural."
+    },
+    {
+      "source": "escrivão do civel",
+      "translation": "scrivener of the civil court",
+      "notes": "Period judicial-administrative office held by Domingos Leite."
+    },
+    {
+      "source": "moço da capella real",
+      "translation": "boy of the royal chapel",
+      "notes": "Minor singing and liturgical post in the royal chapel at Ribeira Palace."
+    },
+    {
+      "source": "reis / cruzados",
+      "translation": "réis / cruzados",
+      "notes": "Historic Portuguese monetary units kept in original form."
+    },
+    {
+      "source": "Fr. Francisco Brandão",
+      "translation": "Frei Francisco Brandão",
+      "notes": "Royal chronicler and author of the 1647 pamphlet cited throughout Camilo's notes."
+    },
+    {
+      "source": "(_Nota N.ª_) / [N]",
+      "translation": "(*Note N*) / [N]",
+      "notes": "Render inline endnote callouts cleanly as (*Note N*) matching ### Note N headings in Notes, and preserve bracketed footnotes [1]-[16] identically."
+    },
+    {
+      "source": "Fernando Luiz Pereira de Sousa Barradas",
+      "translation": "Fernando Luís Pereira de Sousa Barradas",
+      "notes": "Secretary of State whose library held the 1648 manuscript cited in the Author's Note."
+    },
+    {
+      "source": "Hospital Real",
+      "translation": "Royal Hospital",
+      "notes": "Royal Hospital in Lisbon where Estêvão de Lima served as chief apothecary."
+    },
+    {
+      "source": "Rua de Quebra-Costas",
+      "translation": "Rua de Quebra-Costas",
+      "notes": "Steep old Lisbon street preserved in Portuguese."
+    },
+    {
+      "source": "O Encoberto (D. Sebastião)",
+      "translation": "the Hidden One (Dom Sebastião)",
+      "notes": "Standard English rendering of the Sebastianist messianic title."
+    },
+    {
+      "source": "Princeza Margarida (duqueza de Mantua)",
+      "translation": "Princess Margarida (Duchess of Mantua / Vice-Queen)",
+      "notes": "Habsburg Vice-Queen of Portugal overthrown in the December 1640 Restoration."
+    },
+    {
+      "source": "D. João da Silva (capellão-mór)",
+      "translation": "Dom João da Silva (Chief Chaplain)",
+      "notes": "Brother of the Marquis of Gouveia and early patron/employer of Domingos Leite."
+    },
+    {
+      "source": "João Pinto Ribeiro / João Sanches de Baêna",
+      "translation": "João Pinto Ribeiro / João Sanches de Baena",
+      "notes": "Jurists and principal strategists of the December 1640 uprising."
+    },
+    {
+      "source": "Padre Nicolau da Maya",
+      "translation": "Father Nicolau da Maia",
+      "notes": "Restoration priest and popular agitator linked to the Lisbon guilds."
+    },
+    {
+      "source": "Casa dos «Vinte-e-quatro»",
+      "translation": "House of the \"Twenty-Four\"",
+      "notes": "Lisbon's guild assembly of twenty-four master craftsmen."
+    },
+    {
+      "source": "André de Moraes Sarmento (corregedor)",
+      "translation": "Corregedor André de Morais Sarmento",
+      "notes": "Royal district magistrate targeted during the 1637 Évora tax riots; retain 'corregedor' as period office."
+    },
+    {
+      "source": "D. Vicencia",
+      "translation": "Dona Vicência",
+      "notes": "Mother of Roque da Cunha, noted in Chapter II for later mention."
+    },
+    {
+      "source": "Pedro Barbosa de Luna",
+      "translation": "Pedro Barbosa de Luna",
+      "notes": "Magistrate of the Casa da Suplicação and father of Miguel de Vasconcelos, assassinated by Roque da Cunha."
+    },
+    {
+      "source": "Casa da Supplicação",
+      "translation": "Casa da Suplicação",
+      "notes": "Supreme royal appellate court in Lisbon; keep original Portuguese institutional name."
+    },
+    {
+      "source": "Rua dos Tanoeiros",
+      "translation": "Rua dos Tanoeiros (Coopers' Street)",
+      "notes": "Historic Lisbon street of Maria Isabel's father, glossed on first appearance and retained as Rua dos Tanoeiros thereafter."
+    },
+    {
+      "source": "General Mathias de Albuquerque",
+      "translation": "General Matias de Albuquerque",
+      "notes": "Portuguese commander falsely accused in 1641, against whom Roque da Cunha testified."
+    },
+    {
+      "source": "aguazil / quadrilheiro",
+      "translation": "bailiff / constable",
+      "notes": "Distinguish Lisbon judicial court officers ('aguazil' -> bailiff) from ward patrolmen ('quadrilheiro' -> constable)."
+    },
+    {
+      "source": "Rua dos Romulares / Praça dos Romulares",
+      "translation": "Rua dos Romulares / Praça dos Romulares",
+      "notes": "Lisbon street and square where Roque da Cunha struck the gossiping shopkeeper; preserve text spelling."
+    },
+    {
+      "source": "S. Miguel de Alfama",
+      "translation": "São Miguel de Alfama",
+      "notes": "Lisbon church where Father Luís da Silveira held the post of treasurer."
+    },
+    {
+      "source": "Marqueza de Montalvão",
+      "translation": "Marchioness of Montalvão",
+      "notes": "Pro-Spanish noblewoman whose household chaplaincy launched Father Luís da Silveira in Lisbon."
+    },
+    {
+      "source": "D. Sebastião de Mattos e Noronha (arcebispo de Braga)",
+      "translation": "Archbishop Dom Sebastião de Matos e Noronha",
+      "notes": "Archbishop of Braga and leader of the 1641 counter-revolution against King João IV."
+    },
+    {
+      "source": "D. Rodrigo da Cunha (arcebispo de Lisboa)",
+      "translation": "Archbishop Dom Rodrigo da Cunha",
+      "notes": "Archbishop of Lisbon during the Restoration."
+    },
+    {
+      "source": "D. Francisco de Castro (inquisidor-geral) / Principe D. Theodosio",
+      "translation": "Inquisitor-General Dom Francisco de Castro / Prince Dom Teodósio",
+      "notes": "Inquisitor-General pardoned after informing on the 1641 plot, later slapped by Prince Dom Teodósio."
+    },
+    {
+      "source": "Francisco de Lucena / Thomé Pinheiro da Veiga",
+      "translation": "Francisco de Lucena / Tomé Pinheiro da Veiga",
+      "notes": "Minister of State and Attorney General of the Crown who received the 1641 denunciations."
+    },
+    {
+      "source": "Praça do Rocio / S. Julião da Barra",
+      "translation": "Praça do Rossio / São Julião da Barra",
+      "notes": "Principal execution square in Lisbon (paired with 'the Rossio') and the coastal fortress-prison."
+    },
+    {
+      "source": "Pedroiços",
+      "translation": "Pedrouços",
+      "notes": "Riverside locality west of Lisbon where the Marquis of Gouveia resided."
+    },
+    {
+      "source": "Pedras Negras / Portas do Ferro / Largo do Forno / Sete Cotovêlos",
+      "translation": "Pedras Negras / Portas do Ferro / Largo do Forno / Sete Cotovelos",
+      "notes": "Old Lisbon streets, gates, and taverns near Beco dos Namorados and Alfama; preserve Portuguese names with modernized accentuation."
+    },
+    {
+      "source": "Ruy Pires da Veiga",
+      "translation": "Rui Pires da Veiga",
+      "notes": "Licentiate and brother of Father Luís's mistress in Beco dos Namorados, wrongly suspected of the cleric's murder."
+    },
+    {
+      "source": "Francisco Leitão (Desembargador do Paço)",
+      "translation": "Justice Francisco Leitão of the Desembargo do Paço",
+      "notes": "Portuguese high-court magistrate residing in Madrid, stepfather of Roque da Cunha; retain institutional name Desembargo do Paço."
+    },
+    {
+      "source": "Porta do Salvador",
+      "translation": "Porta do Salvador",
+      "notes": "Lisbon quarter/gate where Domingos Leite Pereira kept his house (paired with O Salvador)."
+    },
+    {
+      "source": "Vossa Magestade",
+      "translation": "Your Majesty",
+      "notes": "Formal royal address used in court dialogue with King João IV."
+    },
+    {
+      "source": "devassa / corregedoria / alcaide",
+      "translation": "inquest / magistracy / alcaide",
+      "notes": "Period judicial terms: 'devassa' rendered as judicial inquest, 'corregedoria' as magistracy, and 'alcaide' retained for the historic town governor-magistrate."
+    },
+    {
+      "source": "açafata",
+      "translation": "açafata (tirewoman / maid of honor)",
+      "notes": "Palace tirewoman or maid of honor of the Queen's bedchamber; glossed on first appearance in Chapter X and kept as '*açafata*' thereafter."
+    },
+    {
+      "source": "Santo Officio",
+      "translation": "Holy Office",
+      "notes": "The Portuguese Inquisition, invoked in Lisbon rumors surrounding Domingos Leite's disappearance in 1647."
+    },
+    {
+      "source": "Diogo Soares / Conde de Figueiró",
+      "translation": "Diogo Soares / Count of Figueiró",
+      "notes": "Pro-Castilian Portuguese noblemen and ex-officials gathered at Dona Vicência's house in Madrid."
+    },
+    {
+      "source": "habito da ordem de Christo / venera",
+      "translation": "habit of the Order of Christ / cross (badge)",
+      "notes": "Portuguese military knighthood conferred upon Domingos Leite in Madrid by King Philip IV."
+    },
+    {
+      "source": "Rua dos Cabides / Torre de Outão",
+      "translation": "Rua dos Cabides / Tower of Outão",
+      "notes": "Historic Lisbon street of Bárbara's brothel and the fortress where Matias de Albuquerque was held."
+    },
+    {
+      "source": "D. Luiza de Gusmão / Duqueza de Caminha",
+      "translation": "Dona Luísa de Gusmão / Duchess of Caminha",
+      "notes": "Queen consort of King João IV, who steeled him against sparing the Duke of Caminha in 1641."
+    },
+    {
+      "source": "D. Justa Negrão",
+      "translation": "Dona Justa Negrão",
+      "notes": "Palace *açafata* seduced by King João IV through António Cavide and consigned to the convent of Chelas."
+    },
+    {
+      "source": "Mosteiro de Chellas / Palacio de Alcantara",
+      "translation": "Convent of Chelas / Alcântara Palace",
+      "notes": "Lisbon convent where Dona Justa Negrão took the veil, and suburban royal palace where King João IV visited their daughter."
+    },
+    {
+      "source": "Gaspar de Faria",
+      "translation": "Gaspar de Faria",
+      "notes": "Lisbon court official able to supply Domingos Leite's Madrid lodging."
+    },
+    {
+      "source": "Carlos II de Inglaterra / D. Catharina de Bragança",
+      "translation": "Charles II of England / Dona Catarina of Braganza",
+      "notes": "English monarch and his Portuguese consort who interceded in 1673 to spare António Cavide from the scaffold."
+    },
+    {
+      "source": "Arco do Ouro / Porta da Campainha / Quarto do Forte",
+      "translation": "Arco do Ouro / Porta da Campainha / Quarto do Forte",
+      "notes": "Features of Ribeira Palace: the Gold Arch, the Bell Gate housing the turning-box, and the wing containing the King's music library."
+    },
+    {
+      "source": "Diogo de Paiva de Andrade / Conde da Ericeira (D. Luiz de Menezes)",
+      "translation": "Diogo de Paiva de Andrade / Count of Ericeira (Dom Luís de Meneses)",
+      "notes": "17th-century Portuguese chroniclers (*Memórias* and *Portugal Restaurado*) cited by Camilo in Chapter XII."
+    },
+    {
+      "source": "correio-mór / sumilher da cortina / moço da estribeira",
+      "translation": "Postmaster General / usher of the curtain / groom of the royal stables",
+      "notes": "Period court and royal household offices appearing in Chapters XII–XIII."
+    },
+    {
+      "source": "alcofa / lançarote / alcayote",
+      "translation": "pander / pandering minister / pander",
+      "notes": "Camilo's scathing period epithets for Secretary António Cavide's role as royal procurer."
+    },
+    {
+      "source": "D. Luiz de Haro",
+      "translation": "Dom Luís de Haro",
+      "notes": "Chief minister and royal favorite of King Philip IV in Madrid who granted Domingos Leite safe passage to Badajoz."
+    },
+    {
+      "source": "Marquez de Mollingen / Molinguen",
+      "translation": "Marquis of Mollingen",
+      "notes": "Spanish commander and military governor of Badajoz."
+    },
+    {
+      "source": "Jeronymo Dias da Costa",
+      "translation": "Jerónimo Dias da Costa",
+      "notes": "Banished Portuguese-Jewish financier in Amsterdam who rescued King João IV's protested bills of exchange and was patented royal adjutant."
+    },
+    {
+      "source": "Francisco Mendes Nobre",
+      "translation": "Francisco Mendes Nobre",
+      "notes": "Young Portuguese New Christian fugitive from the Holy Office in Madrid who aided Domingos Leite and lent him keys to two Lisbon houses."
+    },
+    {
+      "source": "christão-novo / christão-velho",
+      "translation": "New Christian / Old Christian",
+      "notes": "Historic Portuguese socio-religious classifications distinguishing conversos of Jewish descent from Old Christians."
+    },
+    {
+      "source": "Rua dos Vinagreiros / Rua das Olarias",
+      "translation": "Rua dos Vinagreiros / Rua das Olarias",
+      "notes": "Lisbon streets of Francisco Mendes Nobre's two houses used by Domingos Leite as clandestine shelters in April 1647."
+    },
+    {
+      "source": "Bernardo",
+      "translation": "Bernardo",
+      "notes": "Aged squire of Domingos Leite's household left guarding the house at Portaria do Salvador, arrested and put to the rack."
+    },
+    {
+      "source": "Bairro da Marinha / Teracenas",
+      "translation": "Bairro da Marinha / Teracenas",
+      "notes": "Lisbon's Tagus riverside quarter (home to the Marquis of Gouveia's winter palace) and the adjacent royal dockyard arsenals."
+    },
+    {
+      "source": "Senhor dos Passos (Paços) da Graça",
+      "translation": "Our Lord of the Steps of Graça",
+      "notes": "Lisbon devotion at the Convent of Graça invoked by Bernardo."
+    },
+    {
+      "source": "Mosteiro das religiosas do Calvario",
+      "translation": "Convent of the Nuns of Calvário",
+      "notes": "Strict Lisbon convent in Alcântara adjoining the mansion where Maria Isabel lived during her liaison with King João IV."
+    },
+    {
+      "source": "Conde de Odemira",
+      "translation": "Count of Odemira",
+      "notes": "Portuguese grandee charged by King João IV with arresting Domingos Leite in Lisbon."
+    },
+    {
+      "source": "Pero Fernandes Monteiro (corregedor do crime da côrte)",
+      "translation": "Pero Fernandes Monteiro (Criminal Corregedor of the Court)",
+      "notes": "Royal criminal magistrate who directed the April 1647 manhunt in Lisbon and dispatched riders toward Guimarães."
+    },
+    {
+      "source": "D. Luiz de Alencastre",
+      "translation": "Dom Luís de Alencastre",
+      "notes": "Brother of the Marquis of Porto Seguro and pro-Castilian Portuguese nobleman in Madrid."
+    },
+    {
+      "source": "Fancaria / Bêco de Pero Ponce de Leão / Bêco do Ourinol",
+      "translation": "Fancaria / Beco de Pero Ponce de Leão / Beco do Ourinol",
+      "notes": "Historic streets and alleys in Lisbon's parish of São Nicolau targeted for the June 20 Corpus Christi assassination plot."
+    },
+    {
+      "source": "Postigo de Nossa Senhora da Graça / Pelourinho",
+      "translation": "Postigo de Nossa Senhora da Graça / Pelourinho",
+      "notes": "Lisbon postern gate near Senhora da Graça (escape route) and the city pillory where regicides' hands were severed."
+    },
+    {
+      "source": "D. Francisco Manuel / Condessa de Villa Nova de Portimão / Torre Velha",
+      "translation": "Dom Francisco Manuel / Countess of Vila Nova de Portimão / Torre Velha",
+      "notes": "Portuguese writer imprisoned in the Tagus fortress of Torre Velha after thrashing King João IV in the Countess's courtyard."
+    },
+    {
+      "source": "Simão Serges",
+      "translation": "Simão Serges",
+      "notes": "Lisbon leather merchant of German stock and Castilian spy who leased the four adjoining houses near Rua dos Torneiros for the June 20 ambush."
+    },
+    {
+      "source": "Bento Rodrigues Taveira / Ameixoeira",
+      "translation": "Bento Rodrigues Taveira / Ameixoeira",
+      "notes": "Fugitive pro-Spanish partisan whose house at Ameixoeira, a league outside Lisbon, sheltered Domingos Leite and Roque da Cunha."
+    },
+    {
+      "source": "Tinturaria / Correaria",
+      "translation": "Tinturaria / Correaria",
+      "notes": "Historic pre-1755 Lisbon craft streets (Dyers' and Saddlers' quarters) bordering Rua dos Torneiros and Fancaria."
+    },
+    {
+      "source": "Povoa de D. Martinho / Povoa de S. Martinho",
+      "translation": "Póvoa de Dom Martinho / Póvoa de São Martinho",
+      "notes": "Inn stage three leagues north of Lisbon, chosen as the June 20 escape rendezvous and scene of Domingos Leite's capture on July 30."
+    },
+    {
+      "source": "Roque Ferreira Lobo / Antonio José Viale",
+      "translation": "Roque Ferreira Lobo / António José Viale",
+      "notes": "Later Portuguese historians satirized by Camilo in Chapter XVIII for whitewashing Roque da Cunha (*História da Aclamação de D. João IV*) and Maria Francisca of Savoy (*History*)."
+    },
+    {
+      "source": "escopêta / cravina / quartos / pelouro",
+      "translation": "carbine / carbine / quartered shot / lead ball",
+      "notes": "17th-century firearms and poisoned ammunition used in the Corpus Christi ambush (rendered 'musket' inside the formal 1647 sentence where 'espingarda' appears)."
+    },
+    {
+      "source": "chapins / gibão / guadalmecins / opas",
+      "translation": "chopines / doublet / guadalmecins (gilded leather hangings) / opas (processional cloaks)",
+      "notes": "17th-century Iberian dress and Corpus Christi procession realia in Chapters XVIII–XIX."
+    },
+    {
+      "source": "Bazilica de Santa Maria Maior",
+      "translation": "Basilica of Santa Maria Maior",
+      "notes": "Lisbon Cathedral (the Sé), starting point of the Corpus Christi procession."
+    },
+    {
+      "source": "Padre Antonio Vieira / Padre Cosmander / Fr. Diogo Seyner",
+      "translation": "Father António Vieira / Father Cosmander / Frei Diogo Seyner",
+      "notes": "Jesuit and clerical figures invoked in Chapter XX's excursus on Restoration-era intelligence networks."
+    },
+    {
+      "source": "Casa da India e Mina / Junta da Inconfidencia",
+      "translation": "Casa da Índia e Mina / Junta da Inconfidência",
+      "notes": "Royal colonial trading house promised to Roque da Cunha as a sinecure, and Madrid's council for anti-Braganza Portuguese affairs."
+    },
+    {
+      "source": "Passo d'Arcos / Aldeia Gallega / Pegões / Gaifões / Rilvas",
+      "translation": "Paço de Arcos / Aldeia Galega / Pegões / Gaifões / Rilvas",
+      "notes": "Tagus estuary and Alentejo staging-post localities in the aborted June escape and July betrayal."
+    },
+    {
+      "source": "Luiz da Silva Telles",
+      "translation": "Luís da Silva Teles",
+      "notes": "Courtier nobleman dispatched with the Count of Odemira to arrest Domingos Leite at Póvoa de São Martinho."
+    },
+    {
+      "source": "Traz-os-Montes",
+      "translation": "Trás-os-Montes",
+      "notes": "Remote northern Portuguese province to whose convent Maria Isabel and Ângela were banished by António Cavide."
+    },
+    {
+      "source": "Desembargador Gouvêa Pinto",
+      "translation": "Justice Gouveia Pinto",
+      "notes": "Jurist who published Domingos Leite Pereira's original August 12, 1647 Relação sentence in 1833."
+    },
+    {
+      "source": "Leza Magestade de primeira cabeça / baraço e pregão / alva / esteirão",
+      "translation": "Lese-Majesty of the first head / halter and crier / white penitent's tunic / coarse rush mat",
+      "notes": "1647 treason-sentence and execution terms: direct treason against the sovereign, public proclamation with noose, execution shift, and drag-hurdle mat."
+    },
+    {
+      "source": "D. Antonio Caetano de Sousa",
+      "translation": "Dom António Caetano de Sousa",
+      "notes": "18th-century genealogist and author of *História Genealógica da Casa Real* and *Provas da História Genealógica da Casa Real*, criticized by Camilo in Note 6."
+    },
+    {
+      "source": "Manuel Pinheiro Chagas",
+      "translation": "Manuel Pinheiro Chagas",
+      "notes": "19th-century Portuguese historian and author of *História de Portugal*, cited in Notes 9, 18, and Footnote [3]."
+    },
+    {
+      "source": "Fr. Claudio da Conceição",
+      "translation": "Frei Cláudio da Conceição",
+      "notes": "19th-century chronicler and author of *Gabinete Histórico*, cited in Note 19 and the Final Note."
+    },
+    {
+      "source": "D. Luiz da Cunha",
+      "translation": "Dom Luís da Cunha",
+      "notes": "18th-century Portuguese diplomat and author of *Carta ao Príncipe D. José*, cited in Notes 20 and 22 and Footnote [6]."
+    },
+    {
+      "source": "Innocencio Francisco da Silva",
+      "translation": "Inocêncio Francisco da Silva",
+      "notes": "19th-century Portuguese bibliographer who supplied the 1647 Relação sentence transcript and noted errors in Caminha's edition (Note 22, Footnote [12])."
+    },
+    {
+      "source": "Manuelinho de Evora",
+      "translation": "*Manuelinho of Évora*",
+      "notes": "Revolutionary persona behind the 1637 anti-Habsburg *Quadras* satire quoted in Note 12."
+    },
+    {
+      "source": "Miguel de Lescolle (Mestre de Campo)",
+      "translation": "Mestre de Campo Miguel de Lescolle",
+      "notes": "17th-century military officer under Dom Pedro II whose unpublished artillery and pyrotechnics manuscripts supplied the poisoned-bullet recipe in Note 24; retain period rank 'Mestre de Campo'."
+    },
+    {
+      "source": "Antonio Augusto Teixeira de Vasconcellos",
+      "translation": "António Augusto Teixeira de Vasconcelos",
+      "notes": "19th-century Portuguese writer, author of *Les Contemporains*, cited in Footnote [13] on King João IV's unacknowledged son Afonso Faião and the Braganças of Cete."
+    },
+    {
+      "source": "Relação do assassinio intentado por Castella",
+      "translation": "*Relação do assassínio intentado por Castela contra a Majestade d'El-Rei D. João IV, nosso Senhor, e impedido miraculosamente*",
+      "notes": "Frei Francisco Brandão's anonymous 1647 pamphlet on the Corpus Christi plot, cited in Footnotes [7], [9], and [10]."
+    }
+  ]
+}
