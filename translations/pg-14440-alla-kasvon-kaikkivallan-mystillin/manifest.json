@@ -1,0 +1,18 @@
+{
+  "book_id": "pg-14440-alla-kasvon-kaikkivallan-mystillin",
+  "title": "Alla kasvon kaikkivallan: Mystillinen trilogia",
+  "author": "Eino Leino",
+  "source_id": 14440,
+  "source_url": "https://www.gutenberg.org/cache/epub/14440/pg14440.txt",
+  "source_sha256": "1d749a9f4b7f1e51f0657592a1372d2bca403c6ce78e2b56226e5198c91a8f63",
+  "source_language": "fi",
+  "source_word_count": 30585,
+  "en_equiv_words_expected": 30585,
+  "translated_word_count": 42470,
+  "chapter_count_source": 5,
+  "chapter_count_translated": 73,
+  "translator_handle": "ambientchiefbridge-cmd",
+  "model": "gemini-4-neon",
+  "license": "CC0-1.0",
+  "completed_at_utc": "2026-12-16T07:22:40Z"
+}
