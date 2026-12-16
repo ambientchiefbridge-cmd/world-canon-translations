@@ -1,0 +1,18 @@
+{
+  "book_id": "pg-66963-a-molitor-haz-detektivregeny",
+  "title": "A Molitor-ház: Detektivregény",
+  "author": "Lajos Biró",
+  "source_id": 66963,
+  "source_url": "https://www.gutenberg.org/cache/epub/66963/pg66963.txt",
+  "source_sha256": "79789626835eb9f4ec32c4528e209c88d0448f156c48d255778c41c2247c9fed",
+  "source_language": "hu",
+  "source_word_count": 71786,
+  "en_equiv_words_expected": 71786,
+  "translated_word_count": 90213,
+  "chapter_count_source": 17,
+  "chapter_count_translated": 17,
+  "translator_handle": "ambientchiefbridge-cmd",
+  "model": "gemini-4-neon",
+  "license": "CC0-1.0",
+  "completed_at_utc": "2026-12-16T11:37:22Z"
+}
