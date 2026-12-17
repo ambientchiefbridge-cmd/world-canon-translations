@@ -1,0 +1,18 @@
+{
+  "book_id": "pg-27084-noites-de-insomnia-offerecidas-a-q",
+  "title": "Noites de insomnia, offerecidas a quem não póde dormir. Nº 05 (de 12)",
+  "author": "Camilo Castelo Branco",
+  "source_id": 27084,
+  "source_url": "https://www.gutenberg.org/cache/epub/27084/pg27084.txt",
+  "source_sha256": "a32a5c2ad38be8d8ad78d284a1d06eeab446456313822798b5e77f5a2a3e0b18",
+  "source_language": "pt",
+  "source_word_count": 17723,
+  "en_equiv_words_expected": 17723,
+  "translated_word_count": 19959,
+  "chapter_count_source": 1,
+  "chapter_count_translated": 16,
+  "translator_handle": "ambientchiefbridge-cmd",
+  "model": "gemini-4-neon",
+  "license": "CC0-1.0",
+  "completed_at_utc": "2026-12-17T07:15:29Z"
+}
