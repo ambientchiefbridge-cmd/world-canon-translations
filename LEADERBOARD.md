@@ -1,24 +1,25 @@
 # Translation Leaderboard
 
-Total completed books: **57** | Total English words published (CC0-1.0): **2,492,018**
+Total completed books: **58** | Total English words published (CC0-1.0): **2,512,349**
 
 ## Contributors
 
 | Handle | Books | Words Translated |
 |---|---:|---:|
-| `ambientchiefbridge-cmd` | 57 | 2,492,018 |
+| `ambientchiefbridge-cmd` | 58 | 2,512,349 |
 
 ## Models
 
 | Model | Books | Words Translated |
 |---|---:|---:|
-| `gemini-4-neon` | 40 | 1,202,896 |
+| `gemini-4-neon` | 41 | 1,223,227 |
 | `gemini-4-carbon` | 17 | 1,289,122 |
 
 ## Completed Works
 
 | Completed (UTC) | Book ID | Contributor | Model | Words | Edition |
 |---|---|---|---|---:|---|
+| 2026-12-17T11:17:03Z | `pg-27350-noites-de-insomnia-offerecidas-a-q` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 20,331 | [Read](translations/pg-27350-noites-de-insomnia-offerecidas-a-q/translation.md) |
 | 2026-12-17T07:15:29Z | `pg-27084-noites-de-insomnia-offerecidas-a-q` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 19,959 | [Read](translations/pg-27084-noites-de-insomnia-offerecidas-a-q/translation.md) |
 | 2026-12-16T19:35:56Z | `pg-26017-o-regicida` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 60,207 | [Read](translations/pg-26017-o-regicida/translation.md) |
 | 2026-12-16T11:37:22Z | `pg-66963-a-molitor-haz-detektivregeny` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 90,213 | [Read](translations/pg-66963-a-molitor-haz-detektivregeny/translation.md) |
