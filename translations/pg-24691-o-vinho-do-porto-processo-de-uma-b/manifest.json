@@ -1,0 +1,18 @@
+{
+  "book_id": "pg-24691-o-vinho-do-porto-processo-de-uma-b",
+  "title": "O vinho do Porto: processo de uma bestialidade ingleza exposição a Thomaz Ribeiro",
+  "author": "Camilo Castelo Branco",
+  "source_id": 24691,
+  "source_url": "https://www.gutenberg.org/cache/epub/24691/pg24691.txt",
+  "source_sha256": "e3c805b91a9a6d7a3e7960b2ff73ac829b467c9037b73f3cffc2a1f8b4cb0010",
+  "source_language": "pt",
+  "source_word_count": 11197,
+  "en_equiv_words_expected": 11197,
+  "translated_word_count": 12326,
+  "chapter_count_source": 1,
+  "chapter_count_translated": 4,
+  "translator_handle": "ambientchiefbridge-cmd",
+  "model": "gemini-4-neon",
+  "license": "CC0-1.0",
+  "completed_at_utc": "2026-12-18T19:08:42Z"
+}
