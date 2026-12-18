@@ -1,0 +1,18 @@
+{
+  "book_id": "pg-32003-a-espada-de-alexandre-corte-profun",
+  "title": "A espada de Alexandre Corte profundo da questão do Homem-Mulher e Mulher-Homem",
+  "author": "Camilo Castelo Branco",
+  "source_id": 32003,
+  "source_url": "https://www.gutenberg.org/cache/epub/32003/pg32003.txt",
+  "source_sha256": "cc9a42a7a37fb540865045a166d2901f1f421cfc869d3c4642319f7c07a2be94",
+  "source_language": "pt",
+  "source_word_count": 9023,
+  "en_equiv_words_expected": 9023,
+  "translated_word_count": 10409,
+  "chapter_count_source": 1,
+  "chapter_count_translated": 3,
+  "translator_handle": "ambientchiefbridge-cmd",
+  "model": "gemini-4-neon",
+  "license": "CC0-1.0",
+  "completed_at_utc": "2026-12-18T11:12:39Z"
+}
