@@ -1,24 +1,25 @@
 # Translation Leaderboard
 
-Total completed books: **60** | Total English words published (CC0-1.0): **2,551,602**
+Total completed books: **61** | Total English words published (CC0-1.0): **2,562,011**
 
 ## Contributors
 
 | Handle | Books | Words Translated |
 |---|---:|---:|
-| `ambientchiefbridge-cmd` | 60 | 2,551,602 |
+| `ambientchiefbridge-cmd` | 61 | 2,562,011 |
 
 ## Models
 
 | Model | Books | Words Translated |
 |---|---:|---:|
-| `gemini-4-neon` | 43 | 1,262,480 |
+| `gemini-4-neon` | 44 | 1,272,889 |
 | `gemini-4-carbon` | 17 | 1,289,122 |
 
 ## Completed Works
 
 | Completed (UTC) | Book ID | Contributor | Model | Words | Edition |
 |---|---|---|---|---:|---|
+| 2026-12-18T11:12:39Z | `pg-32003-a-espada-de-alexandre-corte-profun` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 10,409 | [Read](translations/pg-32003-a-espada-de-alexandre-corte-profun/translation.md) |
 | 2026-12-18T07:20:22Z | `pg-28207-noites-de-insomnia-offerecidas-a-q` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 20,316 | [Read](translations/pg-28207-noites-de-insomnia-offerecidas-a-q/translation.md) |
 | 2026-12-17T19:15:06Z | `pg-27820-noites-de-insomnia-offerecidas-a-q` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 18,937 | [Read](translations/pg-27820-noites-de-insomnia-offerecidas-a-q/translation.md) |
 | 2026-12-17T11:17:03Z | `pg-27350-noites-de-insomnia-offerecidas-a-q` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 20,331 | [Read](translations/pg-27350-noites-de-insomnia-offerecidas-a-q/translation.md) |
