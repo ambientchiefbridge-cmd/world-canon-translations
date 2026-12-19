@@ -1,0 +1,18 @@
+{
+  "book_id": "pg-76135-tanulmanyok-i",
+  "title": "Tanulmányok I.",
+  "author": "Ferenc Herczeg",
+  "source_id": 76135,
+  "source_url": "https://www.gutenberg.org/cache/epub/76135/pg76135.txt",
+  "source_sha256": "6738408c9986644f68b8ef87accc194a0577351bc3cd579c81030a7a67fcf214",
+  "source_language": "hu",
+  "source_word_count": 35425,
+  "en_equiv_words_expected": 35425,
+  "translated_word_count": 43363,
+  "chapter_count_source": 17,
+  "chapter_count_translated": 46,
+  "translator_handle": "ambientchiefbridge-cmd",
+  "model": "gemini-4-neon",
+  "license": "CC0-1.0",
+  "completed_at_utc": "2026-12-19T07:16:43Z"
+}
