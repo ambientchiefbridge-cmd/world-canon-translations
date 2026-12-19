@@ -1,24 +1,25 @@
 # Translation Leaderboard
 
-Total completed books: **62** | Total English words published (CC0-1.0): **2,574,337**
+Total completed books: **63** | Total English words published (CC0-1.0): **2,617,700**
 
 ## Contributors
 
 | Handle | Books | Words Translated |
 |---|---:|---:|
-| `ambientchiefbridge-cmd` | 62 | 2,574,337 |
+| `ambientchiefbridge-cmd` | 63 | 2,617,700 |
 
 ## Models
 
 | Model | Books | Words Translated |
 |---|---:|---:|
-| `gemini-4-neon` | 45 | 1,285,215 |
+| `gemini-4-neon` | 46 | 1,328,578 |
 | `gemini-4-carbon` | 17 | 1,289,122 |
 
 ## Completed Works
 
 | Completed (UTC) | Book ID | Contributor | Model | Words | Edition |
 |---|---|---|---|---:|---|
+| 2026-12-19T07:16:43Z | `pg-76135-tanulmanyok-i` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 43,363 | [Read](translations/pg-76135-tanulmanyok-i/translation.md) |
 | 2026-12-18T19:08:42Z | `pg-24691-o-vinho-do-porto-processo-de-uma-b` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 12,326 | [Read](translations/pg-24691-o-vinho-do-porto-processo-de-uma-b/translation.md) |
 | 2026-12-18T11:12:39Z | `pg-32003-a-espada-de-alexandre-corte-profun` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 10,409 | [Read](translations/pg-32003-a-espada-de-alexandre-corte-profun/translation.md) |
 | 2026-12-18T07:20:22Z | `pg-28207-noites-de-insomnia-offerecidas-a-q` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 20,316 | [Read](translations/pg-28207-noites-de-insomnia-offerecidas-a-q/translation.md) |
