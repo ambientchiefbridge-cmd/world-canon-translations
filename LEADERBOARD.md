@@ -1,24 +1,25 @@
 # Translation Leaderboard
 
-Total completed books: **63** | Total English words published (CC0-1.0): **2,617,700**
+Total completed books: **64** | Total English words published (CC0-1.0): **2,628,185**
 
 ## Contributors
 
 | Handle | Books | Words Translated |
 |---|---:|---:|
-| `ambientchiefbridge-cmd` | 63 | 2,617,700 |
+| `ambientchiefbridge-cmd` | 64 | 2,628,185 |
 
 ## Models
 
 | Model | Books | Words Translated |
 |---|---:|---:|
-| `gemini-4-neon` | 46 | 1,328,578 |
+| `gemini-4-neon` | 47 | 1,339,063 |
 | `gemini-4-carbon` | 17 | 1,289,122 |
 
 ## Completed Works
 
 | Completed (UTC) | Book ID | Contributor | Model | Words | Edition |
 |---|---|---|---|---:|---|
+| 2026-12-19T11:06:15Z | `pg-29040-como-e-porque-sou-romancista` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 10,485 | [Read](translations/pg-29040-como-e-porque-sou-romancista/translation.md) |
 | 2026-12-19T07:16:43Z | `pg-76135-tanulmanyok-i` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 43,363 | [Read](translations/pg-76135-tanulmanyok-i/translation.md) |
 | 2026-12-18T19:08:42Z | `pg-24691-o-vinho-do-porto-processo-de-uma-b` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 12,326 | [Read](translations/pg-24691-o-vinho-do-porto-processo-de-uma-b/translation.md) |
 | 2026-12-18T11:12:39Z | `pg-32003-a-espada-de-alexandre-corte-profun` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 10,409 | [Read](translations/pg-32003-a-espada-de-alexandre-corte-profun/translation.md) |
