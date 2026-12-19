@@ -1,0 +1,18 @@
+{
+  "book_id": "pg-29040-como-e-porque-sou-romancista",
+  "title": "Como e porque sou romancista",
+  "author": "José Martiniano de Alencar",
+  "source_id": 29040,
+  "source_url": "https://www.gutenberg.org/cache/epub/29040/pg29040.txt",
+  "source_sha256": "6a393b0b1de993003ea6425441dc202f8131300451074272d699ffc02e8c723e",
+  "source_language": "pt",
+  "source_word_count": 9736,
+  "en_equiv_words_expected": 9736,
+  "translated_word_count": 10485,
+  "chapter_count_source": 9,
+  "chapter_count_translated": 11,
+  "translator_handle": "ambientchiefbridge-cmd",
+  "model": "gemini-4-neon",
+  "license": "CC0-1.0",
+  "completed_at_utc": "2026-12-19T11:06:15Z"
+}
