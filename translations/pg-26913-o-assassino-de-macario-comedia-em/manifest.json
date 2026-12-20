@@ -1,0 +1,18 @@
+{
+  "book_id": "pg-26913-o-assassino-de-macario-comedia-em",
+  "title": "O Assassino de Macario: Comedia em tres actos",
+  "author": "Camilo Castelo Branco",
+  "source_id": 26913,
+  "source_url": "https://www.gutenberg.org/cache/epub/26913/pg26913.txt",
+  "source_sha256": "ad9c8e4042cbe663385560082adc0d93f5725dab3e2536fd8beb75213cc2abcf",
+  "source_language": "pt",
+  "source_word_count": 16236,
+  "en_equiv_words_expected": 16236,
+  "translated_word_count": 17812,
+  "chapter_count_source": 39,
+  "chapter_count_translated": 46,
+  "translator_handle": "ambientchiefbridge-cmd",
+  "model": "gemini-4-neon",
+  "license": "CC0-1.0",
+  "completed_at_utc": "2026-12-20T19:05:32Z"
+}
