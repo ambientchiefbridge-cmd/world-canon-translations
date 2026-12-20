@@ -1,24 +1,25 @@
 # Translation Leaderboard
 
-Total completed books: **66** | Total English words published (CC0-1.0): **2,645,323**
+Total completed books: **67** | Total English words published (CC0-1.0): **2,663,135**
 
 ## Contributors
 
 | Handle | Books | Words Translated |
 |---|---:|---:|
-| `ambientchiefbridge-cmd` | 66 | 2,645,323 |
+| `ambientchiefbridge-cmd` | 67 | 2,663,135 |
 
 ## Models
 
 | Model | Books | Words Translated |
 |---|---:|---:|
-| `gemini-4-neon` | 49 | 1,356,201 |
+| `gemini-4-neon` | 50 | 1,374,013 |
 | `gemini-4-carbon` | 17 | 1,289,122 |
 
 ## Completed Works
 
 | Completed (UTC) | Book ID | Contributor | Model | Words | Edition |
 |---|---|---|---|---:|---|
+| 2026-12-20T19:05:32Z | `pg-26913-o-assassino-de-macario-comedia-em` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 17,812 | [Read](translations/pg-26913-o-assassino-de-macario-comedia-em/translation.md) |
 | 2026-12-20T11:06:12Z | `pg-52527-kalevala-nayttamolla-iii-sarja-of` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 8,353 | [Read](translations/pg-52527-kalevala-nayttamolla-iii-sarja-of/translation.md) |
 | 2026-12-20T07:06:44Z | `pg-52525-kalevala-nayttamolla-i-sarja-of-3` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 8,785 | [Read](translations/pg-52525-kalevala-nayttamolla-i-sarja-of-3/translation.md) |
 | 2026-12-19T11:06:15Z | `pg-29040-como-e-porque-sou-romancista` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 10,485 | [Read](translations/pg-29040-como-e-porque-sou-romancista/translation.md) |
