@@ -1,6 +1,6 @@
 # World Canon Translation Catalog
 
-Updated: 2026-12-21 07:07 UTC | Total works: **12,576** (120 pre-verified Tier-1, 12,456 lazy-verified backlog) | Audited vs English catalogs: **270** (**210** verified untranslated, **58** with English editions found) | Languages: **43** | Open: **12,508** | Claimed/In Review: **0** | Completed: **68**
+Updated: 2026-12-21 11:06 UTC | Total works: **12,576** (120 pre-verified Tier-1, 12,456 lazy-verified backlog) | Audited vs English catalogs: **270** (**210** verified untranslated, **58** with English editions found) | Languages: **43** | Open: **12,507** | Claimed/In Review: **0** | Completed: **69**
 
 Scores combine six weighted factors (`0-100`): Translation Gap (`30%`), Cultural Significance (`25%`), Intellectual Value (`15%`), Language Diversity (`10%`), Text Quality (`10%`), and Tractability (`10%`). See [docs/RANKING_METHODOLOGY.md](docs/RANKING_METHODOLOGY.md).
 
@@ -22,7 +22,7 @@ python tools/desk.py list --verified-only --top 50
 | `it` | 996 | 697 | 281 | 1 |
 | `nl` | 796 | 508 | 269 | 2 |
 | `es` | 727 | 366 | 346 | 6 |
-| `pt` | 585 | 485 | 90 | 15 |
+| `pt` | 585 | 485 | 90 | 16 |
 | `hu` | 566 | 362 | 200 | 8 |
 | `zh` | 398 | 325 | 69 | 1 |
 | `sv` | 219 | 156 | 63 | 0 |
@@ -115,6 +115,7 @@ python tools/desk.py list --verified-only --top 50
 | 49 | 82.55 | DONE | `pg-52527-kalevala-nayttamolla-iii-sarja-of` | Kalevala näyttämöllä: III sarja (of 3) | Eino Leino | `fi` | tbd | Verified Untranslated | [PG #52527](https://www.gutenberg.org/ebooks/52527) | [translation.md](translations/pg-52527-kalevala-nayttamolla-iii-sarja-of/translation.md) |
 | 50 | 82.48 | DONE | `pg-26913-o-assassino-de-macario-comedia-em` | O Assassino de Macario: Comedia em tres actos | Camilo Castelo Branco | `pt` | tbd | Verified Untranslated | [PG #26913](https://www.gutenberg.org/ebooks/26913) | [translation.md](translations/pg-26913-o-assassino-de-macario-comedia-em/translation.md) |
 | 51 | 82.48 | DONE | `pg-30461-a-morgadinha-de-val-d-amores-entre` | A Morgadinha de Val-D'Amores/Entre a Flauta e a Viola Theatro Comico de  | Camilo Castelo Branco | `pt` | tbd | Verified Untranslated | [PG #30461](https://www.gutenberg.org/ebooks/30461) | [translation.md](translations/pg-30461-a-morgadinha-de-val-d-amores-entre/translation.md) |
+| 52 | 82.42 | DONE | `pg-24339-suicida` | Suicida | Camilo Castelo Branco | `pt` | tbd | Verified Untranslated | [PG #24339](https://www.gutenberg.org/ebooks/24339) | [translation.md](translations/pg-24339-suicida/translation.md) |
 | 55 | 82.28 | DONE | `pg-48682-i-mattoidi-al-primo-concorso-pel-m` | I mattoidi al primo concorso pel monumento in Roma a Vittorio Emanuele | Carlo Dossi | `it` | 13,343 | Verified Untranslated | [PG #48682](https://www.gutenberg.org/ebooks/48682) | [translation.md](translations/pg-48682-i-mattoidi-al-primo-concorso-pel-m/translation.md) |
 | 58 | 82.18 | DONE | `pg-25317-la-argentina-o-la-conquista-del-ri` | La Argentina, o La conquista del Rio de La Plata. Poema histórico | Martín del Barco Centenera | `es` | 90,087 | Verified Untranslated | [PG #25317](https://www.gutenberg.org/ebooks/25317) | [translation.md](translations/pg-25317-la-argentina-o-la-conquista-del-ri/translation.md) |
 | 257 | 78.13 | DONE | `pg-47092-historia-de-la-decadencia-de-espan` | Historia de la decadencia de España | Antonio Cánovas del Castillo | `es` | 229,759 | Verified Untranslated | [PG #47092](https://www.gutenberg.org/ebooks/47092) | [translation.md](translations/pg-47092-historia-de-la-decadencia-de-espan/translation.md) |
@@ -133,11 +134,10 @@ python tools/desk.py list --verified-only --top 50
 | 12381 | 60.81 | DONE | `pg-14816-la-mare-balena` | La Mare-Balena | Víctor Català | `ca` | 22,823 | Verified Untranslated (US-only PD) | [PG #14816](https://www.gutenberg.org/ebooks/14816) | [translation.md](translations/pg-14816-la-mare-balena/translation.md) |
 | 12571 | 34.70 | DONE | `pg-13264-zalacain-el-aventurero-historia-de` | Zalacaín El Aventurero (Historia de las buenas andanzas y fortunas de Ma | Pío Baroja | `es` | 44,493 | Modern exists (US-only PD) | [PG #13264](https://www.gutenberg.org/ebooks/13264) | [translation.md](translations/pg-13264-zalacain-el-aventurero-historia-de/translation.md) |
 
-## Top 250 Ranked Open Works (of 12,508 open)
+## Top 250 Ranked Open Works (of 12,507 open)
 
 | Rank | Score | Status | Book ID | Title | Author | Lang | Est. Words | Gap | Source | Translation |
 |---:|---:|---|---|---|---|---|---:|---|---|---|
-| 52 | 82.42 | OPEN | `pg-24339-suicida` | Suicida | Camilo Castelo Branco | `pt` | tbd | Verified Untranslated | [PG #24339](https://www.gutenberg.org/ebooks/24339) | - |
 | 53 | 82.42 | OPEN | `pg-25846-o-general-carlos-ribeiro-recordaco` | O General Carlos Ribeiro Recordações da Mocidade | Camilo Castelo Branco | `pt` | tbd | Verified Untranslated | [PG #25846](https://www.gutenberg.org/ebooks/25846) | - |
 | 54 | 82.36 | OPEN | `pg-65702-a-sajto` | A sajtó | Lajos Biró | `hu` | tbd | Verified Untranslated | [PG #65702](https://www.gutenberg.org/ebooks/65702) | - |
 | 56 | 82.21 | OPEN | `pg-65332-1913-tortenelmi-szinmu-harom-felvo` | 1913: Történelmi szinmű három felvonásban | Lajos Biró | `hu` | tbd | Verified Untranslated | [PG #65332](https://www.gutenberg.org/ebooks/65332) | - |
@@ -387,3 +387,4 @@ python tools/desk.py list --verified-only --top 50
 | 302 | 77.82 | OPEN | `pg-33581-vinte-annos-de-vida-litteraria` | Vinte Annos de Vida Litteraria | Alberto Pimentel | `pt` | tbd | Unverified | [PG #33581](https://www.gutenberg.org/ebooks/33581) | - |
 | 303 | 77.82 | OPEN | `pg-71274-a-triste-cancao-do-sul-subsidios-p` | A triste canção do sul (subsidios para a historia do fado) | Alberto Pimentel | `pt` | tbd | Unverified | [PG #71274](https://www.gutenberg.org/ebooks/71274) | - |
 | 304 | 77.81 | OPEN | `pg-76134-raudun-taistelu` | Raudun taistelu | Simo Eronen | `fi` | tbd | Unverified | [PG #76134](https://www.gutenberg.org/ebooks/76134) | - |
+| 305 | 77.81 | OPEN | `pg-61164-permalaisten-uskonto` | Permalaisten uskonto | Uno Harva | `fi` | tbd | Unverified | [PG #61164](https://www.gutenberg.org/ebooks/61164) | - |
