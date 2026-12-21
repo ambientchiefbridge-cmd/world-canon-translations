@@ -1,0 +1,184 @@
+{
+  "entries": [
+    {
+      "source": "Theatro Comico",
+      "translation": "Comic Theater",
+      "notes": "Title of Camilo Castelo Branco's 1871 volume pairing the three-act comedy A Morgadinha de Val-d'Amores with the farce Entre a Flauta e a Viola."
+    },
+    {
+      "source": "A Morgadinha de Val-d'Amores",
+      "translation": "The Morgadinha of Val-d'Amores",
+      "notes": "Retains morgadinha (heiress to an entailed family estate) as a culturally grounded Portuguese title, glossed on first appearance."
+    },
+    {
+      "source": "Entre a Flauta e a Viola",
+      "translation": "Between the Flute and the Guitar",
+      "notes": "Companion one-act farce in the volume. Portuguese viola here designates the traditional wire-strung folk guitar (also called violão in scene directions), distinct from the orchestral viola."
+    },
+    {
+      "source": "morgado / morgada / morgadinha",
+      "translation": "Morgado / morgada / Morgadinha",
+      "notes": "Holder or heiress of an entailed landed estate (morgadio) in northern Portugal. Rendered as Senhor Morgado in direct address and glossed on first use."
+    },
+    {
+      "source": "D. Joana Cogominho de Encerrabodes (Joaninha)",
+      "translation": "Dona Joana Cogominho de Encerrabodes (Joaninha)",
+      "notes": "Protagonist of the first play, modernized from archaic spelling D. Joanna. Her surname is deliberately mock-pompous old Minho heraldic farce; her father uses the diminutive Joaninha."
+    },
+    {
+      "source": "Pantaleão Cogominho de Encerrabodes",
+      "translation": "Pantaleão Cogominho de Encerrabodes",
+      "notes": "Dona Joana's hot-tempered, proud father, the Morgado of Val-d'Amores."
+    },
+    {
+      "source": "Frederico Arthur da Costa",
+      "translation": "Frederico Artur da Costa",
+      "notes": "Skinny, Byronic treasury clerk of Santo Tirso and former Lisbon hack writer, critic, and puff-artist."
+    },
+    {
+      "source": "Cosme Jordão (also Cosme Giraldes in Act II)",
+      "translation": "Cosme Jordão",
+      "notes": "Parliamentary deputy for Guimarães, given to pompous classical comparisons. Unified as Cosme Jordão throughout; the Act II stage direction slip 'Cosme Giraldes' is documented in translator_notes.md."
+    },
+    {
+      "source": "Macario Mendes",
+      "translation": "Macário Mendes",
+      "notes": "Apothecary of Santo Tirso, obsequious pedant and insurgent leader."
+    },
+    {
+      "source": "João Lopes",
+      "translation": "João Lopes",
+      "notes": "Aging lackey and devoted confidant of the Morgadinha who taught her quarterstaff fighting."
+    },
+    {
+      "source": "escrivão de fazenda / escrivão da Fazenda",
+      "translation": "treasury clerk",
+      "notes": "Municipal tax and revenue clerk in 19th-century Portugal, despised by the tax-shy Minho peasantry."
+    },
+    {
+      "source": "boticario",
+      "translation": "apothecary",
+      "notes": "19th-century provincial pharmacist and compounder, fitting Macário's old-fashioned pedantry."
+    },
+    {
+      "source": "regedor",
+      "translation": "parish magistrate",
+      "notes": "Local administrative official overseeing parish order in 19th-century Portugal."
+    },
+    {
+      "source": "Santo Thyrso / Guimarães / Barcellos / Arnôso / Minho",
+      "translation": "Santo Tirso / Guimarães / Barcelos / Arnôso / Minho",
+      "notes": "Modernized Portuguese spellings of northern towns and province in the Minho region."
+    },
+    {
+      "source": "Penafiel / Amarante / Vallongo / Povoa de Varzim / Lanhoso / Guilhabreu",
+      "translation": "Penafiel / Amarante / Valongo / Póvoa de Varzim / Lanhoso / Guilhabreu",
+      "notes": "Northern Portuguese towns referenced in Entre a Flauta e a Viola, modernized with standard diacritics."
+    },
+    {
+      "source": "Auto do nascimento do menino Jesus / Auto dos Tres Reis Magos",
+      "translation": "Nativity Play of the Christ Child / Play of the Three Wise Men",
+      "notes": "Traditional northern Portuguese folk Christmas plays (autos) performed by villagers during Minho saints' festivals."
+    },
+    {
+      "source": "romaria / arraial",
+      "translation": "pilgrimage fair / village festival",
+      "notes": "Traditional Minho patron-saint festivities combining religious devotion with drums, singing, wine, and fireworks."
+    },
+    {
+      "source": "fogo prezo",
+      "translation": "set-piece fireworks",
+      "notes": "Fixed scaffolding firework displays central to northern Portuguese romarias."
+    },
+    {
+      "source": "jogar o páo / estadulho / fueiro / marmeleiro",
+      "translation": "quarterstaff fighting / cudgel / cart-stake / quince stick",
+      "notes": "Traditional Minho stick-fighting art (jogo do pau) and rustic wooden weapons referenced by the characters."
+    },
+    {
+      "source": "cana verde / chula",
+      "translation": "cana-verde / chula",
+      "notes": "Lively traditional Minho folk dances retained in italics."
+    },
+    {
+      "source": "reclame",
+      "translation": "puffery",
+      "notes": "Paid theatrical or literary publicity notices; Frederico adopts the French journalism term to describe his lucrative Lisbon hackwork."
+    },
+    {
+      "source": "Torre do Tombo",
+      "translation": "Torre do Tombo",
+      "notes": "Portugal's national archives in Lisbon, cited ironically in Frederico's grand Universal History scheme."
+    },
+    {
+      "source": "Gymnasio",
+      "translation": "Teatro do Ginásio",
+      "notes": "Lisbon theater known for light comedies and translations from the French."
+    },
+    {
+      "source": "V. Ex.ª / vossellencia / Vossenhoria / fidalgo",
+      "translation": "Your Excellency / Your Lordship / Your Ladyship / Squire",
+      "notes": "Registers Portuguese T/V and class deference: peasants say Squire and Your Lordship/Ladyship, peers use Excellency or Senhor, with ironic shifts during quarrels."
+    },
+    {
+      "source": "lé com lé, e cré com cré",
+      "translation": "birds of a feather flock together",
+      "notes": "Proverbial match-like-with-like expression used by João Lopes to warn against marrying below rank."
+    },
+    {
+      "source": "cinco arrobas e seis arrateis",
+      "translation": "five arrobas and six pounds",
+      "notes": "Old Portuguese weight units (1 arroba ≈ 32 pounds / ~14.7 kg; 1 arrátel ≈ 1 pound), kept in period flavor."
+    },
+    {
+      "source": "Caldas de Vizella",
+      "translation": "Caldas de Vizela",
+      "notes": "Thermal spa town in the Minho where Pantaleão went for his rheumatism and the Morgadinha first saw Frederico."
+    },
+    {
+      "source": "burrocracia",
+      "translation": "burrocracy [donkey-ocracy]",
+      "notes": "Macário's pun combining Portuguese burro (donkey) with burocracia (bureaucracy), kept with an inline gloss."
+    },
+    {
+      "source": "hymno da «Maria da Fonte»",
+      "translation": "anthem of the \"Maria da Fonte\"",
+      "notes": "Anthem of the 1846 Minho peasant revolt against taxes and burial laws, echoed humorously in Macário's tax-office uprising."
+    },
+    {
+      "source": "decima / contos de réis",
+      "translation": "décima tax / contos of réis",
+      "notes": "19th-century Portuguese income/property tax and imperial currency units (1 conto = 1,000,000 réis)."
+    },
+    {
+      "source": "bacamartes de bocca de sino / figles",
+      "translation": "bell-mouthed blunderbusses / ophicleides",
+      "notes": "Antique wide-muzzle firearms and 19th-century keyed bass brass horns characteristic of Minho village bands."
+    },
+    {
+      "source": "Aniceto da Silva / Victorina",
+      "translation": "Aniceto da Silva / Vitorina",
+      "notes": "Suspicious Penafiel father and his flute-smitten daughter in Entre a Flauta e a Viola (spelling modernized from Victorina to Vitorina)."
+    },
+    {
+      "source": "Guterres Arthur de Miramar (Miramolim)",
+      "translation": "Guterres Artur de Miramar (Miramolim)",
+      "notes": "Sentimental clerk-poet from Póvoa de Varzim; Aniceto mangles his grandiose surname into Miramolim (old Portuguese title for a Moorish caliph)."
+    },
+    {
+      "source": "José Pimenta (Josésinho)",
+      "translation": "José Pimenta (Josésinho)",
+      "notes": "Passionate flautist student courting Vitorina; Guterres puns on his surname Pimenta (Pepper)."
+    },
+    {
+      "source": "Sombra de Nino, da Semiramis",
+      "translation": "Ghost of Ninus from Semiramide",
+      "notes": "Famous operatic aria from Rossini's Semiramide, used as the lovers' secret musical password in Entre a Flauta e a Viola."
+    },
+    {
+      "source": "Viuva Moré—Editora",
+      "translation": "Viúva Moré—Publisher",
+      "notes": "Historic Porto publishing house on Praça de Dom Pedro that issued the 1871 edition."
+    }
+  ]
+}
