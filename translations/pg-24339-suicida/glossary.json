@@ -1,0 +1,99 @@
+{
+  "entries": [
+    {
+      "source": "A Formosa das Violetas",
+      "translation": "The Beauty of the Violets",
+      "notes": "Camilo's 1863 feuilleton title and epitaphic moniker for Elisa Loeve-Weimar, drawn from Jules Janin's 1836 theater anecdote."
+    },
+    {
+      "source": "Elisa Loeve-Weimar / Loewe-Weimar",
+      "translation": "Elisa Loeve-Weimar",
+      "notes": "Consistent spelling matching Camilo's title and text; the single 'Loewe-Weimar' occurrence in the priest's newspaper reply is normalized, and the historical French spelling Loève-Veimars is noted in translator_notes.md."
+    },
+    {
+      "source": "José Joaquim Gonçalves Basto",
+      "translation": "José Joaquim Gonçalves Basto",
+      "notes": "Porto liberal émigré, merchant, and veteran journalist who married Elisa in London and edited A Coalisão and O Nacional."
+    },
+    {
+      "source": "folhetim",
+      "translation": "feuilleton",
+      "notes": "Standard nineteenth-century literary term for serialized bottom-of-the-page newspaper essays, criticism, and fiction."
+    },
+    {
+      "source": "Coalisão / Nacional / Primeiro de Janeiro / Commercio do Porto",
+      "translation": "*A Coalisão* / *O Nacional* / *Primeiro de Janeiro* / *Comércio do Porto*",
+      "notes": "Nineteenth-century Porto newspapers; modern Portuguese accentuation applied to *Comércio*."
+    },
+    {
+      "source": "keiduque",
+      "translation": "heyduck",
+      "notes": "Janin/Camilo spelling of *heiduque* (Hungarian *hajdú*), an imposing liveried footman accompanying aristocratic carriages in Paris."
+    },
+    {
+      "source": "urcos inglezes",
+      "translation": "English carriage horses",
+      "notes": "*Urco* denotes a massive, heavy-boned horse; rendered with physical weight rather than a literal calque."
+    },
+    {
+      "source": "lorette",
+      "translation": "*lorette*",
+      "notes": "Nineteenth-century Parisian kept woman or demi-mondaine, kept italicized to preserve the French biographer's bite."
+    },
+    {
+      "source": "enducalisar",
+      "translation": "en-duke himself",
+      "notes": "Camilo's playful coined verb mocking Loève-Veimars's purchase of a Spanish ducal title."
+    },
+    {
+      "source": "Dez mil reis / 18$000 reis / 750$000 reis",
+      "translation": "ten thousand *réis* / 18,000 *réis* / 750,000 *réis*",
+      "notes": "Pre-1911 Portuguese currency; spelled-out emphasis kept for Gonçalves Basto's 1846 military stipend, digits with commas for the annual and monthly sums."
+    },
+    {
+      "source": "quatro inscripções",
+      "translation": "four government bonds",
+      "notes": "*Inscrições da dívida pública*—Portuguese sovereign debt certificates symbolizing complacent bourgeois rentier life."
+    },
+    {
+      "source": "emphyteuta / directa senhora",
+      "translation": "emphyteutic holder / ground landlord",
+      "notes": "Traditional Portuguese property-law terms for long-term hereditary ground leases asserted in Elisa's delusions."
+    },
+    {
+      "source": "esbirros",
+      "translation": "bailiffs",
+      "notes": "Contemptuous nineteenth-century word for court officers executing eviction and distraint writs."
+    },
+    {
+      "source": "mastreados de escumilhas variegadas",
+      "translation": "rigged out like masts with streamers of motley gauze",
+      "notes": "Camilo's vivid nautical image for the extravagant crepe-draped straw hats jeered at by boys in Foz."
+    },
+    {
+      "source": "os SETENTA",
+      "translation": "the Septuagint",
+      "notes": "Traditional Greek translation of the Hebrew Scriptures (literally 'the Seventy'), contrasted with Luther's German rendering of Proverbs."
+    },
+    {
+      "source": "reclinatorio da sepultura",
+      "translation": "resting-couch of the grave",
+      "notes": "Figurative use of *reclinatório* (kneeler or reclining rest) evoking relief at the moment of Elisa's lucid return."
+    },
+    {
+      "source": "caverna das doudas",
+      "translation": "madwomen's cavern",
+      "notes": "Camilo's stark image for the asylum ward awaiting Elisa had she not killed herself."
+    },
+    {
+      "source": "estouvanada",
+      "translation": "reckless",
+      "notes": "Describes Gonçalves Basto's irregular bachelor-like habit of dining in Porto restaurants."
+    },
+    {
+      "source": "quinto avô",
+      "translation": "great-great-great-grandfather",
+      "notes": "Literally 'fifth ancestor'—idiomatic hyperbole for a distant forebear to stress the widow's glacial tone."
+    }
+  ]
+}

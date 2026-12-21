@@ -1,0 +1,18 @@
+{
+  "book_id": "pg-24339-suicida",
+  "title": "Suicida",
+  "author": "Camilo Castelo Branco",
+  "source_id": 24339,
+  "source_url": "https://www.gutenberg.org/cache/epub/24339/pg24339.txt",
+  "source_sha256": "9db06f44eaf2bc1f98047a63aa1e3a5252ce5c6a345fc6fd44f41be1df030a2a",
+  "source_language": "pt",
+  "source_word_count": 5186,
+  "en_equiv_words_expected": 5186,
+  "translated_word_count": 5530,
+  "chapter_count_source": 1,
+  "chapter_count_translated": 4,
+  "translator_handle": "ambientchiefbridge-cmd",
+  "model": "gemini-4-neon",
+  "license": "CC0-1.0",
+  "completed_at_utc": "2026-12-21T11:04:38Z"
+}
