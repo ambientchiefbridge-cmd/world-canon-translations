@@ -1,0 +1,18 @@
+{
+  "book_id": "pg-30461-a-morgadinha-de-val-d-amores-entre",
+  "title": "A Morgadinha de Val-D'Amores/Entre a Flauta e a Viola Theatro Comico de Camillo Castello Branco",
+  "author": "Camilo Castelo Branco",
+  "source_id": 30461,
+  "source_url": "https://www.gutenberg.org/cache/epub/30461/pg30461.txt",
+  "source_sha256": "b99c46d9bf2c0fbc26b551ed614288e2cb2677114ba42958c155e32f98a505a6",
+  "source_language": "pt",
+  "source_word_count": 17354,
+  "en_equiv_words_expected": 17354,
+  "translated_word_count": 18967,
+  "chapter_count_source": 50,
+  "chapter_count_translated": 64,
+  "translator_handle": "ambientchiefbridge-cmd",
+  "model": "gemini-4-neon",
+  "license": "CC0-1.0",
+  "completed_at_utc": "2026-12-21T07:06:06Z"
+}
