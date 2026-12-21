@@ -1,0 +1,18 @@
+{
+  "book_id": "pg-25846-o-general-carlos-ribeiro-recordaco",
+  "title": "O General Carlos Ribeiro Recordações da Mocidade",
+  "author": "Camilo Castelo Branco",
+  "source_id": 25846,
+  "source_url": "https://www.gutenberg.org/cache/epub/25846/pg25846.txt",
+  "source_sha256": "8abcdf0956fd0e6efa3d5942fdf2edb8d8f05d89eb13b383bda225e510b6ce18",
+  "source_language": "pt",
+  "source_word_count": 8780,
+  "en_equiv_words_expected": 8780,
+  "translated_word_count": 9411,
+  "chapter_count_source": 1,
+  "chapter_count_translated": 4,
+  "translator_handle": "ambientchiefbridge-cmd",
+  "model": "gemini-4-neon",
+  "license": "CC0-1.0",
+  "completed_at_utc": "2026-12-21T19:04:47Z"
+}
