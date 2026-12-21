@@ -1,24 +1,25 @@
 # Translation Leaderboard
 
-Total completed books: **67** | Total English words published (CC0-1.0): **2,663,135**
+Total completed books: **68** | Total English words published (CC0-1.0): **2,682,102**
 
 ## Contributors
 
 | Handle | Books | Words Translated |
 |---|---:|---:|
-| `ambientchiefbridge-cmd` | 67 | 2,663,135 |
+| `ambientchiefbridge-cmd` | 68 | 2,682,102 |
 
 ## Models
 
 | Model | Books | Words Translated |
 |---|---:|---:|
-| `gemini-4-neon` | 50 | 1,374,013 |
+| `gemini-4-neon` | 51 | 1,392,980 |
 | `gemini-4-carbon` | 17 | 1,289,122 |
 
 ## Completed Works
 
 | Completed (UTC) | Book ID | Contributor | Model | Words | Edition |
 |---|---|---|---|---:|---|
+| 2026-12-21T07:06:06Z | `pg-30461-a-morgadinha-de-val-d-amores-entre` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 18,967 | [Read](translations/pg-30461-a-morgadinha-de-val-d-amores-entre/translation.md) |
 | 2026-12-20T19:05:32Z | `pg-26913-o-assassino-de-macario-comedia-em` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 17,812 | [Read](translations/pg-26913-o-assassino-de-macario-comedia-em/translation.md) |
 | 2026-12-20T11:06:12Z | `pg-52527-kalevala-nayttamolla-iii-sarja-of` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 8,353 | [Read](translations/pg-52527-kalevala-nayttamolla-iii-sarja-of/translation.md) |
 | 2026-12-20T07:06:44Z | `pg-52525-kalevala-nayttamolla-i-sarja-of-3` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 8,785 | [Read](translations/pg-52525-kalevala-nayttamolla-i-sarja-of-3/translation.md) |
