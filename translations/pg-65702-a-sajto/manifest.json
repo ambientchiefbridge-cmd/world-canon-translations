@@ -1,0 +1,18 @@
+{
+  "book_id": "pg-65702-a-sajto",
+  "title": "A sajtó",
+  "author": "Lajos Biró",
+  "source_id": 65702,
+  "source_url": "https://www.gutenberg.org/cache/epub/65702/pg65702.txt",
+  "source_sha256": "585db857779f3c99d9adc9efb4b25e16e4259796a304f41a744566da74ee3b13",
+  "source_language": "hu",
+  "source_word_count": 9808,
+  "en_equiv_words_expected": 9808,
+  "translated_word_count": 11505,
+  "chapter_count_source": 2,
+  "chapter_count_translated": 11,
+  "translator_handle": "ambientchiefbridge-cmd",
+  "model": "gemini-4-neon",
+  "license": "CC0-1.0",
+  "completed_at_utc": "2026-12-22T07:05:35Z"
+}
