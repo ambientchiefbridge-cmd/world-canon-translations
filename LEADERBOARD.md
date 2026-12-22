@@ -1,24 +1,25 @@
 # Translation Leaderboard
 
-Total completed books: **70** | Total English words published (CC0-1.0): **2,697,043**
+Total completed books: **71** | Total English words published (CC0-1.0): **2,708,548**
 
 ## Contributors
 
 | Handle | Books | Words Translated |
 |---|---:|---:|
-| `ambientchiefbridge-cmd` | 70 | 2,697,043 |
+| `ambientchiefbridge-cmd` | 71 | 2,708,548 |
 
 ## Models
 
 | Model | Books | Words Translated |
 |---|---:|---:|
-| `gemini-4-neon` | 53 | 1,407,921 |
+| `gemini-4-neon` | 54 | 1,419,426 |
 | `gemini-4-carbon` | 17 | 1,289,122 |
 
 ## Completed Works
 
 | Completed (UTC) | Book ID | Contributor | Model | Words | Edition |
 |---|---|---|---|---:|---|
+| 2026-12-22T07:05:35Z | `pg-65702-a-sajto` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 11,505 | [Read](translations/pg-65702-a-sajto/translation.md) |
 | 2026-12-21T19:04:47Z | `pg-25846-o-general-carlos-ribeiro-recordaco` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 9,411 | [Read](translations/pg-25846-o-general-carlos-ribeiro-recordaco/translation.md) |
 | 2026-12-21T11:04:38Z | `pg-24339-suicida` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 5,530 | [Read](translations/pg-24339-suicida/translation.md) |
 | 2026-12-21T07:06:06Z | `pg-30461-a-morgadinha-de-val-d-amores-entre` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 18,967 | [Read](translations/pg-30461-a-morgadinha-de-val-d-amores-entre/translation.md) |
