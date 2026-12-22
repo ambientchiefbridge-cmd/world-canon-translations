@@ -1,0 +1,18 @@
+{
+  "book_id": "pg-65332-1913-tortenelmi-szinmu-harom-felvo",
+  "title": "1913: Történelmi szinmű három felvonásban",
+  "author": "Lajos Biró",
+  "source_id": 65332,
+  "source_url": "https://www.gutenberg.org/cache/epub/65332/pg65332.txt",
+  "source_sha256": "bb245d8ae7324de78f53342f2ef26d1161f12de1af95f54c844d512dc76dbe85",
+  "source_language": "hu",
+  "source_word_count": 17687,
+  "en_equiv_words_expected": 17687,
+  "translated_word_count": 21499,
+  "chapter_count_source": 1,
+  "chapter_count_translated": 34,
+  "translator_handle": "ambientchiefbridge-cmd",
+  "model": "gemini-4-neon",
+  "license": "CC0-1.0",
+  "completed_at_utc": "2026-12-22T11:06:09Z"
+}
