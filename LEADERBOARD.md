@@ -1,24 +1,25 @@
 # Translation Leaderboard
 
-Total completed books: **73** | Total English words published (CC0-1.0): **2,769,811**
+Total completed books: **74** | Total English words published (CC0-1.0): **2,789,026**
 
 ## Contributors
 
 | Handle | Books | Words Translated |
 |---|---:|---:|
-| `ambientchiefbridge-cmd` | 73 | 2,769,811 |
+| `ambientchiefbridge-cmd` | 74 | 2,789,026 |
 
 ## Models
 
 | Model | Books | Words Translated |
 |---|---:|---:|
-| `gemini-4-neon` | 56 | 1,480,689 |
+| `gemini-4-neon` | 57 | 1,499,904 |
 | `gemini-4-carbon` | 17 | 1,289,122 |
 
 ## Completed Works
 
 | Completed (UTC) | Book ID | Contributor | Model | Words | Edition |
 |---|---|---|---|---:|---|
+| 2026-12-23T07:05:34Z | `pg-12339-hendes-hojhed` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 19,215 | [Read](translations/pg-12339-hendes-hojhed/translation.md) |
 | 2026-12-22T19:08:43Z | `pg-65922-lilla` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 39,764 | [Read](translations/pg-65922-lilla/translation.md) |
 | 2026-12-22T11:06:09Z | `pg-65332-1913-tortenelmi-szinmu-harom-felvo` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 21,499 | [Read](translations/pg-65332-1913-tortenelmi-szinmu-harom-felvo/translation.md) |
 | 2026-12-22T07:05:35Z | `pg-65702-a-sajto` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 11,505 | [Read](translations/pg-65702-a-sajto/translation.md) |

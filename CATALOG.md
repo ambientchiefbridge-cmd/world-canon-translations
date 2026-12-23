@@ -1,6 +1,6 @@
 # World Canon Translation Catalog
 
-Updated: 2026-12-22 19:10 UTC | Total works: **12,576** (120 pre-verified Tier-1, 12,456 lazy-verified backlog) | Audited vs English catalogs: **270** (**210** verified untranslated, **58** with English editions found) | Languages: **43** | Open: **12,503** | Claimed/In Review: **0** | Completed: **73**
+Updated: 2026-12-23 07:07 UTC | Total works: **12,576** (120 pre-verified Tier-1, 12,456 lazy-verified backlog) | Audited vs English catalogs: **270** (**210** verified untranslated, **58** with English editions found) | Languages: **43** | Open: **12,502** | Claimed/In Review: **0** | Completed: **74**
 
 Scores combine six weighted factors (`0-100`): Translation Gap (`30%`), Cultural Significance (`25%`), Intellectual Value (`15%`), Language Diversity (`10%`), Text Quality (`10%`), and Tractability (`10%`). See [docs/RANKING_METHODOLOGY.md](docs/RANKING_METHODOLOGY.md).
 
@@ -28,7 +28,7 @@ python tools/desk.py list --verified-only --top 50
 | `sv` | 219 | 156 | 63 | 0 |
 | `el` | 101 | 82 | 15 | 2 |
 | `ca` | 86 | 84 | 2 | 2 |
-| `da` | 77 | 50 | 22 | 0 |
+| `da` | 77 | 50 | 22 | 1 |
 | `la` | 70 | 16 | 44 | 1 |
 | `tl` | 47 | 37 | 9 | 0 |
 | `eo` | 28 | 25 | 2 | 0 |
@@ -122,6 +122,7 @@ python tools/desk.py list --verified-only --top 50
 | 56 | 82.21 | DONE | `pg-65332-1913-tortenelmi-szinmu-harom-felvo` | 1913: Történelmi szinmű három felvonásban | Lajos Biró | `hu` | tbd | Verified Untranslated | [PG #65332](https://www.gutenberg.org/ebooks/65332) | [translation.md](translations/pg-65332-1913-tortenelmi-szinmu-harom-felvo/translation.md) |
 | 57 | 82.19 | DONE | `pg-65922-lilla` | Lilla | Lajos Biró | `hu` | tbd | Verified Untranslated | [PG #65922](https://www.gutenberg.org/ebooks/65922) | [translation.md](translations/pg-65922-lilla/translation.md) |
 | 58 | 82.18 | DONE | `pg-25317-la-argentina-o-la-conquista-del-ri` | La Argentina, o La conquista del Rio de La Plata. Poema histórico | Martín del Barco Centenera | `es` | 90,087 | Verified Untranslated | [PG #25317](https://www.gutenberg.org/ebooks/25317) | [translation.md](translations/pg-25317-la-argentina-o-la-conquista-del-ri/translation.md) |
+| 59 | 82.13 | DONE | `pg-12339-hendes-hojhed` | Hendes Højhed | Herman Bang | `da` | tbd | Verified Untranslated | [PG #12339](https://www.gutenberg.org/ebooks/12339) | [translation.md](translations/pg-12339-hendes-hojhed/translation.md) |
 | 257 | 78.13 | DONE | `pg-47092-historia-de-la-decadencia-de-espan` | Historia de la decadencia de España | Antonio Cánovas del Castillo | `es` | 229,759 | Verified Untranslated | [PG #47092](https://www.gutenberg.org/ebooks/47092) | [translation.md](translations/pg-47092-historia-de-la-decadencia-de-espan/translation.md) |
 | 315 | 77.73 | DONE | `pg-13479-descripcion-geografica-historica-y` | Descripción Geografica, Histórica y Estadística de Bolivia, Tomo 1. | Alcide Dessalines d' Orbigny | `es` | 106,260 | Verified Untranslated | [PG #13479](https://www.gutenberg.org/ebooks/13479) | [translation.md](translations/pg-13479-descripcion-geografica-historica-y/translation.md) |
 | 590 | 76.81 | DONE | `pg-10480-kauppa-lopo` | Kauppa-Lopo | Minna Canth | `fi` | 9,634 | Scarce/Partial | [PG #10480](https://www.gutenberg.org/ebooks/10480) | [translation.md](translations/pg-10480-kauppa-lopo/translation.md) |
@@ -138,11 +139,10 @@ python tools/desk.py list --verified-only --top 50
 | 12381 | 60.81 | DONE | `pg-14816-la-mare-balena` | La Mare-Balena | Víctor Català | `ca` | 22,823 | Verified Untranslated (US-only PD) | [PG #14816](https://www.gutenberg.org/ebooks/14816) | [translation.md](translations/pg-14816-la-mare-balena/translation.md) |
 | 12571 | 34.70 | DONE | `pg-13264-zalacain-el-aventurero-historia-de` | Zalacaín El Aventurero (Historia de las buenas andanzas y fortunas de Ma | Pío Baroja | `es` | 44,493 | Modern exists (US-only PD) | [PG #13264](https://www.gutenberg.org/ebooks/13264) | [translation.md](translations/pg-13264-zalacain-el-aventurero-historia-de/translation.md) |
 
-## Top 250 Ranked Open Works (of 12,503 open)
+## Top 250 Ranked Open Works (of 12,502 open)
 
 | Rank | Score | Status | Book ID | Title | Author | Lang | Est. Words | Gap | Source | Translation |
 |---:|---:|---|---|---|---|---|---:|---|---|---|
-| 59 | 82.13 | OPEN | `pg-12339-hendes-hojhed` | Hendes Højhed | Herman Bang | `da` | tbd | Verified Untranslated | [PG #12339](https://www.gutenberg.org/ebooks/12339) | - |
 | 60 | 82.08 | OPEN | `pg-12804-pankkiherroja` | Pankkiherroja | Eino Leino | `fi` | tbd | Verified Untranslated | [PG #12804](https://www.gutenberg.org/ebooks/12804) | - |
 | 61 | 82.08 | OPEN | `pg-14336-paavo-kontio` | Paavo Kontio | Eino Leino | `fi` | tbd | Verified Untranslated | [PG #14336](https://www.gutenberg.org/ebooks/14336) | - |
 | 62 | 82.08 | OPEN | `pg-14337-jaana-ronty` | Jaana Rönty | Eino Leino | `fi` | tbd | Verified Untranslated | [PG #14337](https://www.gutenberg.org/ebooks/14337) | - |
@@ -392,3 +392,4 @@ python tools/desk.py list --verified-only --top 50
 | 307 | 77.80 | OPEN | `pg-34291-quanto-basta-a-respeito-do-dia-25` | Quanto basta a respeito do dia 25 de abril de 1828 | Manuel Cipriano da, -1834 Costa | `pt` | tbd | Unverified | [PG #34291](https://www.gutenberg.org/ebooks/34291) | - |
 | 308 | 77.78 | OPEN | `pg-61356-juhannustulilla-laulunsekainen-kan` | Juhannustulilla: Laulunsekainen kansanpila | Larin-Kyösti | `fi` | tbd | Unverified | [PG #61356](https://www.gutenberg.org/ebooks/61356) | - |
 | 309 | 77.78 | OPEN | `pg-65352-mallassaunalla-naytelmallinen-pika` | Mallassaunalla: Näytelmällinen pikakuva 1:ssä näytöksessä | Kaarle Halme | `fi` | tbd | Unverified | [PG #65352](https://www.gutenberg.org/ebooks/65352) | - |
+| 310 | 77.75 | OPEN | `pg-55938-kiljusen-herrasvaki` | Kiljusen herrasväki | Jalmari Finne | `fi` | tbd | Unverified | [PG #55938](https://www.gutenberg.org/ebooks/55938) | - |
