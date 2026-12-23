@@ -1,0 +1,18 @@
+{
+  "book_id": "pg-14336-paavo-kontio",
+  "title": "Paavo Kontio",
+  "author": "Eino Leino",
+  "source_id": 14336,
+  "source_url": "https://www.gutenberg.org/cache/epub/14336/pg14336.txt",
+  "source_sha256": "82787f4c72b896a8c695bb4ff6c35afbd45d1e89d133d0f849f5b943fcb4b018",
+  "source_language": "fi",
+  "source_word_count": 25680,
+  "en_equiv_words_expected": 25680,
+  "translated_word_count": 32017,
+  "chapter_count_source": 1,
+  "chapter_count_translated": 13,
+  "translator_handle": "ambientchiefbridge-cmd",
+  "model": "gemini-4-neon",
+  "license": "CC0-1.0",
+  "completed_at_utc": "2026-12-23T19:08:47Z"
+}
