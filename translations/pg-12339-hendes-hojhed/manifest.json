@@ -1,0 +1,18 @@
+{
+  "book_id": "pg-12339-hendes-hojhed",
+  "title": "Hendes Højhed",
+  "author": "Herman Bang",
+  "source_id": 12339,
+  "source_url": "https://www.gutenberg.org/cache/epub/12339/pg12339.txt",
+  "source_sha256": "bab158ae51467b60579e98700daea2d0cffd1ac768727e797a74939fee86a8ac",
+  "source_language": "da",
+  "source_word_count": 17098,
+  "en_equiv_words_expected": 17098,
+  "translated_word_count": 19215,
+  "chapter_count_source": 7,
+  "chapter_count_translated": 8,
+  "translator_handle": "ambientchiefbridge-cmd",
+  "model": "gemini-4-neon",
+  "license": "CC0-1.0",
+  "completed_at_utc": "2026-12-23T07:05:34Z"
+}
