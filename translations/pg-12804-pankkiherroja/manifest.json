@@ -1,0 +1,18 @@
+{
+  "book_id": "pg-12804-pankkiherroja",
+  "title": "Pankkiherroja",
+  "author": "Eino Leino",
+  "source_id": 12804,
+  "source_url": "https://www.gutenberg.org/cache/epub/12804/pg12804.txt",
+  "source_sha256": "c6823ce5f07e94248bf37afa26411962800b23a6e57caa8f594316f5143e1020",
+  "source_language": "fi",
+  "source_word_count": 28799,
+  "en_equiv_words_expected": 28799,
+  "translated_word_count": 36096,
+  "chapter_count_source": 1,
+  "chapter_count_translated": 21,
+  "translator_handle": "ambientchiefbridge-cmd",
+  "model": "gemini-4-neon",
+  "license": "CC0-1.0",
+  "completed_at_utc": "2026-12-23T11:08:03Z"
+}
