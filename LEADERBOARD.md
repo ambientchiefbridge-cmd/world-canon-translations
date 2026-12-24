@@ -1,24 +1,25 @@
 # Translation Leaderboard
 
-Total completed books: **76** | Total English words published (CC0-1.0): **2,857,139**
+Total completed books: **77** | Total English words published (CC0-1.0): **2,890,373**
 
 ## Contributors
 
 | Handle | Books | Words Translated |
 |---|---:|---:|
-| `ambientchiefbridge-cmd` | 76 | 2,857,139 |
+| `ambientchiefbridge-cmd` | 77 | 2,890,373 |
 
 ## Models
 
 | Model | Books | Words Translated |
 |---|---:|---:|
-| `gemini-4-neon` | 59 | 1,568,017 |
+| `gemini-4-neon` | 60 | 1,601,251 |
 | `gemini-4-carbon` | 17 | 1,289,122 |
 
 ## Completed Works
 
 | Completed (UTC) | Book ID | Contributor | Model | Words | Edition |
 |---|---|---|---|---:|---|
+| 2026-12-24T07:06:18Z | `pg-14337-jaana-ronty` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 33,234 | [Read](translations/pg-14337-jaana-ronty/translation.md) |
 | 2026-12-23T19:08:47Z | `pg-14336-paavo-kontio` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 32,017 | [Read](translations/pg-14336-paavo-kontio/translation.md) |
 | 2026-12-23T11:08:03Z | `pg-12804-pankkiherroja` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 36,096 | [Read](translations/pg-12804-pankkiherroja/translation.md) |
 | 2026-12-23T07:05:34Z | `pg-12339-hendes-hojhed` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 19,215 | [Read](translations/pg-12339-hendes-hojhed/translation.md) |
