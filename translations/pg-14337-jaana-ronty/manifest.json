@@ -1,0 +1,18 @@
+{
+  "book_id": "pg-14337-jaana-ronty",
+  "title": "Jaana Rönty",
+  "author": "Eino Leino",
+  "source_id": 14337,
+  "source_url": "https://www.gutenberg.org/cache/epub/14337/pg14337.txt",
+  "source_sha256": "a2707eb334c4f49a20f36ff9adeb4597b7e1144d2ff917482af4e8c385c3efdd",
+  "source_language": "fi",
+  "source_word_count": 25076,
+  "en_equiv_words_expected": 25076,
+  "translated_word_count": 33234,
+  "chapter_count_source": 1,
+  "chapter_count_translated": 40,
+  "translator_handle": "ambientchiefbridge-cmd",
+  "model": "gemini-4-neon",
+  "license": "CC0-1.0",
+  "completed_at_utc": "2026-12-24T07:06:18Z"
+}
