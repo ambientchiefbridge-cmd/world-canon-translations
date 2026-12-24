@@ -1,0 +1,18 @@
+{
+  "book_id": "pg-14385-tyon-orja",
+  "title": "Työn orja",
+  "author": "Eino Leino",
+  "source_id": 14385,
+  "source_url": "https://www.gutenberg.org/cache/epub/14385/pg14385.txt",
+  "source_sha256": "e72a7f4cb0467046680da61f2bca12cb59a70794feacc5f7779116286b2a3c6e",
+  "source_language": "fi",
+  "source_word_count": 31405,
+  "en_equiv_words_expected": 31405,
+  "translated_word_count": 40987,
+  "chapter_count_source": 1,
+  "chapter_count_translated": 18,
+  "translator_handle": "ambientchiefbridge-cmd",
+  "model": "gemini-4-neon",
+  "license": "CC0-1.0",
+  "completed_at_utc": "2026-12-24T19:08:22Z"
+}
