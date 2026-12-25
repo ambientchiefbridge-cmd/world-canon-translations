@@ -1,0 +1,224 @@
+{
+  "entries": [
+    {
+      "source": "Rahan orja",
+      "translation": "Slave of Money",
+      "notes": "Title of the 1912 novel, second volume in Eino Leino's Slave tetralogy (Työn orja, Rahan orja, Naisen orja, Onnen orja)."
+    },
+    {
+      "source": "Orja-romaanit",
+      "translation": "Slave novels",
+      "notes": "Cycle note at the top of the source text listing the series order: Työn orja, Rahan orja, Naisen orja, Onnen orja."
+    },
+    {
+      "source": "tohtori Johannes Tamminen",
+      "translation": "Doctor Johannes Tamminen",
+      "notes": "Protagonist from Slave of Work, now five years into his marriage and serving as department head in Counselor of Mines Rabbing's Helsinki firm."
+    },
+    {
+      "source": "Tuomas Tamminen",
+      "translation": "Tuomas Tamminen",
+      "notes": "Johannes's late father, a factory manager crushed by Rabbing's rival business. Retain unchanged."
+    },
+    {
+      "source": "Irene",
+      "translation": "Irene",
+      "notes": "Johannes's wife and Signe's cousin; married five years, mother of Seidi. Retain unchanged."
+    },
+    {
+      "source": "Seidi",
+      "translation": "Seidi",
+      "notes": "Johannes and Irene's only child, a lively, large-eyed young girl who falls ill with pneumonia in Paris and dies. Retain unchanged."
+    },
+    {
+      "source": "Liisa (kasvinsisar)",
+      "translation": "Liisa (foster-sister)",
+      "notes": "Johannes's fallen foster-sister, daughter of a crushed factory workman, rescued from the vice police and brought into his household as Seidi's nursemaid. Retain 'Liisa' unchanged."
+    },
+    {
+      "source": "Signe Carp",
+      "translation": "Signe Carp",
+      "notes": "Baron Carp's eldest daughter, Irene's cousin, and Johannes's first disappointed love. Retain unchanged."
+    },
+    {
+      "source": "vapaaherra Carp",
+      "translation": "Baron Carp",
+      "notes": "Finnish noble title ('vapaaherra') held by Signe's father, constitutionalist leader and legal counsel to Rabbing."
+    },
+    {
+      "source": "vuorineuvos Rabbing",
+      "translation": "Counselor of Mines Rabbing",
+      "notes": "Honorific Finnish state industrial title ('vuorineuvos', Swedish 'bergsråd') held by the multimillionaire magnate employing Johannes."
+    },
+    {
+      "source": "rouva Rabbing",
+      "translation": "Madame Rabbing",
+      "notes": "Rabbing's wife, matching the rendering 'Madame Rabbing' in Slave of Work for the Paris hotel scenes."
+    },
+    {
+      "source": "Aura Kylmänen",
+      "translation": "Aura Kylmänen",
+      "notes": "Johannes's former socialist comrade and member of Parliament, now traveling in Paris with Jaakko Jyrkkä."
+    },
+    {
+      "source": "Jaakko Jyrkkä",
+      "translation": "Jaakko Jyrkkä",
+      "notes": "Socialist foreman, member of Parliament, and party rival living in a free union with Aura."
+    },
+    {
+      "source": "Toivo Muttila",
+      "translation": "Toivo Muttila",
+      "notes": "Finnish sculptor from Slave of Work, accompanying Aura and Jaakko Jyrkkä in Paris. Source typo 'Mattila' once in chapter 8 normalized to 'Muttila'."
+    },
+    {
+      "source": "Suomi tulevaisuuden valtiona",
+      "translation": "Finland as the State of the Future",
+      "notes": "Title of Johannes's abandoned and burned socialist utopia manuscript from Slave of Work."
+    },
+    {
+      "source": "osastopäällikkö / isännöitsijä",
+      "translation": "department head / factory manager",
+      "notes": "Consistent commercial titles matching Slave of Work: Johannes is department head under Rabbing; his father Tuomas was factory manager."
+    },
+    {
+      "source": "kansanedustaja / valtiopäivät",
+      "translation": "member of Parliament / the Diet",
+      "notes": "Consistent parliamentary terminology carried over from Slave of Work."
+    },
+    {
+      "source": "Boulognen metsä",
+      "translation": "the Bois de Boulogne",
+      "notes": "Established French/English form for the grand Parisian park promenade."
+    },
+    {
+      "source": "Parisi / Lutetia / Montmartre",
+      "translation": "Paris / Lutetia / Montmartre",
+      "notes": "Standard spellings for Leino's period Finnish 'Parisi' and source typo 'Montmatre'; classical Roman name 'Lutetia' kept unchanged."
+    },
+    {
+      "source": "Punaiset myllyt / Tabarinit",
+      "translation": "the Moulin Rouge / the Bal Tabarin",
+      "notes": "Famous early-twentieth-century Parisian nightlife venues referenced in plural in chapter 12."
+    },
+    {
+      "source": "matshikset / apashitanssit",
+      "translation": "maxixes / apache dances",
+      "notes": "Period Paris dancehall crazes (Brazilian maxixe and theatrical underworld apache dance)."
+    },
+    {
+      "source": "kokotit / subretti",
+      "translation": "cocottes / soubrette",
+      "notes": "Period French loanwords for fashionable courtesans and light-opera maid characters."
+    },
+    {
+      "source": "Fluctuat, nec mergitur",
+      "translation": "Fluctuat, nec mergitur",
+      "notes": "Latin motto of Paris ('She is tossed by the waves, yet does not sink'), retained in italics."
+    },
+    {
+      "source": "cause de passion",
+      "translation": "cause de passion",
+      "notes": "Leino's French salon/press tag in the closing theater confrontation; kept italicized verbatim."
+    },
+    {
+      "source": "incognito / pardon",
+      "translation": "incognito / pardon",
+      "notes": "Brief code-switched Latin/French tags retained in italics to preserve dialogue register."
+    },
+    {
+      "source": "Kullervon kansan veri",
+      "translation": "the blood of Kullervo's people",
+      "notes": "Kalevala allusion to Kullervo's tragic vow of vengeance, linking Johannes's grudge against Rabbing to Finnish mythic heritage."
+    },
+    {
+      "source": "seurahuone (maaseutu)",
+      "translation": "town club hotel",
+      "notes": "Small provincial Finnish 'seurahuone' (distinct from Helsinki's grand hotel Seurahuone) where Liisa worked as a waitress."
+    },
+    {
+      "source": "siveyspoliisi",
+      "translation": "vice police",
+      "notes": "Historical morals/vice-inspection police monitoring unmarried women and prostitutes in early-1900s Helsinki."
+    },
+    {
+      "source": "markka",
+      "translation": "markka",
+      "notes": "Finnish currency retained consistently from Slave of Work (Rabbing's million-markka firm and loan)."
+    },
+    {
+      "source": "katinkulta",
+      "translation": "fool's gold",
+      "notes": "Finnish mineral idiom (lit. 'cat's gold') contrasting empty wealth against living love."
+    },
+    {
+      "source": "tuulenpieksäminen",
+      "translation": "beating the wind",
+      "notes": "Finnish idiom for futile talk and vain effort; preserves the physical force."
+    },
+    {
+      "source": "ei ole ensimmäistä kertaa pappia kyydissä",
+      "translation": "had driven the parson more than once before",
+      "notes": "Recurring Finnish idiom carried over from Slave of Work, keeping the rural driving image."
+    },
+    {
+      "source": "veistettyjä samasta tarvispuusta",
+      "translation": "hewn from the same timber",
+      "notes": "Liisa's wry idiom about men everywhere being made alike."
+    },
+    {
+      "source": "palovakuutetumpi",
+      "translation": "better fire-insured",
+      "notes": "Liisa's blunt commercial metaphor for her own experience versus sheltered aristocratic women."
+    },
+    {
+      "source": "sormikoukkua vetämään",
+      "translation": "lock fingers with in a test of strength",
+      "notes": "Finnish folk contest of hooking middle fingers and pulling."
+    },
+    {
+      "source": "hanhi kynittävänä",
+      "translation": "a goose to pluck",
+      "notes": "Finnish idiom for a quarrel or score to settle."
+    },
+    {
+      "source": "Münchenin oluen kanssa Müncheniin",
+      "translation": "carry Munich beer to Munich",
+      "notes": "Jaakko Jyrkkä's coarse equivalent of 'coals to Newcastle'; preserves the Central European beer image."
+    },
+    {
+      "source": "elää kuin Herran kukkarossa",
+      "translation": "live snug as in the Lord's purse",
+      "notes": "Classic Finnish idiom for carefree safety and plenty."
+    },
+    {
+      "source": "Säkkiäkös minä sillä aikaa pitelen?",
+      "translation": "Am I to stand holding the sack in the meantime?",
+      "notes": "Rabbing's sarcastic Finnish idiom asking whether he is to play the idle stooge."
+    },
+    {
+      "source": "ottaa lusikka kauniiseen käteen",
+      "translation": "take the spoon in his nice hand",
+      "notes": "Finnish idiom for swallowing one's pride and falling meekly into line."
+    },
+    {
+      "source": "lemmenpostiljoni",
+      "translation": "love-postman",
+      "notes": "Johannes's sardonic compound mocking Baron Carp as Rabbing's romantic go-between."
+    },
+    {
+      "source": "tulla toinen ääni kelloon",
+      "translation": "the bell rang another tune",
+      "notes": "Finnish idiom marking the sudden reversal in Irene's mood once Liisa fails to return."
+    },
+    {
+      "source": "setä / täti (child speech)",
+      "translation": "gentleman / lady",
+      "notes": "Finnish children's polite form for adult strangers, rendered naturally in English."
+    },
+    {
+      "source": "hiljaa / hiljaisesti / tyynesti",
+      "translation": "softly / in a low voice / calmly / silently / still",
+      "notes": "Concrete English equivalents used consistently instead of figurative 'quiet'/'quietly'."
+    }
+  ]
+}
