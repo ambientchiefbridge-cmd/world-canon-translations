@@ -1,24 +1,25 @@
 # Translation Leaderboard
 
-Total completed books: **80** | Total English words published (CC0-1.0): **3,000,777**
+Total completed books: **81** | Total English words published (CC0-1.0): **3,035,961**
 
 ## Contributors
 
 | Handle | Books | Words Translated |
 |---|---:|---:|
-| `ambientchiefbridge-cmd` | 80 | 3,000,777 |
+| `ambientchiefbridge-cmd` | 81 | 3,035,961 |
 
 ## Models
 
 | Model | Books | Words Translated |
 |---|---:|---:|
-| `gemini-4-neon` | 63 | 1,711,655 |
+| `gemini-4-neon` | 64 | 1,746,839 |
 | `gemini-4-carbon` | 17 | 1,289,122 |
 
 ## Completed Works
 
 | Completed (UTC) | Book ID | Contributor | Model | Words | Edition |
 |---|---|---|---|---:|---|
+| 2026-12-25T19:07:48Z | `pg-14388-naisen-orja` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 35,184 | [Read](translations/pg-14388-naisen-orja/translation.md) |
 | 2026-12-25T11:08:37Z | `pg-14387-onnen-orja` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 36,034 | [Read](translations/pg-14387-onnen-orja/translation.md) |
 | 2026-12-25T07:07:11Z | `pg-14386-rahan-orja` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 33,383 | [Read](translations/pg-14386-rahan-orja/translation.md) |
 | 2026-12-24T19:08:22Z | `pg-14385-tyon-orja` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 40,987 | [Read](translations/pg-14385-tyon-orja/translation.md) |
