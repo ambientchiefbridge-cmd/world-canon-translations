@@ -1,0 +1,18 @@
+{
+  "book_id": "pg-14386-rahan-orja",
+  "title": "Rahan orja",
+  "author": "Eino Leino",
+  "source_id": 14386,
+  "source_url": "https://www.gutenberg.org/cache/epub/14386/pg14386.txt",
+  "source_sha256": "10bef75e7c86280564876d447eef0fbcc5b35ccc3ca849194747079abea0d09c",
+  "source_language": "fi",
+  "source_word_count": 25857,
+  "en_equiv_words_expected": 25857,
+  "translated_word_count": 33383,
+  "chapter_count_source": 1,
+  "chapter_count_translated": 21,
+  "translator_handle": "ambientchiefbridge-cmd",
+  "model": "gemini-4-neon",
+  "license": "CC0-1.0",
+  "completed_at_utc": "2026-12-25T07:07:11Z"
+}
