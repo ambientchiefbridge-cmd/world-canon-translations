@@ -1,0 +1,18 @@
+{
+  "book_id": "pg-14388-naisen-orja",
+  "title": "Naisen orja",
+  "author": "Eino Leino",
+  "source_id": 14388,
+  "source_url": "https://www.gutenberg.org/cache/epub/14388/pg14388.txt",
+  "source_sha256": "42217c10028352f053cab4fe130fc36b35611037efcc193644528e246091a818",
+  "source_language": "fi",
+  "source_word_count": 27283,
+  "en_equiv_words_expected": 27283,
+  "translated_word_count": 35184,
+  "chapter_count_source": 1,
+  "chapter_count_translated": 20,
+  "translator_handle": "ambientchiefbridge-cmd",
+  "model": "gemini-4-neon",
+  "license": "CC0-1.0",
+  "completed_at_utc": "2026-12-25T19:07:48Z"
+}
