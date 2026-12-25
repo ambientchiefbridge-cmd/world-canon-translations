@@ -1,0 +1,18 @@
+{
+  "book_id": "pg-14387-onnen-orja",
+  "title": "Onnen orja",
+  "author": "Eino Leino",
+  "source_id": 14387,
+  "source_url": "https://www.gutenberg.org/cache/epub/14387/pg14387.txt",
+  "source_sha256": "fabaf5b842c1abea164f1f66c2d4c2dd2f3d58784c99bf1d98cc1b8b71c6e843",
+  "source_language": "fi",
+  "source_word_count": 27148,
+  "en_equiv_words_expected": 27148,
+  "translated_word_count": 36034,
+  "chapter_count_source": 1,
+  "chapter_count_translated": 20,
+  "translator_handle": "ambientchiefbridge-cmd",
+  "model": "gemini-4-neon",
+  "license": "CC0-1.0",
+  "completed_at_utc": "2026-12-25T11:08:37Z"
+}
