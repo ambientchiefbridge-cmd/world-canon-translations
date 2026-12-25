@@ -1,6 +1,6 @@
 # World Canon Translation Catalog
 
-Updated: 2026-12-25 07:08 UTC | Total works: **12,576** (120 pre-verified Tier-1, 12,456 lazy-verified backlog) | Audited vs English catalogs: **270** (**210** verified untranslated, **58** with English editions found) | Languages: **43** | Open: **12,497** | Claimed/In Review: **0** | Completed: **79**
+Updated: 2026-12-25 11:10 UTC | Total works: **12,576** (120 pre-verified Tier-1, 12,456 lazy-verified backlog) | Audited vs English catalogs: **270** (**210** verified untranslated, **58** with English editions found) | Languages: **43** | Open: **12,496** | Claimed/In Review: **0** | Completed: **80**
 
 Scores combine six weighted factors (`0-100`): Translation Gap (`30%`), Cultural Significance (`25%`), Intellectual Value (`15%`), Language Diversity (`10%`), Text Quality (`10%`), and Tractability (`10%`). See [docs/RANKING_METHODOLOGY.md](docs/RANKING_METHODOLOGY.md).
 
@@ -17,7 +17,7 @@ python tools/desk.py list --verified-only --top 50
 | Language | Total Works | Open Untranslated / Unverified | Scarce/Partial | Completed |
 |---|---:|---:|---:|---:|
 | `fr` | 3,486 | 1,675 | 1,651 | 0 |
-| `fi` | 2,134 | 1,683 | 433 | 27 |
+| `fi` | 2,134 | 1,683 | 433 | 28 |
 | `de` | 2,099 | 1,048 | 1,018 | 1 |
 | `it` | 996 | 697 | 281 | 1 |
 | `nl` | 796 | 508 | 269 | 2 |
@@ -128,6 +128,7 @@ python tools/desk.py list --verified-only --top 50
 | 62 | 82.08 | DONE | `pg-14337-jaana-ronty` | Jaana Rönty | Eino Leino | `fi` | tbd | Verified Untranslated | [PG #14337](https://www.gutenberg.org/ebooks/14337) | [translation.md](translations/pg-14337-jaana-ronty/translation.md) |
 | 63 | 82.08 | DONE | `pg-14385-tyon-orja` | Työn orja | Eino Leino | `fi` | tbd | Verified Untranslated | [PG #14385](https://www.gutenberg.org/ebooks/14385) | [translation.md](translations/pg-14385-tyon-orja/translation.md) |
 | 64 | 82.08 | DONE | `pg-14386-rahan-orja` | Rahan orja | Eino Leino | `fi` | tbd | Verified Untranslated | [PG #14386](https://www.gutenberg.org/ebooks/14386) | [translation.md](translations/pg-14386-rahan-orja/translation.md) |
+| 65 | 82.08 | DONE | `pg-14387-onnen-orja` | Onnen orja | Eino Leino | `fi` | tbd | Verified Untranslated | [PG #14387](https://www.gutenberg.org/ebooks/14387) | [translation.md](translations/pg-14387-onnen-orja/translation.md) |
 | 257 | 78.13 | DONE | `pg-47092-historia-de-la-decadencia-de-espan` | Historia de la decadencia de España | Antonio Cánovas del Castillo | `es` | 229,759 | Verified Untranslated | [PG #47092](https://www.gutenberg.org/ebooks/47092) | [translation.md](translations/pg-47092-historia-de-la-decadencia-de-espan/translation.md) |
 | 315 | 77.73 | DONE | `pg-13479-descripcion-geografica-historica-y` | Descripción Geografica, Histórica y Estadística de Bolivia, Tomo 1. | Alcide Dessalines d' Orbigny | `es` | 106,260 | Verified Untranslated | [PG #13479](https://www.gutenberg.org/ebooks/13479) | [translation.md](translations/pg-13479-descripcion-geografica-historica-y/translation.md) |
 | 590 | 76.81 | DONE | `pg-10480-kauppa-lopo` | Kauppa-Lopo | Minna Canth | `fi` | 9,634 | Scarce/Partial | [PG #10480](https://www.gutenberg.org/ebooks/10480) | [translation.md](translations/pg-10480-kauppa-lopo/translation.md) |
@@ -144,11 +145,10 @@ python tools/desk.py list --verified-only --top 50
 | 12381 | 60.81 | DONE | `pg-14816-la-mare-balena` | La Mare-Balena | Víctor Català | `ca` | 22,823 | Verified Untranslated (US-only PD) | [PG #14816](https://www.gutenberg.org/ebooks/14816) | [translation.md](translations/pg-14816-la-mare-balena/translation.md) |
 | 12571 | 34.70 | DONE | `pg-13264-zalacain-el-aventurero-historia-de` | Zalacaín El Aventurero (Historia de las buenas andanzas y fortunas de Ma | Pío Baroja | `es` | 44,493 | Modern exists (US-only PD) | [PG #13264](https://www.gutenberg.org/ebooks/13264) | [translation.md](translations/pg-13264-zalacain-el-aventurero-historia-de/translation.md) |
 
-## Top 250 Ranked Open Works (of 12,497 open)
+## Top 250 Ranked Open Works (of 12,496 open)
 
 | Rank | Score | Status | Book ID | Title | Author | Lang | Est. Words | Gap | Source | Translation |
 |---:|---:|---|---|---|---|---|---:|---|---|---|
-| 65 | 82.08 | OPEN | `pg-14387-onnen-orja` | Onnen orja | Eino Leino | `fi` | tbd | Verified Untranslated | [PG #14387](https://www.gutenberg.org/ebooks/14387) | - |
 | 66 | 82.08 | OPEN | `pg-14388-naisen-orja` | Naisen orja | Eino Leino | `fi` | tbd | Verified Untranslated | [PG #14388](https://www.gutenberg.org/ebooks/14388) | - |
 | 67 | 82.08 | OPEN | `pg-63732-elina-murroskauden-kertomus` | Elina: Murroskauden kertomus | Eino Leino | `fi` | tbd | Verified Untranslated | [PG #63732](https://www.gutenberg.org/ebooks/63732) | - |
 | 68 | 82.08 | OPEN | `pg-72690-kaunosielu` | Kaunosielu | Eino Leino | `fi` | tbd | Verified Untranslated | [PG #72690](https://www.gutenberg.org/ebooks/72690) | - |
@@ -398,3 +398,4 @@ python tools/desk.py list --verified-only --top 50
 | 313 | 77.75 | OPEN | `pg-76743-blonde-duinen` | Blonde duinen | Jac. P. (Jacobus Pieter) Thijsse | `nl` | tbd | Unverified | [PG #76743](https://www.gutenberg.org/ebooks/76743) | - |
 | 314 | 77.74 | OPEN | `pg-52901-metsat-ja-yhtiot` | Metsät ja yhtiöt | Kalle Kajander | `fi` | tbd | Unverified | [PG #52901](https://www.gutenberg.org/ebooks/52901) | - |
 | 316 | 77.72 | OPEN | `pg-58917-onnen-aalloissa-historiallisia-ker` | Onnen aalloissa: Historiallisia kertomuksia | Santeri Ivalo | `fi` | tbd | Unverified | [PG #58917](https://www.gutenberg.org/ebooks/58917) | - |
+| 317 | 77.71 | OPEN | `pg-31654-oliveira-martins-o-critico-littera` | Oliveira Martins O critico litterario, o economista, o historiador, o pu | Antero de Quental | `pt` | tbd | Unverified | [PG #31654](https://www.gutenberg.org/ebooks/31654) | - |
