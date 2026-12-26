@@ -1,0 +1,18 @@
+{
+  "book_id": "pg-63732-elina-murroskauden-kertomus",
+  "title": "Elina: Murroskauden kertomus",
+  "author": "Eino Leino",
+  "source_id": 63732,
+  "source_url": "https://www.gutenberg.org/cache/epub/63732/pg63732.txt",
+  "source_sha256": "fa8a192e66a393f421c662e0522e74f57d38a14497dd720aef802f28cb2b5ee3",
+  "source_language": "fi",
+  "source_word_count": 16751,
+  "en_equiv_words_expected": 16751,
+  "translated_word_count": 22303,
+  "chapter_count_source": 13,
+  "chapter_count_translated": 13,
+  "translator_handle": "ambientchiefbridge-cmd",
+  "model": "gemini-4-neon",
+  "license": "CC0-1.0",
+  "completed_at_utc": "2026-12-26T07:06:33Z"
+}
