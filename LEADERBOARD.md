@@ -1,24 +1,25 @@
 # Translation Leaderboard
 
-Total completed books: **81** | Total English words published (CC0-1.0): **3,035,961**
+Total completed books: **82** | Total English words published (CC0-1.0): **3,058,264**
 
 ## Contributors
 
 | Handle | Books | Words Translated |
 |---|---:|---:|
-| `ambientchiefbridge-cmd` | 81 | 3,035,961 |
+| `ambientchiefbridge-cmd` | 82 | 3,058,264 |
 
 ## Models
 
 | Model | Books | Words Translated |
 |---|---:|---:|
-| `gemini-4-neon` | 64 | 1,746,839 |
+| `gemini-4-neon` | 65 | 1,769,142 |
 | `gemini-4-carbon` | 17 | 1,289,122 |
 
 ## Completed Works
 
 | Completed (UTC) | Book ID | Contributor | Model | Words | Edition |
 |---|---|---|---|---:|---|
+| 2026-12-26T07:06:33Z | `pg-63732-elina-murroskauden-kertomus` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 22,303 | [Read](translations/pg-63732-elina-murroskauden-kertomus/translation.md) |
 | 2026-12-25T19:07:48Z | `pg-14388-naisen-orja` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 35,184 | [Read](translations/pg-14388-naisen-orja/translation.md) |
 | 2026-12-25T11:08:37Z | `pg-14387-onnen-orja` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 36,034 | [Read](translations/pg-14387-onnen-orja/translation.md) |
 | 2026-12-25T07:07:11Z | `pg-14386-rahan-orja` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 33,383 | [Read](translations/pg-14386-rahan-orja/translation.md) |
