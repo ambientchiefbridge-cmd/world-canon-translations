@@ -1,0 +1,18 @@
+{
+  "book_id": "pg-76292-paivaperhoja",
+  "title": "Päiväperhoja",
+  "author": "Eino Leino",
+  "source_id": 76292,
+  "source_url": "https://www.gutenberg.org/cache/epub/76292/pg76292.txt",
+  "source_sha256": "3c9009d9abe7f32a08f6c53661e0cc8d046b9f17764735c9d48163c0b403de93",
+  "source_language": "fi",
+  "source_word_count": 13315,
+  "en_equiv_words_expected": 13315,
+  "translated_word_count": 17165,
+  "chapter_count_source": 5,
+  "chapter_count_translated": 36,
+  "translator_handle": "ambientchiefbridge-cmd",
+  "model": "gemini-4-neon",
+  "license": "CC0-1.0",
+  "completed_at_utc": "2026-12-26T19:05:31Z"
+}
