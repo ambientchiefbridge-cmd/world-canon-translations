@@ -1,0 +1,18 @@
+{
+  "book_id": "pg-72690-kaunosielu",
+  "title": "Kaunosielu",
+  "author": "Eino Leino",
+  "source_id": 72690,
+  "source_url": "https://www.gutenberg.org/cache/epub/72690/pg72690.txt",
+  "source_sha256": "7bd2187c05a6c407f7895759426bb400f216870f050df1896614e803edf1f338",
+  "source_language": "fi",
+  "source_word_count": 10942,
+  "en_equiv_words_expected": 10942,
+  "translated_word_count": 14848,
+  "chapter_count_source": 6,
+  "chapter_count_translated": 6,
+  "translator_handle": "ambientchiefbridge-cmd",
+  "model": "gemini-4-neon",
+  "license": "CC0-1.0",
+  "completed_at_utc": "2026-12-26T11:05:09Z"
+}
