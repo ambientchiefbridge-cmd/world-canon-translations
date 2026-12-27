@@ -1,0 +1,18 @@
+{
+  "book_id": "pg-62029-harminc-novella",
+  "title": "Harminc novella",
+  "author": "Lajos Biró",
+  "source_id": 62029,
+  "source_url": "https://www.gutenberg.org/cache/epub/62029/pg62029.txt",
+  "source_sha256": "52dd9dfcdc1c3f9f72e5c320c9969472d9d0d1e526ad29d5c905eccdc01c85ba",
+  "source_language": "hu",
+  "source_word_count": 35655,
+  "en_equiv_words_expected": 35655,
+  "translated_word_count": 44646,
+  "chapter_count_source": 1,
+  "chapter_count_translated": 32,
+  "translator_handle": "ambientchiefbridge-cmd",
+  "model": "gemini-4-neon",
+  "license": "CC0-1.0",
+  "completed_at_utc": "2026-12-27T07:08:28Z"
+}
