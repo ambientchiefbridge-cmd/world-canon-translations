@@ -1,0 +1,18 @@
+{
+  "book_id": "pg-62071-kunszallasi-emberek",
+  "title": "Kunszállási emberek",
+  "author": "Lajos Biró",
+  "source_id": 62071,
+  "source_url": "https://www.gutenberg.org/cache/epub/62071/pg62071.txt",
+  "source_sha256": "043f8a8da44542239cddf2ec1f5050a654e67887619fad3f261e760e368f475f",
+  "source_language": "hu",
+  "source_word_count": 35531,
+  "en_equiv_words_expected": 35531,
+  "translated_word_count": 43545,
+  "chapter_count_source": 1,
+  "chapter_count_translated": 20,
+  "translator_handle": "ambientchiefbridge-cmd",
+  "model": "gemini-4-neon",
+  "license": "CC0-1.0",
+  "completed_at_utc": "2026-12-27T11:09:36Z"
+}
