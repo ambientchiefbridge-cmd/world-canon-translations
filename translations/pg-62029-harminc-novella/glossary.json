@@ -1,0 +1,144 @@
+{
+  "entries": [
+    {
+      "source": "Harminc novella",
+      "translation": "Thirty Short Stories",
+      "notes": "Title of Lajos Biró's 1906 Budapest collection (Athenaeum Irodalmi és Nyomdai R.-T.), containing thirty modernist chamber stories and dialogues."
+    },
+    {
+      "source": "Az ötödik szimfónia / sors-szimfónia",
+      "translation": "The Fifth Symphony / symphony of fate",
+      "notes": "Opening story evoking Beethoven's Fifth Symphony and its death-mask motif."
+    },
+    {
+      "source": "A kártya",
+      "translation": "The Card Game",
+      "notes": "Second story, subtitled '(From a Journalist's Diary)', centered on an all-night provincial ferbli session."
+    },
+    {
+      "source": "Független Ország",
+      "translation": "Független Ország",
+      "notes": "Budapest opposition daily ('Independent Country') employing narrator Zoltán Zsadányi; kept italicized with a light gloss on first appearance."
+    },
+    {
+      "source": "horkai Zsadányi Kálmán",
+      "translation": "Kálmán Zsadányi of Horka",
+      "notes": "Hungarian noble territorial predicate ('horkai') converted to standard English 'of Horka' while flipping surname-first order."
+    },
+    {
+      "source": "ritkított garmond",
+      "translation": "letter-spaced ten-point type",
+      "notes": "Period Hungarian newspaper term ('garmond' = long-primer/10-pt type; 'ritkított' = letter-spaced for biting emphasis) in 'Two Duels'."
+    },
+    {
+      "source": "harcképtelenség",
+      "translation": "until incapacity",
+      "notes": "Standard Austro-Hungarian saber-dueling termination condition ('unable to continue fighting')."
+    },
+    {
+      "source": "tegeződtek / te / maga / ön",
+      "translation": "familiar te / formal address",
+      "notes": "Hungarian T/V social distance markers; explicit class shifts (county gentry using 'te' with millionaire Fischer, lawyer shifting from 'Szervusz' to 'my dear young lady' with Ibolya) remain marked cleanly."
+    },
+    {
+      "source": "szilvórium / pogácsa",
+      "translation": "plum brandy / pogácsa",
+      "notes": "Traditional Hungarian hospitality drink (szilvórium) and savory round scones/biscuits (pogácsa)."
+    },
+    {
+      "source": "ferbli / vizi / vak",
+      "translation": "ferbli / ante (vizi) / blind",
+      "notes": "Classic Hungarian four-card betting game played with Tell cards (piros = hearts, zöld = leaves); 'vizi' kept italicized on first mention as the table ante."
+    },
+    {
+      "source": "Mi van? / hasába láttál / veretés",
+      "translation": "What have you got? / saw straight into his gut / hammering",
+      "notes": "Authentic Hungarian ferbli showdown and betting idioms preserved for gambling force."
+    },
+    {
+      "source": "forint / korona / fitying",
+      "translation": "forint / crown / red cent",
+      "notes": "Austro-Hungarian Dual Monarchy currencies of 1892-1906; 'forint' stays untranslated, 'korona' renders as 'crown', and 'fitying' (small obsolete coin) renders idiomatically."
+    },
+    {
+      "source": "Magyar Család",
+      "translation": "Magyar Család",
+      "notes": "Period Hungarian literary/family magazine ('The Hungarian Family')."
+    },
+    {
+      "source": "Szervusz",
+      "translation": "So long / Hello",
+      "notes": "Familiar Hungarian peer greeting/farewell between male journalists, schoolmates, and cabaret acquaintances."
+    },
+    {
+      "source": "szolgabiró / kamarás / libériás huszár",
+      "translation": "district magistrate / chamberlain / liveried hussar orderly",
+      "notes": "County administration and gentry household ranks in 'The Gentleman'."
+    },
+    {
+      "source": "kaszinó / számtanácsos / hónapos szoba",
+      "translation": "club / chief auditor / monthly rented room",
+      "notes": "Period urban bachelor lifestyle terms in 'A Bitter Wedding' and 'The Café'; Hungarian 'kaszinó' denotes a gentlemen's social club, not a gambling hall."
+    },
+    {
+      "source": "törzsasztal / redingote",
+      "translation": "regular table / frock coat",
+      "notes": "Budapest coffeehouse and formal calling-attire terms in 'The Café'."
+    },
+    {
+      "source": "kaució / finánc / magántanár",
+      "translation": "marriage bond / excise clerk / private lecturer",
+      "notes": "Austro-Hungarian military-officer financial surety (preventing poor lieutenants from marrying), lowly civil post, and Privatdozent university rank in 'The Verdict'."
+    },
+    {
+      "source": "orfeum / Francia Mulató / Párisi Mulató",
+      "translation": "music hall / Francia Mulató / Párisi Mulató",
+      "notes": "Late-nineteenth-century Central European cabaret/variety theaters; note Biró himself switches the cabaret name from 'Francia Mulató' (chunk 004) to 'Párisi Mulató' (chunk 005), preserved verbatim."
+    },
+    {
+      "source": "néger-tánc / néger dal",
+      "translation": "Negro dance / Negro song",
+      "notes": "Period 1906 phrasing for an imported variety-stage number (cakewalk/minstrel-derived) in 'Ibolya and Ágnes'; preserved without bowdlerizing."
+    },
+    {
+      "source": "femme incomprise / sottise / Danse macabre",
+      "translation": "femme incomprise / sottises / Danse macabre",
+      "notes": "Deliberate French tags retained verbatim in 'Not Needed', 'The Prologue', and story title 'Danse macabre'."
+    },
+    {
+      "source": "Klonárion / Numa Pompilius / Forum triangulare",
+      "translation": "Klonárion / Numa Pompilius / Forum Triangulare",
+      "notes": "Classical names and Pompeian landmark in 'The Greek Soldier'; preserved consistently."
+    },
+    {
+      "source": "Ego te absolvo... in nomine... Amen.",
+      "translation": "Ego te absolvo... in nomine... Amen.",
+      "notes": "Latin absolution formula spoken by the unbelieving young doctor in 'The Recovery', preserved verbatim."
+    },
+    {
+      "source": "jargon / alexandrinus / peplos",
+      "translation": "jargon / alexandrines / peplos",
+      "notes": "Key terms in 'The Prologue': period Hungarian 'jargon' marks the Yiddish-inflected singsong cadence echoing behind Mrs. Pándorf's declamation."
+    },
+    {
+      "source": "napidijas / irnok",
+      "translation": "day-wage clerk / copyist",
+      "notes": "Bottom-rung ministry clerkship grades to which the fallen tenor Bársony sinks in 'Immortality'."
+    },
+    {
+      "source": "sister Flower",
+      "translation": "Sisters Flower",
+      "notes": "English variety-act stage name retained from the source text ('a két sister Flower' -> 'the two Sisters Flower') in 'The Mourning Man'."
+    },
+    {
+      "source": "nagyságos asszony / nagyságos tanár úr / uraságod / kegyelmes uram",
+      "translation": "madame / Professor / sir / Your Grace",
+      "notes": "Period Hungarian gentry, academic, and episcopal honorifics matched to natural turn-of-the-century English class register."
+    },
+    {
+      "source": "csendesen / halkan / csend",
+      "translation": "softly / in a low voice / stillness / silence",
+      "notes": "Concrete English equivalents chosen throughout to match the chamber-prose register."
+    }
+  ]
+}
