@@ -1,0 +1,18 @@
+{
+  "book_id": "pg-62111-huszonegy-novella",
+  "title": "Huszonegy novella",
+  "author": "Lajos Biró",
+  "source_id": 62111,
+  "source_url": "https://www.gutenberg.org/cache/epub/62111/pg62111.txt",
+  "source_sha256": "2253a417cacbef0f850c513bb293f2b8a73088361dbf45551c935e9e72170650",
+  "source_language": "hu",
+  "source_word_count": 37406,
+  "en_equiv_words_expected": 37406,
+  "translated_word_count": 45261,
+  "chapter_count_source": 23,
+  "chapter_count_translated": 45,
+  "translator_handle": "ambientchiefbridge-cmd",
+  "model": "gemini-4-neon",
+  "license": "CC0-1.0",
+  "completed_at_utc": "2027-01-01T19:08:19Z"
+}

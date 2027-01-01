@@ -1,0 +1,114 @@
+{
+  "entries": [
+    {
+      "source": "Huszonegy novella",
+      "translation": "Twenty-One Short Stories",
+      "notes": "Title of Lajos Biró's 1908 Budapest collection (Deutsch Zsigmond és Társa / Zsigmond Deutsch and Company; printed by Samu Márkus Printing House)."
+    },
+    {
+      "source": "Ilka. Történet egy vidéki városból.",
+      "translation": "Ilka: A Story from a Provincial Town",
+      "notes": "Opening novella in 15 Roman-numeral sections set in provincial Marosvár and the Riviera resort of Beaulieu."
+    },
+    {
+      "source": "szolgabíró / főszolgabíró / alispán / aljegyző",
+      "translation": "district magistrate / chief district magistrate / sub-prefect / assistant clerk",
+      "notes": "Austro-Hungarian county administration titles across 'Ilka', 'The Frightened City', and 'Kunszállás'."
+    },
+    {
+      "source": "nagyságos asszony / nagyságos úr / kegyelmes uram",
+      "translation": "madame / sir / Your Excellency",
+      "notes": "Period gentry, civil, and military honorifics matching 1908 Dual Monarchy class boundaries."
+    },
+    {
+      "source": "te / maga / ön",
+      "translation": "familiar / formal address",
+      "notes": "Hungarian T/V social distance preserved through peer imperatives, sudden switches to contemptuous 'te' (Girálthy to Ilka, Zsitvay to Teréz, Mihály to the Emperor), and deferential honorifics."
+    },
+    {
+      "source": "forint / ezüst forint / fillér / hatos / garas / korona",
+      "translation": "forint / silver forint / fillér / six-kreuzer coin / groschen / crown",
+      "notes": "Dual Monarchy currencies retained cleanly; 'Osztrák ezres' renders literally as 'Austrian thousand-note' in 'Her Excellency'."
+    },
+    {
+      "source": "Széna vagy szalma?",
+      "translation": "Hay or straw?",
+      "notes": "Vivid Hungarian yes-or-no idiom kept verbatim in 'Ilka' section XII."
+    },
+    {
+      "source": "hamis kártyás / lotyó / nem ment babra",
+      "translation": "card-sharper / slut / wasn't a game for marbles",
+      "notes": "Unbowdlerized abuse and gambling idioms in 'Ilka' sections IX-XIV."
+    },
+    {
+      "source": "bocskor",
+      "translation": "bocskor (rawhide sandals)",
+      "notes": "Traditional Slavonian peasant footwear marking the migrant reapers in 'The Frightened City'; glossed on first appearance."
+    },
+    {
+      "source": "sottise / ménage / canaille / excentrique / manège / evoe, evoe",
+      "translation": "sottise / ménage / canaille / excentrique / manège / evoe, evoe",
+      "notes": "Deliberate French and classical code-switching preserved verbatim in italics across 'Ilka', 'The Third', 'Deaf Depths', 'The Strong Man', 'Tribun', and 'Before the Girl'."
+    },
+    {
+      "source": "Dalos Színház / Francia Mulató / Olympia",
+      "translation": "Song Theater / Francia Mulató / Olympia",
+      "notes": "Turn-of-the-century Budapest operetta theater and music-hall cabarets in 'Actors', 'The Strong Man', and 'The Bailiff's Wife'."
+    },
+    {
+      "source": "hallgató / friss / csárdás",
+      "translation": "slow hallgató / fast friss / csárdás",
+      "notes": "Hungarian folk-music and dance pairing contrasting with Déghy's Sarasate and Bach in 'Kunszállás'."
+    },
+    {
+      "source": "rácul",
+      "translation": "Serbian",
+      "notes": "Period Hungarian 'rác' denoting Serbian/South Slavic speech in 'The Destruction of Sodom'."
+    },
+    {
+      "source": "panamista",
+      "translation": "Panama-style profiteer",
+      "notes": "1890s European scandal reference to corrupt concession-jobbing in 'Deaf Depths'."
+    },
+    {
+      "source": "Comoedia / divina / cantica / terzina / Visio",
+      "translation": "Comoedia / divina / cantica / tercet / Visio",
+      "notes": "Literary terms in Pietro Alighieri's fictional letter to Giovanni Boccaccio ('Letter to Florence'); 'Boccacio' and 'ternizát' normalized to 'Boccaccio' and 'tercet'."
+    },
+    {
+      "source": "cholera, casus gravis",
+      "translation": "cholera, casus gravis",
+      "notes": "Latin medical diagnosis uttered to stave off the director's revolver in 'The Meeting', preserved verbatim."
+    },
+    {
+      "source": "rudas ló / fahrkanonier / Wart, du Bestie!",
+      "translation": "wheel horse / artillery driver / Wart, du Bestie!",
+      "notes": "Austro-Hungarian field artillery terminology and German curse preserved verbatim in 'Tribun'."
+    },
+    {
+      "source": "ispánné / Csík-Tárkány / Csákány-major",
+      "translation": "the bailiff's wife / Csík-Tárkány / Csákány Manor",
+      "notes": "Transylvanian village and Hungarian estate terms in 'The Bailiff's Wife'."
+    },
+    {
+      "source": "Aber, Excellenz / kegyelmes asszony",
+      "translation": "Aber, Excellenz / Her Excellency",
+      "notes": "Imperial army German protest and closing ironic title bestowed on the French governess Aline Arboissière in 'Her Excellency'."
+    },
+    {
+      "source": "tót napszámos",
+      "translation": "Slovak day laborer",
+      "notes": "Period Hungarian 'tót' rendered historically and clearly in 'Five Silver Forints'."
+    },
+    {
+      "source": "A császár meghal / felséges úr / tábornagy / altábornagy",
+      "translation": "The Emperor Dies / His Majesty / Field Marshal / lieutenant general",
+      "notes": "Closing political fable set at Cuverville; Kurt's alternating rank in the source ('tábornagy' twice, 'altábornagy' once) is preserved faithfully."
+    },
+    {
+      "source": "Pfuj, Breuer!",
+      "translation": "Pah, Breuer!",
+      "notes": "Dry whispered expression of contempt delivered in both the bank and the courtroom in 'The Good Man and the Bad Man'."
+    }
+  ]
+}
