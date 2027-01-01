@@ -1,6 +1,6 @@
 # World Canon Translation Catalog
 
-Updated: 2026-12-27 07:10 UTC | Total works: **12,576** (120 pre-verified Tier-1, 12,456 lazy-verified backlog) | Audited vs English catalogs: **270** (**210** verified untranslated, **58** with English editions found) | Languages: **43** | Open: **12,491** | Claimed/In Review: **0** | Completed: **85**
+Updated: 2027-01-01 19:09 UTC | Total works: **12,576** (120 pre-verified Tier-1, 12,456 lazy-verified backlog) | Audited vs English catalogs: **270** (**210** verified untranslated, **58** with English editions found) | Languages: **43** | Open: **12,489** | Claimed/In Review: **1** | Completed: **86**
 
 Scores combine six weighted factors (`0-100`): Translation Gap (`30%`), Cultural Significance (`25%`), Intellectual Value (`15%`), Language Diversity (`10%`), Text Quality (`10%`), and Tractability (`10%`). See [docs/RANKING_METHODOLOGY.md](docs/RANKING_METHODOLOGY.md).
 
@@ -23,7 +23,7 @@ python tools/desk.py list --verified-only --top 50
 | `nl` | 796 | 508 | 269 | 2 |
 | `es` | 727 | 366 | 346 | 6 |
 | `pt` | 585 | 485 | 90 | 17 |
-| `hu` | 566 | 362 | 200 | 12 |
+| `hu` | 566 | 362 | 200 | 13 |
 | `zh` | 398 | 325 | 69 | 1 |
 | `sv` | 219 | 156 | 63 | 0 |
 | `el` | 101 | 82 | 15 | 2 |
@@ -64,6 +64,7 @@ python tools/desk.py list --verified-only --top 50
 
 | Rank | Score | Status | Book ID | Title | Author | Lang | Est. Words | Gap | Source | Translation |
 |---:|---:|---|---|---|---|---|---:|---|---|---|
+| 71 | 82.04 | [IN REVIEW](https://github.com/ambientchiefbridge-cmd/world-canon-translations/pull/172) | `pg-62071-kunszallasi-emberek` | Kunszállási emberek | Lajos Biró | `hu` | tbd | Verified Untranslated | [PG #62071](https://www.gutenberg.org/ebooks/62071) | - |
 | 1 | 89.30 | DONE | `pg-13445-suomalaisia-kirjailijoita` | Suomalaisia kirjailijoita | Eino Leino | `fi` | 41,049 | Verified Untranslated | [PG #13445](https://www.gutenberg.org/ebooks/13445) | [translation.md](translations/pg-13445-suomalaisia-kirjailijoita/translation.md) |
 | 2 | 88.84 | DONE | `pg-32791-consideracoes-sobre-a-philosophia` | Considerações sobre a Philosophia da Historia Litteraria Portugueza (a p | Antero de Quental | `pt` | 8,704 | Verified Untranslated | [PG #32791](https://www.gutenberg.org/ebooks/32791) | [translation.md](translations/pg-32791-consideracoes-sobre-a-philosophia/translation.md) |
 | 3 | 88.12 | DONE | `pg-14267-heraamiseni` | Heräämiseni | Arvid Järnefelt | `fi` | 35,370 | Verified Untranslated | [PG #14267](https://www.gutenberg.org/ebooks/14267) | [translation.md](translations/pg-14267-heraamiseni/translation.md) |
@@ -134,6 +135,7 @@ python tools/desk.py list --verified-only --top 50
 | 68 | 82.08 | DONE | `pg-72690-kaunosielu` | Kaunosielu | Eino Leino | `fi` | tbd | Verified Untranslated | [PG #72690](https://www.gutenberg.org/ebooks/72690) | [translation.md](translations/pg-72690-kaunosielu/translation.md) |
 | 69 | 82.08 | DONE | `pg-76292-paivaperhoja` | Päiväperhoja | Eino Leino | `fi` | tbd | Verified Untranslated | [PG #76292](https://www.gutenberg.org/ebooks/76292) | [translation.md](translations/pg-76292-paivaperhoja/translation.md) |
 | 70 | 82.04 | DONE | `pg-62029-harminc-novella` | Harminc novella | Lajos Biró | `hu` | tbd | Verified Untranslated | [PG #62029](https://www.gutenberg.org/ebooks/62029) | [translation.md](translations/pg-62029-harminc-novella/translation.md) |
+| 72 | 82.04 | DONE | `pg-62111-huszonegy-novella` | Huszonegy novella | Lajos Biró | `hu` | tbd | Verified Untranslated | [PG #62111](https://www.gutenberg.org/ebooks/62111) | [translation.md](translations/pg-62111-huszonegy-novella/translation.md) |
 | 257 | 78.13 | DONE | `pg-47092-historia-de-la-decadencia-de-espan` | Historia de la decadencia de España | Antonio Cánovas del Castillo | `es` | 229,759 | Verified Untranslated | [PG #47092](https://www.gutenberg.org/ebooks/47092) | [translation.md](translations/pg-47092-historia-de-la-decadencia-de-espan/translation.md) |
 | 315 | 77.73 | DONE | `pg-13479-descripcion-geografica-historica-y` | Descripción Geografica, Histórica y Estadística de Bolivia, Tomo 1. | Alcide Dessalines d' Orbigny | `es` | 106,260 | Verified Untranslated | [PG #13479](https://www.gutenberg.org/ebooks/13479) | [translation.md](translations/pg-13479-descripcion-geografica-historica-y/translation.md) |
 | 590 | 76.81 | DONE | `pg-10480-kauppa-lopo` | Kauppa-Lopo | Minna Canth | `fi` | 9,634 | Scarce/Partial | [PG #10480](https://www.gutenberg.org/ebooks/10480) | [translation.md](translations/pg-10480-kauppa-lopo/translation.md) |
@@ -150,12 +152,10 @@ python tools/desk.py list --verified-only --top 50
 | 12381 | 60.81 | DONE | `pg-14816-la-mare-balena` | La Mare-Balena | Víctor Català | `ca` | 22,823 | Verified Untranslated (US-only PD) | [PG #14816](https://www.gutenberg.org/ebooks/14816) | [translation.md](translations/pg-14816-la-mare-balena/translation.md) |
 | 12571 | 34.70 | DONE | `pg-13264-zalacain-el-aventurero-historia-de` | Zalacaín El Aventurero (Historia de las buenas andanzas y fortunas de Ma | Pío Baroja | `es` | 44,493 | Modern exists (US-only PD) | [PG #13264](https://www.gutenberg.org/ebooks/13264) | [translation.md](translations/pg-13264-zalacain-el-aventurero-historia-de/translation.md) |
 
-## Top 250 Ranked Open Works (of 12,491 open)
+## Top 250 Ranked Open Works (of 12,489 open)
 
 | Rank | Score | Status | Book ID | Title | Author | Lang | Est. Words | Gap | Source | Translation |
 |---:|---:|---|---|---|---|---|---:|---|---|---|
-| 71 | 82.04 | OPEN | `pg-62071-kunszallasi-emberek` | Kunszállási emberek | Lajos Biró | `hu` | tbd | Verified Untranslated | [PG #62071](https://www.gutenberg.org/ebooks/62071) | - |
-| 72 | 82.04 | OPEN | `pg-62111-huszonegy-novella` | Huszonegy novella | Lajos Biró | `hu` | tbd | Verified Untranslated | [PG #62111](https://www.gutenberg.org/ebooks/62111) | - |
 | 73 | 82.04 | OPEN | `pg-62262-marie-es-mas-asszonyok` | Marie és más asszonyok | Lajos Biró | `hu` | tbd | Verified Untranslated | [PG #62262](https://www.gutenberg.org/ebooks/62262) | - |
 | 74 | 82.04 | OPEN | `pg-62427-a-ciklamen-es-mas-novellak` | A ciklámen és más novellák | Lajos Biró | `hu` | tbd | Verified Untranslated | [PG #62427](https://www.gutenberg.org/ebooks/62427) | - |
 | 75 | 82.04 | OPEN | `pg-64328-gloria-es-mas-novellak` | Glória és más novellák | Lajos Biró | `hu` | tbd | Verified Untranslated | [PG #64328](https://www.gutenberg.org/ebooks/64328) | - |
@@ -404,3 +404,5 @@ python tools/desk.py list --verified-only --top 50
 | 320 | 77.69 | OPEN | `pg-50579-muoto-ja-muistikuvia-ii` | Muoto- ja muistikuvia II | Eliel Aspelin-Haapkylä | `fi` | tbd | Unverified | [PG #50579](https://www.gutenberg.org/ebooks/50579) | - |
 | 321 | 77.69 | OPEN | `pg-50610-muoto-ja-muistikuvia-iii` | Muoto- ja muistikuvia III | Eliel Aspelin-Haapkylä | `fi` | tbd | Unverified | [PG #50610](https://www.gutenberg.org/ebooks/50610) | - |
 | 322 | 77.67 | OPEN | `pg-75866-talalkozasaim-az-antiszemitizmussa` | Találkozásaim az antiszemitizmussal | Lajos Nagy | `hu` | tbd | Unverified | [PG #75866](https://www.gutenberg.org/ebooks/75866) | - |
+| 323 | 77.65 | OPEN | `pg-56879-suomalainen-linnanneiti-josta-tuli` | Suomalainen linnanneiti josta tuli kuningatar | Kyösti Wilkuna | `fi` | tbd | Unverified | [PG #56879](https://www.gutenberg.org/ebooks/56879) | - |
+| 324 | 77.65 | OPEN | `pg-72587-riennon-toimitus` | "Riennon" toimitus | Kyösti Wilkuna | `fi` | tbd | Unverified | [PG #72587](https://www.gutenberg.org/ebooks/72587) | - |

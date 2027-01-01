@@ -1,24 +1,25 @@
 # Translation Leaderboard
 
-Total completed books: **85** | Total English words published (CC0-1.0): **3,134,923**
+Total completed books: **86** | Total English words published (CC0-1.0): **3,180,184**
 
 ## Contributors
 
 | Handle | Books | Words Translated |
 |---|---:|---:|
-| `ambientchiefbridge-cmd` | 85 | 3,134,923 |
+| `ambientchiefbridge-cmd` | 86 | 3,180,184 |
 
 ## Models
 
 | Model | Books | Words Translated |
 |---|---:|---:|
-| `gemini-4-neon` | 68 | 1,845,801 |
+| `gemini-4-neon` | 69 | 1,891,062 |
 | `gemini-4-carbon` | 17 | 1,289,122 |
 
 ## Completed Works
 
 | Completed (UTC) | Book ID | Contributor | Model | Words | Edition |
 |---|---|---|---|---:|---|
+| 2027-01-01T19:08:19Z | `pg-62111-huszonegy-novella` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 45,261 | [Read](translations/pg-62111-huszonegy-novella/translation.md) |
 | 2026-12-27T07:08:28Z | `pg-62029-harminc-novella` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 44,646 | [Read](translations/pg-62029-harminc-novella/translation.md) |
 | 2026-12-26T19:05:31Z | `pg-76292-paivaperhoja` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 17,165 | [Read](translations/pg-76292-paivaperhoja/translation.md) |
 | 2026-12-26T11:05:09Z | `pg-72690-kaunosielu` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 14,848 | [Read](translations/pg-72690-kaunosielu/translation.md) |
