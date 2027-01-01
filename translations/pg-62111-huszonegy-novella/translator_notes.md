@@ -1,0 +1,31 @@
+# Translator Notes: *Twenty-One Short Stories* (Lajos Biró, 1908)
+
+Lajos Biró published *Huszonegy novella* (*Twenty-One Short Stories*) in 1908 in Budapest through Zsigmond Deutsch and Company, printed by the Samu Márkus Printing House. Written two years after *Harminc novella*, these twenty-one modernist stories and chamber pieces span provincial gentry decadence, urban terror at Budapest's Eastern Station, fallen stage tragedians, rabies-driven horror, Dante's secret deathbed crisis, military brutality, bourgeois hypocrisy, and a savage closing fable of a mad Emperor hidden inside a French château. This complete, unabridged English translation renders Project Gutenberg edition #62111 (SHA-256 pinned in `manifest.json`). The Markdown structure maps the volume title to `# Twenty-One Short Stories`, each of the twenty-one stories and the closing Table of Contents to `##` headings, and numbered internal divisions (`I.` through `XV.` in *Ilka*, `I.`–`II.` in *Actors* and *Dreams*, `I.`–`III.` in *Deaf Depths*) to `###` headings (45 headings total against 23 detected raw sections).
+
+## Voice Contract
+
+### Register and era
+
+The English follows Biró's taut, ironic, unsentimental 1908 Budapest prose, closer to Arthur Schnitzler, Chekhov, and Maupassant than Victorian melodrama or smoothed modern essay prose. Period Dual Monarchy realia stays concrete: `forint`, `silver forint`, `fillér`, `six-kreuzer coin` (`hatos`), `groschen` (`garas`), `district magistrate` (`szolgabíró`), `chief district magistrate` (`főszolgabíró`), `sub-prefect` (`alispán`), `assistant clerk` (`aljegyző`), `bailiff` (`ispán`), `Panama-style profiteer` (`panamista`), `wheel horse` (`rudas ló`), and `bocskor` (glossed on first appearance as rawhide sandals).
+
+### Syntax and pacing
+
+Biró cuts between clipped, deadpan action beats (`"He drank."`, `"He was angry."`, `"One knock. Two knocks."`, `"Tribun had principles."`, `"He wanted to lie down."`) and compressed psychological surges. Paragraph breaks and repeating refrains—most notably the mad Emperor's `"He wanted to lie down."` across *The Emperor Dies* and `"Pah, Breuer!"` across *The Good Man and the Bad Man*—stay intact instead of being merged or varied into flat uniformity.
+
+### Social distance and T/V address
+
+Hungarian `te`/`maga`/`ön` boundaries expose army, gentry, servant, and class friction throughout the book. In *Ilka*, provincial officers switch straight to familiar `te` among peers, while Girálthy drops from formal `maga` to brutal `te` when threatening suicide and Zsitvay does the same to his weeping maid Teréz before softening back in shame. In *The Emperor Dies*, Mihály's sudden `"Hey, you!..."` toward the battered sovereign carries the shock of collapsed hierarchy. Honorifics (`madame`, `Your Excellency`, `Your Imperial Majesty`, `Professor`, `Doctor`, `sir`, `At once, sir`) carry the rest of that distance.
+
+### Proper nouns, titles, and realia
+
+Hungarian surname-first names flip to Western order (`Lajos Biró`, `István Gál`, `Gyurka Zemplény`, `Ödön Kurt`, `Pál Vécsy`, `Kálmán Rápolt`, `János`/`Jani Rácz`, `István Baracs`, `Panni Tábor`, `Pál Déghy`, `Gergely Breuer`, `Viktor Pándy`, `Ilonka Török`), while non-Hungarian names (`Kurt`, `Ularsky`, `Beauvais-Ruel`, `Dönning`, `Cuverville`, `Aline Arboissière`, `Ysard`, `Robertson`, `Krausz`) stay as written. Deliberate code-switching remains italicized verbatim: French `*sottise*`, `*ménage*`, `*canaille*`, `*excentrique*`, `*manège*`; classical `*evoe, evoe*`; Latin `*cholera, casus gravis*`; Italian/Latin `*Comoedia*`, `*divina*`, `*cantica*`, `*Visio*`; English `"High Tory"`; and German `"*Wart, du Bestie!*"` and `"*Aber, Excellenz*..."`. Traditional Hungarian idioms keep their sensory edge (`"Hay or straw?"` for `Széna vagy szalma?`, `"wasn't a game for marbles"` for `nem ment babra`, and `"slow hallgató"` / `"fast friss"` in *Kunszállás*).
+
+### Tone floor
+
+Nothing is softened, sanitized, or moralized. The coercive suicide-threat chain in *Ilka*, crude insults (`"card-sharper"`, `"slut"`, `"swine"`, `"whore"`), anti-gentleman slaughter in *The Frightened City*, rabies violence in *The Destruction of Sodom*, Kádár's silent double strangling in *The Tisza*, Csák's cruelty to his son, the doctor's disgust amid tenement poverty in *Five Silver Forints* (rendering period `tót` historically as `Slovak`), and the footmen's abuse of the Emperor stand as Biró wrote them.
+
+## Key Choices and Revision Pass
+
+Hungarian dialogue dashes (`–`) and guillemets (`»«`) convert to straight ASCII double quotation marks, with opening quotes on each paragraph of multi-paragraph speeches (*Ilka* XII, *Kunszállás*). Minor source spellings and typos were normalized consistently: `Kúnszállás` to `Kunszállás`, `Boccacio` to `Boccaccio`, `ternizát` to `tercet`, and repeated articles (`a a`). Story titles that differ slightly between body header and closing Table of Contents (*Megrettent város* vs. *A megrettent város*; *A találkozó* vs. *A találkozás*) map consistently to `## The Frightened City` and `## The Meeting`. In *The Emperor Dies*, Biró alternates Kurt's rank between `tábornagy` (Field Marshal) and `altábornagy` (lieutenant general); both titles stand where written. The closing `[Transcriber's Note: Javítások...]` errata list is translated in full as a Markdown bullet list preserving the original Hungarian pairs.
+
+Automated checks confirmed exact paragraph parity on 27 of 30 chunks (`diff=+0` on chunks `002`–`023`, `025`–`029`; `chunk 001` `diff=-3` from condensing the 9-line title page; `chunk 024` `diff=-1` from blockquoting Krausz's two-line letter; `chunk 030` `diff=-11` from formatting the 10 errata entries as a compact list), zero CR/CRLF bytes, zero curly quotes, zero unbalanced asterisks, zero Hungarian stopword leaks (0/532 long paragraphs), zero repeated 40-word paragraphs, zero repeated adjacent words, and zero AI or truncation markers. The Spirit & Continuity Revision Pass applied sixteen targeted edits: replacing twelve stiff sentence-initial `Only` transitions mirroring Hungarian `De`/`Csak` with natural English connectors (`Yet`, `But just then`, `Still`, `Just`, `Then`), revising `"horrifically ashamed"` to `"dreadfully ashamed"`, `"chatted friendly-like"` to `"chatted amiably"`, and `"get shut of him"` to `"get rid of him"`.
