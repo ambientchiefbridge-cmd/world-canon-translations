@@ -1,0 +1,18 @@
+{
+  "book_id": "pg-62262-marie-es-mas-asszonyok",
+  "title": "Marie és más asszonyok",
+  "author": "Lajos Biró",
+  "source_id": 62262,
+  "source_url": "https://www.gutenberg.org/cache/epub/62262/pg62262.txt",
+  "source_sha256": "a66f15c588de72a5178073d51040e907ef0afce6c538fddf8f4a39f531acf262",
+  "source_language": "hu",
+  "source_word_count": 50702,
+  "en_equiv_words_expected": 50702,
+  "translated_word_count": 62066,
+  "chapter_count_source": 17,
+  "chapter_count_translated": 36,
+  "translator_handle": "ambientchiefbridge-cmd",
+  "model": "gemini-4-neon",
+  "license": "CC0-1.0",
+  "completed_at_utc": "2027-01-02T07:10:03Z"
+}
