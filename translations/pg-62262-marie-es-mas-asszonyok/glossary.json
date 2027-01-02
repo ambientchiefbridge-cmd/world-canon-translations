@@ -1,0 +1,114 @@
+{
+  "entries": [
+    {
+      "source": "Marie és más asszonyok",
+      "translation": "Marie and Other Women",
+      "notes": "Title of Lajos Biró's 1910 Budapest collection published by Singer és Wolfner (10 Andrássy Road), comprising seventeen short stories and the sixteen-part closing novella 'Julcsa'."
+    },
+    {
+      "source": "maison meublée / parisienne / esprit / bourgeois",
+      "translation": "maison meublée / parisienne / esprit / bourgeois",
+      "notes": "Deliberate French tags retained verbatim in 'Marie' to preserve the eighteen-year-old narrator's literary illusions and ironic deflation."
+    },
+    {
+      "source": "monsieur / madame",
+      "translation": "Monsieur / Madame",
+      "notes": "Retained in French form for Monsieur Bodouin and Madame Bodouin in 'Marie' (replacing Hungarian 'Bodouin úr') to match the Rue Victor Massé setting."
+    },
+    {
+      "source": "bugris",
+      "translation": "boor",
+      "notes": "Blunt Hungarian colloquialism used by the narrator in 'Marie' for the plump hotelkeeper Bodouin."
+    },
+    {
+      "source": "pyrenée-beli",
+      "translation": "man from the Pyrenees / people from the Pyrenees",
+      "notes": "Period regional stereotype voiced by Monsieur Bodouin in 'Marie'; translated accurately without softening."
+    },
+    {
+      "source": "kapricirozza magát",
+      "translation": "has got her back up",
+      "notes": "Colloquial Austro-Hungarian verb ('kapricirozni', from French/German caprice) capturing Marie's stubborn stand on her rights."
+    },
+    {
+      "source": "bonne",
+      "translation": "bonne",
+      "notes": "French nursemaid/nanny term retained italicized in 'Little Girls' and 'Iza Szentpáli' to reflect period middle-class Budapest households."
+    },
+    {
+      "source": "plus lentement / oh mon amour",
+      "translation": "plus lentement / oh mon amour",
+      "notes": "Swiss-French governess Mademoiselle Roche's spoken phrases retained verbatim in 'Little Girls'."
+    },
+    {
+      "source": "méltóságos asszony / tekintetes asszony / nagyságos úr",
+      "translation": "Your Ladyship / ma'am / sir (or the master)",
+      "notes": "Austro-Hungarian gentry and servant honorifics marking class hierarchy across 'Countess Hanna', 'The Black Woman', and 'Julcsa'."
+    },
+    {
+      "source": "szolgabíró / főispán / járásbíró",
+      "translation": "district magistrate / lord-lieutenant / district judge",
+      "notes": "Provincial Hungarian county administration offices central to 'The Black Woman' and 'Suzanne'."
+    },
+    {
+      "source": "néger / szerecsen",
+      "translation": "Negro / blackamoor",
+      "notes": "Distinct period Hungarian terms in 'The Black Woman': urban 'néger' and provincial archaic 'szerecsen' (literally Saracen/Moor), both translated without softening or euphemism."
+    },
+    {
+      "source": "hold",
+      "translation": "hold",
+      "notes": "Traditional Hungarian land measure (~1.42 acres / 0.57 hectares) kept italicized in 'The Black Woman' ('eleven hundred hold')."
+    },
+    {
+      "source": "kaszinó / nemzeti kaszinó",
+      "translation": "gentlemen's club / National Casino",
+      "notes": "In provincial Hungary ('The Black Woman'), 'kaszinó' denotes a gentlemen's social club, not a gambling hall; Budapest's 'nemzeti kaszinó' is the historic aristocratic National Casino."
+    },
+    {
+      "source": "coki / hapták",
+      "translation": "Down / Attention",
+      "notes": "Hungarian command to silence a dog ('coki') paired with German-derived military drill command ('hapták', Habt acht!) in the club confrontation of 'The Black Woman'."
+    },
+    {
+      "source": "forint / korona / frank / hatos / krajcár",
+      "translation": "forint / crown / franc / six-kreuzer coin / kreuzer",
+      "notes": "Dual Monarchy and French period currencies kept concrete across the volume ('forint' untranslated; 'korona' as 'crown'; 'hatos' as 'six-kreuzer coin')."
+    },
+    {
+      "source": "ellenprimadonna / szalmaözvegység / rekli",
+      "translation": "second prima donna / summer bachelorhood / bed-jacket",
+      "notes": "Period Austro-Hungarian operetta rank ('Mama'), literal 'straw-widowerhood' ('Julcsa'), and short loose night-jacket ('Julcsa')."
+    },
+    {
+      "source": "kaució",
+      "translation": "marriage bond",
+      "notes": "Mandatory Austro-Hungarian military-officer financial surety required before an officer could marry ('Suzanne', 'Iza Szentpáli')."
+    },
+    {
+      "source": "votre Altesse / kedive",
+      "translation": "votre Altesse / Khedive",
+      "notes": "French court honorific ('Your Highness') retained verbatim and Ottoman-Egyptian viceroy title in 'Suzanne'."
+    },
+    {
+      "source": "tisztujítás / csárdás / mirtuszkoszorú",
+      "translation": "county elections / csárdás / myrtle wreath",
+      "notes": "Hungarian civic, dance, and bridal realia in 'Suzanne' and 'Adrienne'."
+    },
+    {
+      "source": "gang / dunna",
+      "translation": "courtyard gallery / eiderdown",
+      "notes": "Classic Budapest tenement open-air walkway ('Iza Szentpáli') and rural peasant featherbed ('Apoll')."
+    },
+    {
+      "source": "te / maga / ön",
+      "translation": "familiar te vs. formal address",
+      "notes": "Hungarian T/V pronoun boundaries preserved through given-name vs. surname cues, imperatives, and explicit markers (e.g., Vajda shifting to 'te' while Julcsa holds formal 'maga', then shocks him with 'te' in her note)."
+    },
+    {
+      "source": "csendesen / halkan / nyugodtan",
+      "translation": "softly / in a low voice / calmly",
+      "notes": "Concrete English equivalents used consistently across the volume to match Biró's taut chamber-prose register."
+    }
+  ]
+}
