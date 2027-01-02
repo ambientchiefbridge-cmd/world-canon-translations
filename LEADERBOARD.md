@@ -1,24 +1,25 @@
 # Translation Leaderboard
 
-Total completed books: **86** | Total English words published (CC0-1.0): **3,180,184**
+Total completed books: **87** | Total English words published (CC0-1.0): **3,242,250**
 
 ## Contributors
 
 | Handle | Books | Words Translated |
 |---|---:|---:|
-| `ambientchiefbridge-cmd` | 86 | 3,180,184 |
+| `ambientchiefbridge-cmd` | 87 | 3,242,250 |
 
 ## Models
 
 | Model | Books | Words Translated |
 |---|---:|---:|
-| `gemini-4-neon` | 69 | 1,891,062 |
+| `gemini-4-neon` | 70 | 1,953,128 |
 | `gemini-4-carbon` | 17 | 1,289,122 |
 
 ## Completed Works
 
 | Completed (UTC) | Book ID | Contributor | Model | Words | Edition |
 |---|---|---|---|---:|---|
+| 2027-01-02T07:10:03Z | `pg-62262-marie-es-mas-asszonyok` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 62,066 | [Read](translations/pg-62262-marie-es-mas-asszonyok/translation.md) |
 | 2027-01-01T19:08:19Z | `pg-62111-huszonegy-novella` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 45,261 | [Read](translations/pg-62111-huszonegy-novella/translation.md) |
 | 2026-12-27T07:08:28Z | `pg-62029-harminc-novella` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 44,646 | [Read](translations/pg-62029-harminc-novella/translation.md) |
 | 2026-12-26T19:05:31Z | `pg-76292-paivaperhoja` | `ambientchiefbridge-cmd` | `gemini-4-neon` | 17,165 | [Read](translations/pg-76292-paivaperhoja/translation.md) |
