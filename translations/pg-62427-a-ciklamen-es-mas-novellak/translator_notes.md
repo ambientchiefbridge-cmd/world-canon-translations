@@ -1,0 +1,31 @@
+# Translator Notes: *The Cyclamen and Other Stories* (Lajos Biró, 1914)
+
+Lajos Biró published *A ciklámen és más novellák* (*The Cyclamen and Other Stories*) in 1914 in Budapest with Singer and Wolfner (16 Andrássy Road, District VI), printed by the Budapesti Hírlap Printing House. The volume gathers nineteen stories and dramatic chamber pieces: five standalone openings (*The Cyclamen*, *Miss Regina*, *The King*, *The Days of a Coward*, and *The Sea*) followed by four themed cycles (*Comedies of Love*, *The Ábel Family*, *Daughter of Babylon*, and *People of Marosvár*), closing with the original Table of Contents. This complete, unabridged English translation renders Project Gutenberg edition #62427 (SHA-256 pinned in `manifest.json`). Because the raw chunker detected a single section across the volume, the Markdown structure restores the full hierarchy: `#` for the book title, `##` for the five standalone stories, four cycle headings, and closing Contents, and `###` for the fourteen stories grouped inside cycles (25 headings total).
+
+## Voice Contract
+
+### Register and era
+
+The English tracks Biró's taut, ironic, unsentimental 1914 Budapest modernist prose, nearer to Arthur Schnitzler, Chekhov, and Maupassant than Victorian melodrama or smoothed modern essay prose. Dual Monarchy realia stays concrete: `crown` (`korona`), `fillér`, `National Casino` and `casino` (gentlemen's club), `lord-lieutenant` (`főispán`), `district magistrate` (`szolgabíró`), `chief district magistrate` (`főszolgabíró`), `four-in-hand` (`négyes`), `wheel horse` (`rudas ló`), `supply-train volunteer` (`trénönkéntes`), `atilla` (braided gentry tunic), `kibitzers` (`kibicek`), `junk dealers` (`handlé`), and `tenant farmer` (`árendás`).
+
+### Syntax and pacing
+
+Biró cuts between clipped, deadpan action beats (`"And she died."`, `"I'm not going."`, `"We adore each other."`, `"He was dead."`) and escalating rhythmic repetitions (`"more... just a little more"`, `"I don't understand, don't understand, don't understand!"`). Short one-line paragraphs, staccato stage directions, and abrupt closing turns stay intact instead of being fused into uniform sentences.
+
+### Social distance and T/V address
+
+Hungarian `te`/`maga`/`ön` boundaries expose class, marriage, and underworld friction across the collection. Peer clubmen (`Balázs Kuthy` and `Tóni Poroszlay`) keep familiar `te` (`"my boy"`, `"old man"`), while Baroness Daisy slices through Poroszlay's marriage proposal by pairing `"my dear friend"` with icy formal `maga`. In *The King*, Sándor Bocskor's humble address to King Albert collides with his final emphatic `"*We* take revenge for them."` (dialectal `Mink`), and the same provincial emphatic `Mink` links Baroness Louise Piron and Aunt Ágota Dernay in `"*We* here in Marosvár cannot marry."` In *People of Marosvár*, the madam Viki Holló drops from distant `ön` to blunt `maga` the moment she corners Piroska Koller.
+
+### Proper nouns, titles, and realia
+
+Hungarian surname-first names flip to Western order (`Lajos Biró`, `Judit Arday`, `Sándor Bocskor`, `Zsigmond Ábel`, `Mór Ábel`, `István Ábel`, `Jutka Röder`, `Gyula Kont`, `Gábor Kalászy`, `Balázs Kuthy`, `Tóni Poroszlay`, `Ágota Dernay`, `Zoltán Kakucsy`, `Bálint Balázs`, `Viktor Csetneky`, `Viki Holló`, `Károly Harkai`, `Piroska Koller`, `Baron Kalocsay`), while non-Hungarian names (`Baroness Rouvére`, `Auróra Marchand`, `Daisyke`, `Yvonne`, `Mrs. Berger`, `Mrs. Radoszláv`, `Hortense`, `Valerie`) stay as written. Marosvár landmarks stay recognizable (`Main Street`, `Gentry Street`, `Lyceum Street`, `the Lyceum`, `Bishop's Garden`, `the Bárány`, `the Golden Eagle` / `the Eagle`, `Little Market`). Deliberate foreign code-switching remains italicized verbatim: French `*point d'honneur*`, `*Viens mon loup!*`, and `*haut goût*` (plus old Mór's phonetic `grandszenyér` normalized to `*grand seigneur*`), German `*Sei mir gegrüsst du ewiges Meer*`, and Greek `*Thalatta*`.
+
+### Tone floor
+
+Nothing is softened, sanitized, or moralized. Biró's 1914 gender essentialism in *The Cyclamen* (`"a woman's lot"`), the barber's sexual revenge in *The King*, *Daughter of Babylon*'s seduction and suicide, Tamás Cserneky's humiliation and Auróra's vicious lie in *The Break*, the cat-meowing murder in *A Game*, the biting athletic-award reveal in *The Baroness*, Lonci's raw `"Men are rotten."`, Viktor's cruelty about `"an apple-seller"`, and Viki Holló's unsparing `"mangy"` (`rühes`) stand as written.
+
+## Key Choices and Revision Pass
+
+Dialogue dashes (`–`) and Hungarian quotation marks (`„“`) convert to straight ASCII double quotes. Dramatic dialogues (*Disillusionment*, *Deception*, and *People of Marosvár*) render italicized source speaker tags and parenthetical stage directions faithfully without nested asterisks. Minor 1914 printer typos were normalized silently (`másfél óta` to `"an hour and a half"`, `a az` to `"the"`, `külted` to `"did you send"`, `kémény` to `"hard"`, `reményünk` to `"their hope"`, `otthogyja` to `"leave"`, `legkiméletlenebbb`, `Európján`, `nézz` to `"looks"`, and `bübájos`/`bornyu` to modern sense). The trailing Project Gutenberg boilerplate line after the Table of Contents was excluded from `translation.md`.
+
+Automated checks confirmed exact paragraph parity on 10 of 12 chunks (`diff=+0` on chunks `002`–`011`; chunk `001` `diff=-7` from compacting the title page; chunk `012` `diff=-1` from excluding the Project Gutenberg trailer), zero CR/CRLF bytes, zero UTF-8 BOM, zero curly quotes, zero unbalanced or nested asterisks, zero Hungarian stopword leaks, zero AI artifacts, and zero repeated 40-word paragraphs. The Spirit and Continuity Revision Pass applied 18 targeted edits: removing `"pouring downpour"`, fixing `"said silently"` to `"said softly"`, changing `"oddly quiet"` to `"oddly hushed"`, replacing `"served as"` with `"was"`, fixing nested italics around `*haut goût*`, dropping doubled `"that that"`, tightening `"marveled boundlessly"` / `"boundlessly astonished"` to `"was utterly astounded"` / `"utterly astonished"`, smoothing `"dazedly yet clearly"`, replacing two `"solid quarter"` phrases with `"full quarter"`, cutting stiff sentence-initial `"Only"` calques, and breaking up four repetitive `"At that"` openers.

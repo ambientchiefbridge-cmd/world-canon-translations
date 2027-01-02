@@ -1,0 +1,18 @@
+{
+  "book_id": "pg-62427-a-ciklamen-es-mas-novellak",
+  "title": "A ciklámen és más novellák",
+  "author": "Lajos Biró",
+  "source_id": 62427,
+  "source_url": "https://www.gutenberg.org/cache/epub/62427/pg62427.txt",
+  "source_sha256": "29d3d2643fb99c9dffda1db873ad7897f43af41fe51ef6769acee954dcead3a3",
+  "source_language": "hu",
+  "source_word_count": 32756,
+  "en_equiv_words_expected": 32756,
+  "translated_word_count": 40392,
+  "chapter_count_source": 1,
+  "chapter_count_translated": 25,
+  "translator_handle": "ambientchiefbridge-cmd",
+  "model": "gemini-4-neon",
+  "license": "CC0-1.0",
+  "completed_at_utc": "2027-01-02T11:07:05Z"
+}
